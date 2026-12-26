@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'scripts/check_site.py'
   workflow_dispatch:
 
 permissions:
@@ -24,11 +25,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Never publish a site whose vault, catalogue or versions disagree.
       - name: Content gate
-        run: |
-          curl -fsSL --retry 3 --retry-delay 2 https://nailoong-wallpaper.pages.dev/assets.json -o /tmp/assets.json
-          python3 scripts/check_site.py --manifest /tmp/assets.json --offline
+        run: python3 scripts/check_site.py
 
       - name: Publish docs to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3

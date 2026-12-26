@@ -1,68 +1,65 @@
-# 圣殿共建手册 · CONTRIBUTING
+# 共创手册 · 往奶蛙宇宙里放一颗星
 
-**欢迎入殿。** 读完这本手册（约 3 分钟），你就是圣殿的正式编外施工员了。
+本仓库（`NaiWa-Verse`）是奶蛙宇宙的唯一素材源：408 件藏品、15 个星座、前世今生与全网搜集的每一张图，都从这里出发。
 
-## 圣殿守则（违反者会被奶蛙瞪三秒）
+## 一件星体的完整构成
 
-1. **奶蛙 ≠ 奶龙**：奶蛙是官方奶龙角色的民间 AI 变异体（黄圆润 / 浅米腹 / 绿眼 / 灰爪）。素材与文案只准出现奶蛙；官方奶龙素材需标注来源、尊重版权。
-2. **命名统一**：`分类_主题_序号` 中文命名，前缀一律「奶蛙-」。看到 `IMG_0001.png` 或 `milk_frog_v3.png`，请就地劝返。
-3. **每件素材必须有叙事**：同名 `.txt`，同目录。写不清"它是谁、在干嘛、为什么好笑"，圣殿不收。
-4. **不重复入库**：提交前在素材仓搜关键词 + 像素级对照。两件一模一样的「奶蛙-弯腰大笑」会让圣殿强迫症发作。
+1. **原图**：放入对应星座目录，例如 `docs/classic/奶蛙-弯腰大笑.png`
+2. **同名登记卡**：`docs/classic/奶蛙-弯腰大笑.png.txt`，写清以下字段：
+   ```
+   标题 · 系列名
+   一句话叙事（先写画面，再写来源）
+   来源：作者 / 仓库（许可）· 原始链接
+   版权：
+   许可：MIT / CC BY 4.0 / 作者声明
+   用途：
+   分辨率：
+   格式：
+   ```
+3. **缩略图**：`docs/thumbs/<星座>/<同名>.webp`（最大边 480px）
+4. **预览图**：`docs/preview/<星座>/<同名>.webp`（最大边 1600px，图片 / 动图需要）
+5. **总清单**：在 `docs/assets.json` 里追加一条（`no` 按 `NW-<星座序号>-<三位序号>` 递增，带 `title / narrative / source / license / type / width / height / bytes / thumb / preview / sidecar`）
 
-## 你能贡献什么（按难易排序）
+## 星座目录
 
-| 难度 | 贡献 | 说明 |
-| --- | --- | --- |
-| 1/5 | 提交素材 | 一张奶蛙图 + 一句话叙事，PR 到 [wallpaper](https://github.com/Nailong-Studio/NaiWa-Wallpaper) |
-| 2/5 | 写叙事 | 给已有素材配更有梗的 `.txt` |
-| 3/5 | 改官网 | `docs/index.html` 是单文件自包含，改完浏览器直接能看 |
-| 4/5 | 出新主题 | 读 `palette.json`，派生 Windows / macOS / 终端 / VS Code 主题 |
-| 5/5 | 当维护者 | 先贡献 10 次，我们会主动来找你（也可能不找，但你已经是了） |
+| 序号 | 目录 | 星座名 | 放什么 |
+| --- | --- | --- | --- |
+| 1 | `classic/` | 圣典名画 | 奶蛙主演的西方名画再创作 |
+| 2 | `laugh-gallery/` | 大笑藏馆 | 全网搜集的大笑奶蛙变体 |
+| 3 | `emotes/` | 表情收藏 | 表情包、官方姿态、立绘与动图 |
+| 4 | `poses/` | 姿势立绘 | 3D 奶蛙换装立绘 |
+| 5 | `poses-wall/` | 姿势壁纸 | 3D 立绘合成的竖屏壁纸 |
+| 6 | `pet/` | 桌宠动作 | 待机 / 大笑 / 倾听 / 躺平循环 GIF |
+| 7 | `art/` | 艺术场景 | AI 生成的生活场景与艺术脑洞 |
+| 8 | `hd/` | 高清壁纸 | 高清表情壁纸 |
+| 9 | `4k/` | 4K 大图 | 新标签页插件内置 4K 素材 |
+| 10 | `mobile/` | 手机壁纸 | 1080×1936 竖屏 |
+| 11 | `frames/` | 视频帧图 | 圣影抽帧与竖屏壁纸 |
+| 12 | `videos/` | 官方圣影 | 圣殿巡行、壁纸隧道、大笑巡展 |
+| 13 | `fan-videos/` | 同人短片 | 粉丝二创短片与场景动画 |
+| 14 | `audio/` | 音效语音 | 奶蛙笑声、语音与可用音效 |
+| 15 | `assets/` | 品牌资产 | 奶蛙 logo 与品牌图 |
 
-## 官网怎么改（给想动代码的你）
+## 硬性规范
 
-- 官网源码拆在 `src/parts/*.html`，顺序写在 `src/parts.json`；`docs/index.html` 是拼接产物，**不要直接改**
-- 改完在仓库根目录跑 `python3 scripts/build.py`，它会拼接片段并重新生成图鉴区块
-- 产物仍是自包含单文件（CSS/JS 全内联、零框架、零安装），双击 `docs/index.html` 就能预览
-- 多「页面」走 hash 路由：`#home` `#halls` `#chronicle` `#visit` `#relics`
-- 新作品插入对应展厅的 `hall__track`，**必须**带 `data-title` / `data-narrative` / `data-hall` / `data-original`
-- 资源放 `docs/assets/`，路径写相对路径，只写进 `src` 或 CSS `url()`（发布链只扫这两处，写在别处会裂图，真的会）
+1. **命名**：中文命名，以「奶蛙-」开头；不用 `IMG_0001`、`final_v3` 这类名字。
+2. **来源必填**：写清作者 / 仓库 / 平台与原始链接。找不到作者就写「佚名」，不要编。
+3. **授权必标**：MIT、CC BY 4.0 或作者声明，照实写；来源不明或禁止转载的不收。
+4. **一图一档、先去重**：提交前搜索关键词并做像素级对照；重复投稿只留最早或质量最好的一件，重复项记录在 `docs/DUPLICATES.md`。
+5. **隐私与安全**：严禁上传令牌、密钥、个人信息与无关图片。
+6. **民间二创边界**：奶蛙是网友对「奶龙」的二次创作，角色原型权利归原权利人；不冒充官方设定，不收录攻击性内容。
 
-## 提交前必须过的门禁
+## 提交流程
 
-本地跑一次，和 CI 完全等价：
+1. Fork → 新分支 → 按规范加入原图、登记卡、缩略图 / 预览图与 `assets.json` 条目
+2. 开 PR 到 `main`，说明素材来源（哪个平台 / 哪次创作）
+3. 维护者审核命名、去重、来源与描述 → 运行 `python3 scripts/check_site.py` → 合并入馆
+
+## 本地校验
 
 ```bash
-python3 scripts/build.py --check                                  # 产物是否与 src/ 同步
-python3 -m unittest discover -s scripts/tests                     # 构建器单测
-python3 scripts/check_site.py --manifest path/to/assets.json      # 内容门禁
+python3 scripts/check_site.py
+python3 -m http.server 8765 --directory docs
 ```
 
-全绿再提 PR。它检查图鉴与素材清单是否一致、有没有重复编码的链接、缩略图是否齐全、
-藏品索引与展厅数是否自洽、`VERSION` 与 CHANGELOG 与 Service Worker 缓存是否同版本、
-HTML 标签是否配平、内联脚本能否解析、本地引用是否存在。红门禁不要靠改检查绕过——改内容。
-
-**图鉴区块是生成物，不要手改。** `scripts/build_vault.py` 是唯一允许写它的程序：
-
-```bash
-python scripts/build_vault.py --manifest assets.json              # 重建
-python scripts/build_vault.py --manifest assets.json --check      # 只校验
-python scripts/build_vault.py --manifest assets.json --fetch-thumbs  # 顺带补齐缩略图
-```
-
-手工往图鉴里塞卡片，就是 385 条链接被双重编码的成因。
-
-## 提交流程（PR 礼仪）
-
-1. Fork 本仓库 → 新建分支（`feat/xxx` 或 `fix/xxx`）
-2. 提交，commit message 用祈使句说清做了什么（`fix: repair vault original links` 就是模范生）
-3. 开 PR 到 `main`，描述里写：改了什么、为什么、素材出处
-4. 等审查 → 合并 → GitHub Actions 自动部署官网 → 圣殿换新颜
-
-## 行为准则
-
-参与即代表同意 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)：对所有人友善、尊重版权、不灌水、不搬运无关内容。被指出问题就改，改完还是朋友。
-
----
-
-**最后一句**：圣殿不缺代码，缺的是快乐。你每提交一件素材，就有一张桌子上的聊天多一个笑点——这比任何 Star 都值（但 Star 也请顺手点一下）。
+参与即代表同意 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)：友善、尊重版权、不灌水。

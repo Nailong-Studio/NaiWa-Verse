@@ -1,6 +1,6 @@
 ---
 name: 报告 Bug
-about: 圣殿出了什么故障，请告诉我们
+about: 奶蛙宇宙出了什么故障，请告诉我们
 title: "[Bug] "
 labels: bug
 ---
@@ -9,7 +9,7 @@ labels: bug
 发生了什么？（哪里点不了、哪里显示错、哪里加载不出来）
 
 **复现步骤**
-1. 打开 https://nailong-studio.github.io/NaiLoong-Universe/
+1. 打开 https://nailoong-universe.pages.dev/
 2. 点击 …
 3. 看到 …
 

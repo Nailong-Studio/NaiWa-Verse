@@ -1,6 +1,6 @@
 ## 改动类型
 - [ ] 官网功能 / 修复（docs/index.html）
-- [ ] 素材提交（wallpaper 仓）
+- [ ] 素材提交（NaiWa-Verse）
 - [ ] 文档 / 主题 / 配置
 - [ ] 其他
 

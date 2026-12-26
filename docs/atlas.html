@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星图 · 奶蛙宇宙 NAIWA VERSE</title>
+<meta name="description" content="奶蛙宇宙星图：十五个星座、408 件藏品。按星座浏览，或检索编号、标题、作者与出处。">
+<meta name="theme-color" content="#06050a">
+<link rel="canonical" href="https://nailoong-universe.pages.dev/atlas.html">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="nv.css">
+</head>
+<body>
+<div class="stage">
+<canvas id="stars"></canvas>
+<div class="nebula"></div>
+<div class="grain"></div>
+<div class="page">
+
+<header class="top">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="14.5" stroke="#d9b45b" stroke-width="1.1"/><ellipse cx="20" cy="20" rx="18" ry="7" transform="rotate(-24 20 20)" stroke="#d9b45b" stroke-width=".8" opacity=".6"/><circle cx="20" cy="20" r="5.2" stroke="#efe7d4" stroke-width="1.1"/><circle cx="20" cy="20" r="1.9" fill="#d9b45b"/><circle cx="34.6" cy="11.2" r="2.1" fill="#efe7d4"/><circle cx="6.5" cy="28.4" r="1.5" fill="#d9b45b"/></svg>
+    <span><b>奶蛙宇宙</b><i>NAIWA VERSE</i></span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="index.html">首页</a>
+    <a class="on" href="atlas.html">星图</a>
+    <a href="history.html">前世今生</a>
+    <a href="collect.html">全网搜集</a>
+    <a href="atlas.html#search">检索</a>
+  </nav>
+  <div class="top-right">
+    <a class="top-search" href="atlas.html#search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg>搜索</a>
+    <span class="gh"><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a> <b>★ 45</b></span>
+    <button class="menu-btn" aria-label="打开菜单" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<div class="atlas-head">
+  <div>
+    <div class="eyebrow">STAR ATLAS · 星图</div>
+    <h1>十五个星座，<em>四百零八颗星</em></h1>
+  </div>
+  <div class="side">这是奶蛙宇宙的索引层：每一颗星是一份登记在册的素材。按星座浏览，或直接检索编号、标题、作者与出处。</div>
+</div>
+
+<div class="filters" id="search">
+  <div class="chips" id="chips"></div>
+  <div class="filters-r">
+    <label class="atlas-search">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg>
+      <input id="q" type="search" placeholder="搜索 408 颗星体：编号 / 标题 / 出处…" aria-label="搜索星体" autocomplete="off">
+    </label>
+    <div class="viewtog" id="viewtog"><span data-view="orbit" class="on">星图视图</span><span data-view="grid">方格视图</span></div>
+  </div>
+</div>
+
+<div id="orbitView">
+  <div class="skymap-wrap">
+    <div class="map-tag">FIG. 01 · <b>全星图</b> / 15 CONSTELLATIONS</div>
+    <div class="map-corner">RA 00h — 24h<br><b>408 颗星体 · 2026.12 编目</b></div>
+    <svg id="skymap" viewBox="0 0 1312 560" preserveAspectRatio="xMidYMid meet" role="img" aria-label="十五个星座的全星图"></svg>
+  </div>
+  <div class="map-hint">← 左右滑动查看全星图 →</div>
+
+  <div class="zone-head">
+    <div class="l">
+      <h3 id="zoneName">圣典名画</h3>
+      <span class="en" id="zoneEn">CLASSIC MASTERS</span>
+      <span class="meta" id="zoneMeta"></span>
+    </div>
+    <a class="more" id="zoneAll" href="#">全部 62 件 <span>→</span></a>
+  </div>
+  <div class="orbit-stage">
+    <svg class="arc" viewBox="0 0 1312 520" fill="none" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M -30 405 C 240 300, 430 150, 656 138 C 880 126, 1090 240, 1342 392" stroke="rgba(217,180,91,.32)" stroke-width="1" stroke-dasharray="2 8"/>
+      <path d="M -30 417 C 240 312, 430 162, 656 150 C 880 138, 1090 252, 1342 404" stroke="rgba(239,231,212,.08)" stroke-width="1"/>
+      <circle cx="656" cy="138" r="4" fill="#d9b45b"/><circle cx="656" cy="138" r="12" fill="none" stroke="rgba(217,180,91,.45)" stroke-width="1"/>
+      <circle cx="286" cy="255" r="2.4" fill="#efe7d4" opacity=".7"/><circle cx="1026" cy="245" r="2.4" fill="#efe7d4" opacity=".7"/>
+    </svg>
+    <div class="orbit-row" id="orbitRow"></div>
+  </div>
+
+  <div class="zone-head" style="margin-top:46px">
+    <div class="l">
+      <h3 style="font-size:24px">档案条目</h3>
+      <span class="en">INDEX CARDS</span>
+      <span class="meta">同样的星体，换成文字档案的读法</span>
+    </div>
+    <a class="more" href="#search">打开检索 <span>→</span></a>
+  </div>
+  <div class="records" id="records"></div>
+  <button class="loadmore hidden" id="loadRecords">展开更多档案</button>
+</div>
+
+<div id="gridView" class="hidden">
+  <div class="result-line" id="resultLine"></div>
+  <div class="vgrid" id="vgrid"></div>
+  <button class="loadmore hidden" id="loadGrid">加载更多星体</button>
+</div>
+
+<div class="empty hidden" id="empty">没有找到匹配的星体。换个关键词，或回到 <a href="atlas.html" style="color:var(--gold)">完整星图</a>。</div>
+
+<footer class="footer">
+  <div class="f-brand">奶蛙宇宙<span>NAIWA VERSE</span></div>
+  <div class="f-note">星图视图 · 15 个星座 / 408 颗星体 · 编目持续更新，来源与授权逐条登记</div>
+  <div class="f-links"><a href="atlas.html">星图</a><a href="history.html">前世今生</a><a href="collect.html">全网搜集</a><a href="atlas.html#search">检索</a><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a></div>
+</footer>
+
+</div>
+</div>
+<script src="stars.js"></script>
+<script src="nv.js"></script>
+<script>
+(function(){
+  const esc=NV.esc, enc=NV.enc;
+  const $=id=>document.getElementById(id);
+  const qs=NV.qs();
+  const state={
+    zone: qs.get('zone') || 'classic',
+    type: 'all',
+    q: (qs.get('q')||'').trim(),
+    view: (qs.get('q')||'').trim() ? 'grid' : 'orbit',
+    recordLimit: 12,
+    gridLimit: 24
+  };
+  let M=null;
+  const KIND=NV.KIND;
+
+  // ---------- sky map ----------
+  const LAYOUT=[
+    {x:560,y:232,r:66,n:11},{x:915,y:150,r:42,n:7},{x:1080,y:345,r:50,n:10},{x:790,y:418,r:38,n:6},
+    {x:420,y:418,r:38,n:6},{x:188,y:248,r:50,n:10},{x:330,y:118,r:42,n:8},{x:660,y:92,r:33,n:6},
+    {x:1188,y:118,r:22,n:4},{x:1242,y:255,r:24,n:4},{x:968,y:478,r:34,n:7},{x:132,y:452,r:24,n:4},
+    {x:512,y:512,r:17,n:3},{x:1186,y:474,r:17,n:3},{x:818,y:300,r:15,n:2}
+  ];
+  function renderSky(m, zoneId){
+    const NS='http://www.w3.org/2000/svg';
+    const svg=$('skymap'); svg.innerHTML='';
+    function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);(parent||svg).appendChild(e);return e;}
+    let seed=4242; const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+    const g=el('g',{'pointer-events':'none'});
+    const cx=656, cy=286;
+    [72,150,232,318,400].forEach((r,i)=>{el('circle',{cx,cy,r,fill:'none',stroke:i===2?'rgba(217,180,91,.20)':'rgba(239,231,212,.07)','stroke-width':1,'stroke-dasharray':i%2?'1 7':'none'},g)});
+    el('path',{d:'M0 286H1312M656 0V560',stroke:'rgba(239,231,212,.06)','stroke-width':1},g);
+    for(let a=0;a<360;a+=15){const rad=a*Math.PI/180; const x1=cx+Math.cos(rad)*400, y1=cy+Math.sin(rad)*400; const x2=cx+Math.cos(rad)*(a%45===0?388:394), y2=cy+Math.sin(rad)*(a%45===0?388:394); el('line',{x1,y1,x2,y2,stroke:'rgba(217,180,91,.35)','stroke-width':1},g);}
+    const defs=el('defs',{});
+    const grad=(id,c)=>{const rg=el('radialGradient',{id},defs); el('stop',{offset:'0%','stop-color':c,'stop-opacity':.34},rg); el('stop',{offset:'100%','stop-color':c,'stop-opacity':0},rg);};
+    grad('gGold','#d9b45b'); grad('gBlue','#5b7cb5'); grad('gRed','#a34a32');
+    el('ellipse',{cx:560,cy:235,rx:230,ry:160,fill:'url(#gGold)',opacity:.5},g);
+    el('ellipse',{cx:1050,cy:420,rx:260,ry:160,fill:'url(#gBlue)',opacity:.5},g);
+    el('ellipse',{cx:200,cy:430,rx:220,ry:150,fill:'url(#gRed)',opacity:.35},g);
+
+    m.categories.forEach((c,i)=>{
+      const L=LAYOUT[i]; const hl=(c.id===zoneId);
+      const cg=el('g',{class:'cluster','data-zone':c.id,tabindex:'0',role:'button','aria-label':c.name+' '+c.count+' 件','pointer-events':'all'});
+      el('circle',{cx:L.x,cy:L.y+L.r*0.55,r:L.r+44,fill:'rgba(0,0,0,0)','stroke-width':0},cg);
+      if(hl){
+        el('circle',{cx:L.x,cy:L.y,r:L.r+34,fill:'none',stroke:'rgba(217,180,91,.35)','stroke-width':1,'stroke-dasharray':'2 6'},cg);
+        el('circle',{cx:L.x,cy:L.y,r:L.r+22,fill:'none',stroke:'rgba(217,180,91,.22)','stroke-width':1},cg);
+      }
+      const pts=[];
+      for(let k=0;k<L.n;k++){ const ang=rnd()*Math.PI*2, rr=Math.sqrt(rnd())*L.r*0.92; pts.push([L.x+Math.cos(ang)*rr, L.y+Math.sin(ang)*rr]); }
+      const ordered=[...pts].sort((a,b)=>Math.atan2(a[1]-L.y,a[0]-L.x)-Math.atan2(b[1]-L.y,b[0]-L.x));
+      el('polyline',{points:ordered.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' '),fill:'none',stroke:hl?'rgba(241,210,140,.6)':'rgba(217,180,91,.42)','stroke-width':1},cg);
+      pts.forEach((p,k)=>{ if(k===0){ el('circle',{cx:p[0],cy:p[1],r:8,fill:'rgba(217,180,91,.16)'},cg); el('circle',{cx:p[0],cy:p[1],r:3.2,fill:'#f5e7c6'},cg);} else el('circle',{cx:p[0],cy:p[1],r:hl?2:1.7,fill:'#ead7a8',opacity:.9},cg); });
+      const ly=L.y+L.r+26;
+      const t=el('text',{x:L.x,y:ly,'text-anchor':'middle','font-family':'Noto Serif CJK SC,serif','font-size':hl?20:14,fill:hl?'#f1d28c':'#e2d9c5','letter-spacing':hl?'3':'1.5'},cg); t.textContent=c.name;
+      if(hl){
+        const t2=el('text',{x:L.x,y:ly+22,'text-anchor':'middle','font-family':'Noto Sans CJK SC,sans-serif','font-size':10,fill:'#b9b09f','letter-spacing':2.2},cg); t2.textContent=String(c.index).padStart(2,'0')+' · '+c.count+' 件 · '+c.desc;
+        const pw=118,px=L.x-pw/2,py=ly+38;
+        el('rect',{x:px,y:py,width:pw,height:28,rx:14,fill:'rgba(217,180,91,.14)',stroke:'rgba(217,180,91,.55)','stroke-width':1},cg);
+        const t3=el('text',{x:L.x,y:py+18,'text-anchor':'middle','font-family':'Noto Sans CJK SC,sans-serif','font-size':11,fill:'#f1d28c','letter-spacing':1.5},cg); t3.textContent='进入星区 →';
+      }else{
+        const t2=el('text',{x:L.x,y:ly+15,'text-anchor':'middle','font-family':'Noto Sans CJK SC,sans-serif','font-size':9.5,fill:'#8f8676','letter-spacing':2},cg); t2.textContent=c.count+' 件';
+      }
+      cg.addEventListener('click',()=>selectZone(c.id));
+      cg.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){e.preventDefault();selectZone(c.id);} });
+    });
+    el('path',{d:'M24 24h18M24 24v18M1288 24h-18M1288 24v18M24 536h18M24 536v-18M1288 536h-18M1288 536v-18',stroke:'rgba(217,180,91,.55)','stroke-width':1},g);
+  }
+
+  // ---------- orbit row ----------
+  const SLOTS=[
+    {cls:'o1',bh:112,bw:280},{cls:'o2',bh:182,bw:340},{cls:'o3 big',bh:300,bw:470},{cls:'o4',bh:162,bw:300},{cls:'o5',bh:112,bw:280}
+  ];
+  function pickFive(n){
+    if(n<=5) return Array.from({length:n},(_,i)=>i);
+    const idx=[0, Math.round((n-1)*.24), Math.round((n-1)*.5), Math.round((n-1)*.76), n-1];
+    return [...new Set(idx)];
+  }
+  function renderOrbit(m, cat){
+    const items=m.items.filter(x=>x.category===cat.id);
+    const picks=pickFive(items.length).map(i=>items[i]);
+    const row=$('orbitRow');
+    row.innerHTML = picks.map((it,k)=>{
+      const S=SLOTS[k] || SLOTS[0];
+      const ratio=(it.width&&it.height)? it.width/it.height : 1.6;
+      let h=S.bh, w=h*ratio;
+      if(w>S.bw){ w=S.bw; h=w/ratio; }
+      const label = k===Math.floor(picks.length/2) && it.title==='星月夜' ? ' · 主星' : '';
+      return `<a class="orb ${S.cls}" href="${NV.workUrl(it)}" aria-label="${esc(it.title)}">
+        <div class="dot"></div>
+        <div class="frame" style="height:${Math.round(h)}px"><img src="${NV.thumbOf(it)}" style="height:${Math.round(h)}px" alt="${esc(it.title)}"></div>
+        <div class="cap"><div class="no">${it.no}${label}</div><div class="tt">${esc(it.title)}</div><div class="mt">${NV.sizeText(it)} · ${esc(NV.licenseShort(it.license))}</div></div></a>`;
+    }).join('');
+  }
+
+  // ---------- records ----------
+  function recordHtml(it){
+    return `<a class="rec" href="${NV.workUrl(it)}">
+      <div class="no">${it.no}</div>
+      <div class="th"><img src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div>
+      <div class="tt"><b>${esc(it.title)}</b><span>${esc(it.narrative)}</span></div>
+      <div class="mt">星座 ${esc(it.categoryName)} · ${NV.sizeText(it)}<br>来源 ${esc(it.source)} · 授权 ${esc(NV.licenseShort(it.license))}</div>
+      <div class="go">查看档案 →</div></a>`;
+  }
+  function typeOf(it){ return it.type; }
+  function renderRecords(){
+    const cat=M.categories.find(c=>c.id===state.zone) || M.categories[0];
+    let items=M.items.filter(x=>x.category===cat.id && (state.type==='all'||typeOf(x)===state.type));
+    const shown=items.slice(0,state.recordLimit);
+    $('records').innerHTML = shown.length ? shown.map(recordHtml).join('') : '<div class="empty">这个星座里暂时没有这类星体。试试别的筛选。</div>';
+    $('loadRecords').classList.toggle('hidden', items.length<=state.recordLimit);
+    $('loadRecords').textContent = `展开更多档案 · 已显示 ${shown.length} / ${items.length}`;
+  }
+
+  // ---------- grid ----------
+  function gridItem(it){
+    const kind = it.type==='image' ? '' : `<span class="kind">${KIND[it.type]||''}</span>`;
+    return `<a class="vcard" href="${NV.workUrl(it)}">
+      <div class="frame">${kind}<img src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div>
+      <div class="no">${it.no}</div><div class="tt">${esc(it.title)}</div>
+      <div class="mt">${esc(it.categoryName)} · ${NV.sizeText(it)}</div></a>`;
+  }
+  function filtered(){
+    const q=state.q.toLowerCase();
+    return M.items.filter(it=>{
+      if(state.type!=='all' && it.type!==state.type) return false;
+      if(!q) return true;
+      return [it.no,it.title,it.categoryName,it.narrative,it.source,it.license,it.categoryEn].some(s=>String(s||'').toLowerCase().includes(q));
+    });
+  }
+  function renderGrid(){
+    const items=filtered();
+    const shown=items.slice(0,state.gridLimit);
+    $('vgrid').innerHTML=shown.map(gridItem).join('');
+    $('resultLine').innerHTML=`${state.q? `搜索「${esc(state.q)}」 · `:''}${state.type==='all'?'全部':(KIND[state.type]||'')}星体 <b style="color:var(--gold2);font-weight:400">${items.length}</b> 颗 · 当前显示 ${shown.length} 颗`;
+    $('loadGrid').classList.toggle('hidden', items.length<=state.gridLimit);
+    $('loadGrid').textContent=`加载更多星体 · 已显示 ${shown.length} / ${items.length}`;
+    $('empty').classList.toggle('hidden', items.length>0);
+  }
+
+  // ---------- state switches ----------
+  function syncChrome(){
+    document.querySelectorAll('#chips .chip').forEach(c=>c.classList.toggle('on',c.dataset.type===state.type));
+    document.querySelectorAll('#viewtog span').forEach(s=>s.classList.toggle('on',s.dataset.view===state.view));
+    $('orbitView').classList.toggle('hidden', state.view!=='orbit');
+    $('gridView').classList.toggle('hidden', state.view!=='grid');
+    const q=$('q'); if(q.value!==state.q) q.value=state.q;
+  }
+  function pushUrl(){
+    const p=new URLSearchParams();
+    if(state.view==='grid' && state.q) p.set('q',state.q);
+    else if(state.view==='orbit') p.set('zone',state.zone);
+    const u=location.pathname + (p.toString()? '?'+p.toString():'') + (location.hash==='#search'?'#search':'');
+    history.replaceState(null,'',u);
+  }
+  function renderOrbitZone(){
+    const cat=M.categories.find(c=>c.id===state.zone) || M.categories[0];
+    state.zone=cat.id;
+    const items=M.items.filter(x=>x.category===cat.id);
+    const filteredItems=items.filter(x=>state.type==='all'||typeOf(x)===state.type);
+    $('zoneName').textContent=cat.name;
+    $('zoneEn').textContent=(cat.en||'').toUpperCase();
+    $('zoneMeta').textContent=`${String(cat.index).padStart(2,'0')} / ${cat.count} 件 · ${cat.desc}`;
+    $('zoneAll').innerHTML=`全部 ${items.length} 件 <span>→</span>`;
+    renderSky(M,cat.id);
+    renderOrbit(M,cat);
+    renderRecords();
+  }
+  function selectZone(id){
+    state.zone=id; state.view='orbit'; state.q=''; state.recordLimit=12;
+    syncChrome(); renderOrbitZone(); pushUrl(); if(NV.drawStars) NV.drawStars();
+  }
+  function render(){
+    syncChrome();
+    if(state.view==='grid'){ renderGrid(); } else { renderOrbitZone(); }
+    if(NV.drawStars) NV.drawStars();
+  }
+
+  NV.load().then(m=>{
+    M=m;
+    // chips
+    const counts={all:m.total,image:0,gif:0,video:0,audio:0};
+    m.items.forEach(it=>counts[it.type]=(counts[it.type]||0)+1);
+    $('chips').innerHTML = [['all','全部',counts.all],['image','图片',counts.image],['gif','动图',counts.gif],['video','视频',counts.video],['audio','音频',counts.audio]]
+      .map(([t,n,c])=>`<button class="chip${t==='all'?' on':''}" data-type="${t}">${n} <b>${c}</b></button>`).join('');
+    document.querySelectorAll('#chips .chip').forEach(ch=>ch.addEventListener('click',()=>{
+      state.type=ch.dataset.type; state.recordLimit=12; state.gridLimit=24;
+      if(state.view==='orbit' && state.type!=='all') renderRecords(); else render();
+    }));
+    // view toggle
+    document.querySelectorAll('#viewtog span').forEach(sp=>sp.addEventListener('click',()=>{
+      state.view=sp.dataset.view; state.gridLimit=24; state.recordLimit=12;
+      if(state.view==='grid' && !state.q && state.type!=='all'){ /* keep filters */ }
+      render(); pushUrl();
+    }));
+    // search
+    let t; $('q').addEventListener('input',e=>{
+      clearTimeout(t); t=setTimeout(()=>{
+        state.q=e.target.value.trim(); state.gridLimit=24;
+        state.view = state.q ? 'grid' : 'orbit';
+        render(); pushUrl();
+      },200);
+    });
+    $('loadRecords').addEventListener('click',()=>{ state.recordLimit+=12; renderRecords(); });
+    $('loadGrid').addEventListener('click',()=>{ state.gridLimit+=24; renderGrid(); });
+    $('zoneAll').addEventListener('click',e=>{ e.preventDefault(); state.recordLimit=9999; renderRecords(); document.querySelector('#records').scrollIntoView({behavior:'smooth'}); });
+    // initial
+    if(!m.categories.some(c=>c.id===state.zone)) state.zone='classic';
+    render(); pushUrl();
+    if(location.hash==='#search'){ setTimeout(()=>$('q').focus({preventScroll:true}), 150); }
+  }).catch(e=>{
+    console.error(e);
+    $('empty').classList.remove('hidden'); $('empty').textContent='素材清单加载失败：'+e.message;
+  });
+})();
+</script>
+</body>
+</html>

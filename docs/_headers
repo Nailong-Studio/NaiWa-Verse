@@ -1,0 +1,52 @@
+# Cloudflare Pages headers · Naiwa Verse
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/preview/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/thumbs/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/classic/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/art/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/emotes/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/poses/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/poses-wall/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/pet/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/hd/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/4k/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/mobile/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/frames/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/videos/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/fan-videos/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/audio/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/laugh-gallery/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/assets/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
