@@ -1,6 +1,6 @@
 # 奶蛙宇宙 · NAIWA VERSE
 
-**从一次 AI 误读开始的非官方档案馆：2126 件藏品、15 个星座、前世今生与全网搜集素材。**
+**从一次 AI 误读开始的非官方档案馆：2189 件藏品、15 个星座、前世今生与全网搜集素材。**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
 [![Mirror](https://img.shields.io/badge/mirror-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nailong-studio.github.io/NaiWa-Verse/)
@@ -19,14 +19,15 @@
 - **星体** = 每一件登记在册的素材，编号 `NW-<星座序号>-<三位序号>`（如 `NW-1-037`）
 - **轨道** = 前世今生的编年史
 
-站内有六个页面：
+站内有七个页面：
 
 | 页面 | 路径 | 内容 |
 | --- | --- | --- |
 | 首页 · 星门 | `docs/index.html` | 主星《星月夜》、搜索、十五星座索引、编年前瞻、最新入库 |
 | 星图 | `docs/atlas.html` | 十五星座全星图（可点击）、星座轨道陈列、档案条目、方格视图与全站检索 |
 | 星体档案 | `docs/work.html?id=NW-1-037` | 大图 / 视频 / 音频、编号、来源、授权、登记卡与同星座推荐 |
-| 前世今生 | `docs/history.html` | 2024.10.02 星野 AI 误读 → 2026.11 出海的八个里程碑，每个节点标注证据强度与出处 |
+| 奶家人 | `docs/family.html` | 37 位奶家人、39 条关系：可拖拽物理星图、角色档案与馆藏图、3D 奶蛙本尊展位（PBR 贴图）与成员名录 |
+| 前世今生 | `docs/history.html` | 2020 奶龙前史 → 2024.10.02 星野 AI 误读 → 2026.12 律师声明与图谱上线的十一个里程碑，每个节点标注证据强度与出处 |
 | 全网搜集 | `docs/collect.html` | 来源账本：每一条外部来源、作者、许可与件数，以及外部星体一览 |
 | 外链总账 | `docs/links.html` | 63 条站外链接：B 站原创动画、手书、橡皮泥/黏土手工 UP 主、抖音/小红书分享与 GIF 图库入口，只登记地址 |
 
@@ -34,7 +35,7 @@
 
 ## 素材总清单
 
-- **唯一事实源**：`docs/assets.json`（2126 件 · 15 个星座 · 每件含编号、标题、叙事、文件、缩略图、预览图、来源、授权、同名登记卡）
+- **唯一事实源**：`docs/assets.json`（2189 件 · 15 个星座 · 每件含编号、标题、叙事、文件、缩略图、预览图、来源、授权、同名登记卡）
 - **原图**：`docs/<星座目录>/`（与同名 `.txt` 登记卡一起）
 - **缩略图**：`docs/thumbs/`（最大 480px）
 - **预览图**：`docs/preview/`（最大 1600px，WebP）
@@ -47,9 +48,12 @@
 ```
 .
 ├── docs/                 ← 直接发布的静态站（Cloudflare Pages / GitHub Pages 都指向这里）
-│   ├── index.html  atlas.html  work.html  history.html  collect.html  404.html
-│   ├── nv.css  nv.js  stars.js
-│   ├── assets.json       ← 2126 件总清单（唯一事实源）
+│   ├── index.html  atlas.html  family.html  work.html  history.html  collect.html  links.html  404.html
+│   ├── family.json  links.json        ← 奶家人关系数据（37 节点 / 39 边）、外链总账
+│   ├── family-3d.js  vendor/          ← 3D 展位与本地 three.js 模块
+│   ├── family/avatars/  family/tex/   ← 37 张角色头像、PBR 贴图与星云环境图
+│   ├── nv.css  nv.js  stars.js  ← 样式、全站脚本、活星野（星尘指针物理）
+│   ├── assets.json       ← 2189 件总清单（唯一事实源）
 │   ├── preview/ thumbs/  ← 网页预览图与缩略图
 │   ├── classic/ art/ emotes/ poses/ poses-wall/ pet/ hd/ 4k/ mobile/
 │   ├── frames/ videos/ fan-videos/ audio/ assets/ laugh-gallery/   ← 原图 + 同名 .txt 登记卡
@@ -64,7 +68,7 @@
 
 ```bash
 python3 scripts/check_site.py
-# → 清单 2126 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
+# → 清单 2189 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
 # 本地预览
 python3 -m http.server 8765 --directory docs
 ```

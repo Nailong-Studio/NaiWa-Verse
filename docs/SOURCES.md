@@ -358,3 +358,19 @@ NaiwaPixel 为[像素奶蛙数字博物馆](https://naiwapixel.github.io/)的「
 ### 三、页面与门禁
 
 - 所有页面主导航新增「外链」；`collect.html` 站外视频区改为 2 支代表短片 + 外链总账入口；`docs/assets.json` 版本 1.3.1 / 2126 件；`scripts/check_site.py` 校验 2126；首页 / 星图 / README / CONTRIBUTING / Manifest 同步 2126；`collect.html` 初始统计 2126 / 1797 / 17。
+
+
+---
+
+## 十四、v1.4.0 · 奶家人关系图谱与 63 件角色图（2189 件）
+
+- **新增馆藏 63 件**：全部来自社区投稿仓库 [lin-alg/NaiLoong](https://github.com/lin-alg/NaiLoong)（投稿人 @Musemantic，图片许可为社区共有、自由使用需注明来源/商用需原作者同意），与 v1.3.1 馆藏逐件比对无标题与字节重复：
+  - `naidan` 8 件（奶蛋）：7 件入表情收藏（`NW-3-`），1 件入艺术场景（`NW-7-`）；其中 1 件此前已作奶蛋画廊首图 `NW-3-031`。
+  - `nai-emblem` 22 件（高校奶校徽）：全部入表情收藏，文件前缀 `奶校徽-`，编号 `NW-3-…`，描述注明每张校徽上的学校/文字信息（无法辨认的写“文字不可辨”）。
+  - `others` 33 件（奶鸡、奶龙、奶猫、奶鲸、奶狗、奶鼠、奶龟、奶蛇、奶羊驼、奶企鹅、奶兔、奶水豚、奶狐、奶霸与十二生肖等）：32 件入表情收藏、1 件入艺术场景；文件前缀 `奶家人-`。
+  - 每件仍配同名 `.txt` 登记卡（注明原始路径、SHA-256、来源与许可）及缩略图/预览图；分类计数：classic 183、laugh-gallery 51、emotes 650、poses 24、poses-wall 24、pet 79、art 1084、hd 22、4k 5、mobile 6、frames 35、videos 6、fan-videos 5、audio 14、assets 1。
+- **奶家人关系数据 `docs/family.json`**：37 个节点、39 条关系（来源：官方家族 milkyfrog.com「奶氏家族 No.00–16」、微博/小红书流传的《奶家族谱》、lin-alg/NaiLoong 的 naidan/others 分类、社区梗）。字段含 `id/name/en/tier/group/tagline/desc/traits/avatar/gallery/galleryTotal/hasMore/aliases/external/avatarCredit`。节点分五组：core（核心家族）、variant（衍生形态）、bio（奶科生物）、zodiac（十二生肖）、fan（高校/社群）。
+- **角色头像 `docs/family/avatars/*.webp` 37 张**：17 张为 milkyfrog.com 官方家族头像（`static.milkyfrog.com/assets/family/fam-00..16-*.webp`，仅作角色识别、版权归官方）；其余 20 张由馆藏缩略图或官方家族头像派生（奶龙、奶霸、奶校徽与奶科生物等）。26 个节点带馆藏画廊（共 91 件关联），11 个节点仅有官方/派生头像并在页面明确标注“暂未找到更多开源馆藏”。
+- **3D 展位素材 `docs/family/tex/`**：皮肤 albedo/normal/rough（1024²）、肚皮 albedo/normal/rough（512²）、眼睛贴图（512²）、星云环境全景图（2048×1024）与静态回退图 `naiwa-3d-fallback.webp`，均为本站用 numpy/PIL 程序化生成/实拍截图，不含第三方素材；`docs/vendor/three.module.min.js` 为本地打包的 three.js r160（MIT），无 CDN 依赖。
+- **外链总账**：v1.3.1 的 63 条站外链接保持不变，详见 `docs/links.json`。
+- **“狼爸/奶爸”核对**：公开检索未发现与奶蛙相关的“狼爸”角色；按读音与上下文，更可能指奶龙/奶龙创作者谢承恩（媒体称“奶龙之父/奶爸”）。历史页已补 2020 奶龙前史、2026.02 Seedance 2.0、2026.12.16 律师声明三个节点并标注来源；不虚构不存在的“狼爸”条目。

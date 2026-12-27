@@ -1,0 +1,1612 @@
+{
+ "version": "1.4.0",
+ "updated": "2026-12-27",
+ "title": "奶家人关系图谱",
+ "intro": "奶蛙不是一只蛙在战斗：2026 年网友围绕它造出了“奶家人”。这里有 37 位成员、39 条关系、官方家族头像与馆藏图片，点击任意成员查看关系与画廊。",
+ "nodes": [
+  {
+   "id": "naiwa",
+   "name": "奶蛙",
+   "en": "Naiwa · Milky Frog",
+   "tier": 0,
+   "group": "core",
+   "tagline": "奶家开创者",
+   "desc": "奶蛙是 2024 年 10 月一次 AI 生图偏差的产物：网友“纲手【百豪】”在星野创建奶龙智能体时，模型把奶龙与青蛙特征拼在一起，留下了梨形身材、绿圈大眼、大肚皮的怪形象。2026 年 Seedance 2.0 把它做成捧腹大笑的动态梗后，奶蛙迅速席卷抖音、B 站、小红书，并演化出“奶家人”家族。",
+   "traits": [
+    "绿圈黑瞳",
+    "奶油黄皮肤",
+    "大肚皮",
+    "捧腹大笑"
+   ],
+   "avatar": "family/avatars/naiwa.webp",
+   "gallery": [
+    "NW-1-040",
+    "NW-1-057",
+    "NW-1-015",
+    "NW-2-002",
+    "NW-2-014",
+    "NW-2-023",
+    "NW-2-024",
+    "NW-2-025",
+    "NW-3-001",
+    "NW-3-008",
+    "NW-3-063",
+    "NW-3-067",
+    "NW-7-005",
+    "NW-7-002",
+    "NW-7-049",
+    "NW-13-004",
+    "NW-14-001",
+    "NW-14-003"
+   ],
+   "galleryTotal": 18,
+   "hasMore": false,
+   "aliases": [
+    "Milky Frog",
+    "奶娃"
+   ],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶蛙"
+    },
+    {
+     "label": "B 站搜索 奶蛙",
+     "url": "https://search.bilibili.com/all?keyword=奶蛙"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "nailong",
+   "name": "奶龙",
+   "en": "Nailong",
+   "tier": 0,
+   "group": "core",
+   "tagline": "原型 · 视觉母体",
+   "desc": "奶龙是第七印象文化传媒（深圳）有限公司于 2020 年推出的原创动画角色，一只流落地球的外星幼龙，圆滚滚的黄色身体和大肚皮是奶蛙的视觉母体。奶龙创作者谢承恩（媒体称“奶龙之父/奶爸”）带队设计了这一 IP；2026-12-16 权利方声明称奶蛙系基于奶龙美术作品的网友二创。",
+   "traits": [
+    "2020 年诞生",
+    "外星幼龙",
+    "第七印象",
+    "奶蛙原型"
+   ],
+   "avatar": "family/avatars/nailong.webp",
+   "gallery": [
+    "NW-3-620",
+    "NW-3-642",
+    "NW-2-025"
+   ],
+   "galleryTotal": 3,
+   "hasMore": false,
+   "aliases": [
+    "奶龙本龙"
+   ],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶龙"
+    },
+    {
+     "label": "B 站搜索 奶龙",
+     "url": "https://search.bilibili.com/all?keyword=奶龙"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "xiao-naiwa",
+   "name": "小奶蛙",
+   "en": "Little Naiwa",
+   "tier": 1,
+   "group": "core",
+   "tagline": "小号幼年形态",
+   "desc": "小奶蛙是奶蛙的小号/幼年版本，头身更圆、四肢更短，官方家族编号 No.01；它的表情包使用面很广，常被当成“可爱版奶蛙”。",
+   "traits": [
+    "小号奶蛙",
+    "圆头短手",
+    "家族 No.01"
+   ],
+   "avatar": "family/avatars/xiao-naiwa.webp",
+   "gallery": [
+    "NW-1-149",
+    "NW-3-008",
+    "NW-3-022",
+    "NW-3-029",
+    "NW-3-084",
+    "NW-3-093",
+    "NW-3-094",
+    "NW-3-095",
+    "NW-7-002",
+    "NW-7-060",
+    "NW-7-1024"
+   ],
+   "galleryTotal": 11,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=小奶蛙"
+    },
+    {
+     "label": "B 站搜索 小奶蛙",
+     "url": "https://search.bilibili.com/all?keyword=小奶蛙"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naidan",
+   "name": "奶蛋",
+   "en": "Nai-dan / Andy",
+   "tier": 1,
+   "group": "core",
+   "tagline": "奶鸡下的蛋",
+   "desc": "奶蛋是圆滚滚的浅黄色蛋形角色，绿圈大眼、没有明显四肢；源仓库写它“奶鸡下的蛋，能量巨大。安~迪~”。它常与奶蛙一起出镜，语音“安~迪~”也来自奶蛋而不是奶蛙。",
+   "traits": [
+    "蛋形身体",
+    "安~迪~",
+    "奶鸡所生",
+    "奶蛙搭档"
+   ],
+   "avatar": "family/avatars/naidan.webp",
+   "gallery": [
+    "NW-3-031",
+    "NW-3-590",
+    "NW-3-591",
+    "NW-3-592",
+    "NW-3-593",
+    "NW-3-594",
+    "NW-3-595",
+    "NW-3-596",
+    "NW-7-1083"
+   ],
+   "galleryTotal": 9,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶蛋"
+    },
+    {
+     "label": "B 站搜索 奶蛋",
+     "url": "https://search.bilibili.com/all?keyword=奶蛋"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naishu",
+   "name": "奶鼠",
+   "en": "Nai-shu",
+   "tier": 1,
+   "group": "core",
+   "tagline": "欢喜冤家 · 贪吃",
+   "desc": "奶鼠是圆耳朵、细长尾巴的鼠形成员，官方家族 No.03；在家族谱里与奶蛙是欢喜冤家、贪吃，也和奶粉互相拌嘴、常和奶狗一起玩。",
+   "traits": [
+    "大圆耳",
+    "细尾巴",
+    "贪吃",
+    "欢喜冤家"
+   ],
+   "avatar": "family/avatars/naishu.webp",
+   "gallery": [
+    "NW-3-625",
+    "NW-3-637",
+    "NW-3-645"
+   ],
+   "galleryTotal": 3,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶鼠"
+    },
+    {
+     "label": "B 站搜索 奶鼠",
+     "url": "https://search.bilibili.com/all?keyword=奶鼠"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naifen",
+   "name": "奶粉",
+   "en": "Nai-fen",
+   "tier": 2,
+   "group": "core",
+   "tagline": "粉色奶油肚",
+   "desc": "奶粉是粉色皮肤、浅色肚皮的成员，在家族谱里和奶鼠是欢喜冤家，热度比奶鼠低一些。",
+   "traits": [
+    "粉色皮肤",
+    "奶油肚皮",
+    "奶鼠冤家"
+   ],
+   "avatar": "family/avatars/naifen.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶粉"
+    },
+    {
+     "label": "B 站搜索 奶粉",
+     "url": "https://search.bilibili.com/all?keyword=奶粉"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naigou",
+   "name": "奶狗",
+   "en": "Nai-gou",
+   "tier": 1,
+   "group": "core",
+   "tagline": "乐观爱笑的小狗",
+   "desc": "奶狗是垂耳、翘尾巴的黄色小狗，家族谱写它“比较靠谱、爱找奶鼠玩、乐观、一直在笑”，和奶鼠关系最好。",
+   "traits": [
+    "垂耳",
+    "爱笑",
+    "奶鼠好友"
+   ],
+   "avatar": "family/avatars/naigou.webp",
+   "gallery": [
+    "NW-3-624",
+    "NW-3-643"
+   ],
+   "galleryTotal": 2,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶狗"
+    },
+    {
+     "label": "B 站搜索 奶狗",
+     "url": "https://search.bilibili.com/all?keyword=奶狗"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naidou",
+   "name": "奶豆",
+   "en": "Nai-dou",
+   "tier": 2,
+   "group": "core",
+   "tagline": "体型最小",
+   "desc": "奶豆是家族里体型最小的圆头小黄球，官方家族 No.06；2026 年末热度上升。",
+   "traits": [
+    "圆头小黄球",
+    "体型最小",
+    "热度上升"
+   ],
+   "avatar": "family/avatars/naidou.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶豆"
+    },
+    {
+     "label": "B 站搜索 奶豆",
+     "url": "https://search.bilibili.com/all?keyword=奶豆"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naishi",
+   "name": "奶屎",
+   "en": "Nai-shi",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "螺旋造型成员",
+   "desc": "奶屎是层叠螺旋造型的奶家人，官方家族 No.07；因为“屎”的设定，喜欢和不喜欢的人两极分化。",
+   "traits": [
+    "螺旋造型",
+    "粉黑两极"
+   ],
+   "avatar": "family/avatars/naishi.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶屎"
+    },
+    {
+     "label": "B 站搜索 奶屎",
+     "url": "https://search.bilibili.com/all?keyword=奶屎"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "dounai",
+   "name": "豆奶",
+   "en": "Dou-nai",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "混血品种",
+   "desc": "豆奶是深发少女与奶蛙身体结合的“混血品种”，官方家族 No.08；网络上也常用“豆奶”指奶蛙与豆姐的 CP 梗。",
+   "traits": [
+    "人形少女头",
+    "混血品种",
+    "豆姐 CP 梗"
+   ],
+   "avatar": "family/avatars/dounai.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=豆奶"
+    },
+    {
+     "label": "B 站搜索 豆奶",
+     "url": "https://search.bilibili.com/all?keyword=豆奶"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naiji",
+   "name": "奶鸡",
+   "en": "Nai-ji",
+   "tier": 1,
+   "group": "core",
+   "tagline": "能下奶蛋的鸡",
+   "desc": "奶鸡是红鸡冠、黄羽毛的鸡形成员，官方家族 No.09；源仓库写它“可以生出奶蛋”，是奶蛋的“母亲”。",
+   "traits": [
+    "红鸡冠",
+    "尾羽",
+    "生下奶蛋"
+   ],
+   "avatar": "family/avatars/naiji.webp",
+   "gallery": [
+    "NW-3-619",
+    "NW-3-623",
+    "NW-3-633",
+    "NW-3-646"
+   ],
+   "galleryTotal": 4,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶鸡"
+    },
+    {
+     "label": "B 站搜索 奶鸡",
+     "url": "https://search.bilibili.com/all?keyword=奶鸡"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naigema",
+   "name": "奶格玛",
+   "en": "Nai-gema / Sigma",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "肌肉版 · 西格玛奶奶蛙",
+   "desc": "奶格玛是肌肉猛男造型的奶家人，托腮沉思、肌肉线条分明；在“奶家族谱”里也以“西格玛奶奶蛙”的名字出现，源自 Sigma 梗。",
+   "traits": [
+    "肌肉猛男",
+    "托腮沉思",
+    "Sigma 梗",
+    "别名西格玛奶奶蛙"
+   ],
+   "avatar": "family/avatars/naigema.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [
+    "西格玛奶奶蛙",
+    "Sigma 奶格玛"
+   ],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶格玛"
+    },
+    {
+     "label": "B 站搜索 奶格玛",
+     "url": "https://search.bilibili.com/all?keyword=奶格玛"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naimao",
+   "name": "奶猫",
+   "en": "Nai-mao",
+   "tier": 2,
+   "group": "core",
+   "tagline": "安静乖巧的小猫",
+   "desc": "奶猫是黄色小猫形态的成员，趴着时两只前爪收在胸前，安静乖巧；家族谱把它归为“比较冷门、可爱”。",
+   "traits": [
+    "猫耳",
+    "趴姿",
+    "冷门可爱"
+   ],
+   "avatar": "family/avatars/naimao.webp",
+   "gallery": [
+    "NW-3-621"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶猫"
+    },
+    {
+     "label": "B 站搜索 奶猫",
+     "url": "https://search.bilibili.com/all?keyword=奶猫"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naiyu",
+   "name": "奶鱼",
+   "en": "Nai-yu",
+   "tier": 2,
+   "group": "core",
+   "tagline": "鱼系成员",
+   "desc": "奶鱼是鱼形/鲸鱼尾造型的奶家人，官方家族 No.12；家族谱里属于比较冷门的鱼系成员。",
+   "traits": [
+    "鱼形",
+    "鲸尾",
+    "冷门"
+   ],
+   "avatar": "family/avatars/naiyu.webp",
+   "gallery": [
+    "NW-3-649"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶鱼"
+    },
+    {
+     "label": "B 站搜索 奶鱼",
+     "url": "https://search.bilibili.com/all?keyword=奶鱼"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "daer-naidou",
+   "name": "大耳奶兜",
+   "en": "Big-ear Naidou",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "白色大耳兔系",
+   "desc": "大耳奶兜有白色长兔耳、粉色内耳和浅色圆肚，官方家族 No.13，是家族里偏兔系/萌系的衍生形态。",
+   "traits": [
+    "白色大兔耳",
+    "粉色内耳",
+    "家族 No.13"
+   ],
+   "avatar": "family/avatars/daer-naidou.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=大耳奶兜"
+    },
+    {
+     "label": "B 站搜索 大耳奶兜",
+     "url": "https://search.bilibili.com/all?keyword=大耳奶兜"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naishen",
+   "name": "奶神",
+   "en": "Nai-shen",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "金色发光神格",
+   "desc": "奶神通体金黄发光、双手张开悬浮在空中，周身带光晕，官方家族 No.14，是神格化的衍生形态。",
+   "traits": [
+    "金色发光",
+    "悬浮",
+    "神格"
+   ],
+   "avatar": "family/avatars/naishen.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶神"
+    },
+    {
+     "label": "B 站搜索 奶神",
+     "url": "https://search.bilibili.com/all?keyword=奶神"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naitianshi",
+   "name": "奶天使",
+   "en": "Nai Angel",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "背生白翼的天使",
+   "desc": "奶天使背生白色羽翼、单手抬起像在飞行，官方家族 No.15，是天使化的衍生形态。",
+   "traits": [
+    "白色羽翼",
+    "飞行",
+    "天使"
+   ],
+   "avatar": "family/avatars/naitianshi.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶天使"
+    },
+    {
+     "label": "B 站搜索 奶天使",
+     "url": "https://search.bilibili.com/all?keyword=奶天使"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naitiaowa",
+   "name": "奶跳蛙",
+   "en": "Nai Tiaowa",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "弹跳小形态",
+   "desc": "奶跳蛙是圆滚滚、短手短脚的跳跃形态，官方家族 No.16，名字直接取自“跳蛙”。",
+   "traits": [
+    "圆球身体",
+    "短手短脚",
+    "弹跳"
+   ],
+   "avatar": "family/avatars/naitiaowa.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶跳蛙"
+    },
+    {
+     "label": "B 站搜索 奶跳蛙",
+     "url": "https://search.bilibili.com/all?keyword=奶跳蛙"
+    }
+   ],
+   "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
+  },
+  {
+   "id": "naiba",
+   "name": "奶霸",
+   "en": "Nai-ba",
+   "tier": 2,
+   "group": "fan",
+   "tagline": "自称奶蛙他哥",
+   "desc": "奶霸在社区图里写着“我是奶蛙他哥——奶霸”，常以披甲硬汉形象出现，是网友给奶蛙安排的“兄长”角色。",
+   "traits": [
+    "社区兄长",
+    "披甲硬汉"
+   ],
+   "avatar": "family/avatars/naiba.webp",
+   "gallery": [
+    "NW-3-635"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶霸"
+    },
+    {
+     "label": "B 站搜索 奶霸",
+     "url": "https://search.bilibili.com/all?keyword=奶霸"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naitu",
+   "name": "奶兔",
+   "en": "Nai-tu",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "长耳兔系冷门成员",
+   "desc": "奶兔出自“奶家族谱”的冷门区，长着两只竖起的大耳朵，家族谱只留下一句“都很冷”。",
+   "traits": [
+    "长耳",
+    "冷门区"
+   ],
+   "avatar": "family/avatars/naitu.webp",
+   "gallery": [
+    "NW-3-630",
+    "NW-3-640"
+   ],
+   "galleryTotal": 2,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶兔"
+    },
+    {
+     "label": "B 站搜索 奶兔",
+     "url": "https://search.bilibili.com/all?keyword=奶兔"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naicha",
+   "name": "奶茶",
+   "en": "Milk Tea",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "杯装奶茶拟物",
+   "desc": "奶茶是奶家族谱里的杯装奶茶拟物成员，常与奶瓶一起出现在冷门区。",
+   "traits": [
+    "杯装拟物",
+    "冷门区"
+   ],
+   "avatar": "family/avatars/naicha.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶茶"
+    },
+    {
+     "label": "B 站搜索 奶茶",
+     "url": "https://search.bilibili.com/all?keyword=奶茶"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naiping",
+   "name": "奶瓶",
+   "en": "Baby Bottle",
+   "tier": 2,
+   "group": "variant",
+   "tagline": "奶瓶拟物",
+   "desc": "奶瓶是奶家族谱里的奶瓶拟物成员，和奶茶一起属于冷门拟物区。",
+   "traits": [
+    "奶瓶拟物",
+    "冷门区"
+   ],
+   "avatar": "family/avatars/naiping.webp",
+   "gallery": [],
+   "galleryTotal": 0,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶瓶"
+    },
+    {
+     "label": "B 站搜索 奶瓶",
+     "url": "https://search.bilibili.com/all?keyword=奶瓶"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naixiaohui",
+   "name": "奶校徽",
+   "en": "Campus Emblem",
+   "tier": 2,
+   "group": "fan",
+   "tagline": "高校二创社群",
+   "desc": "奶校徽不是单一角色，而是“奶家人”在高校社群的衍生：各校同学把校徽、校名、校色与奶蛙/奶蛙家族结合，形成高校奶校徽与校园梗图。馆藏收录 22 张。",
+   "traits": [
+    "高校二创",
+    "校徽/校名",
+    "22 张馆藏"
+   ],
+   "avatar": "family/avatars/naixiaohui.webp",
+   "gallery": [
+    "NW-3-597",
+    "NW-3-598",
+    "NW-3-599",
+    "NW-3-600",
+    "NW-3-601",
+    "NW-3-602",
+    "NW-3-603",
+    "NW-3-604",
+    "NW-3-605",
+    "NW-3-606",
+    "NW-3-607",
+    "NW-3-608",
+    "NW-3-609",
+    "NW-3-610",
+    "NW-3-611",
+    "NW-3-612",
+    "NW-3-613",
+    "NW-3-614",
+    "NW-3-615",
+    "NW-3-616",
+    "NW-3-617",
+    "NW-3-618"
+   ],
+   "galleryTotal": 22,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶校徽"
+    },
+    {
+     "label": "B 站搜索 奶校徽",
+     "url": "https://search.bilibili.com/all?keyword=奶校徽"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naihaitun",
+   "name": "奶海豚",
+   "en": "Nai Dolphin",
+   "tier": 3,
+   "group": "bio",
+   "tagline": "奶科生物 · 海豚",
+   "desc": "奶海豚是海豚形态的奶科生物，GIF 里直立着用鳍摸肚皮，属于家族周边的“奶科生物”扩展。",
+   "traits": [
+    "海豚形态",
+    "摸肚皮"
+   ],
+   "avatar": "family/avatars/naihaitun.webp",
+   "gallery": [
+    "NW-3-650"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶海豚"
+    },
+    {
+     "label": "B 站搜索 奶海豚",
+     "url": "https://search.bilibili.com/all?keyword=奶海豚"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naijing",
+   "name": "奶鲸",
+   "en": "Nai Whale",
+   "tier": 3,
+   "group": "bio",
+   "tagline": "奶科生物 · 鲸",
+   "desc": "奶鲸有蓝色沉思版和黄色群游版：蓝色版侧身托腮，黄色版带着一群小奶鲸在浅色背景里游动。",
+   "traits": [
+    "鲸鱼形态",
+    "蓝色沉思",
+    "群游"
+   ],
+   "avatar": "family/avatars/naijing.webp",
+   "gallery": [
+    "NW-3-622",
+    "NW-7-1084"
+   ],
+   "galleryTotal": 2,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶鲸"
+    },
+    {
+     "label": "B 站搜索 奶鲸",
+     "url": "https://search.bilibili.com/all?keyword=奶鲸"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naigui",
+   "name": "奶龟",
+   "en": "Nai Turtle",
+   "tier": 3,
+   "group": "bio",
+   "tagline": "奶科生物 · 龟",
+   "desc": "奶龟背着棕色龟壳，有四脚爬行和直立站起两种常见姿态。",
+   "traits": [
+    "龟壳",
+    "爬行/站立"
+   ],
+   "avatar": "family/avatars/naigui.webp",
+   "gallery": [
+    "NW-3-626",
+    "NW-3-634"
+   ],
+   "galleryTotal": 2,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶龟"
+    },
+    {
+     "label": "B 站搜索 奶龟",
+     "url": "https://search.bilibili.com/all?keyword=奶龟"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naiqie",
+   "name": "奶企鹅",
+   "en": "Nai Penguin",
+   "tier": 3,
+   "group": "bio",
+   "tagline": "奶科生物 · 企鹅",
+   "desc": "奶企鹅是圆滚滚的企鹅形态，有普通版和围着红围巾的冬季版。",
+   "traits": [
+    "企鹅形态",
+    "红围巾"
+   ],
+   "avatar": "family/avatars/naiqie.webp",
+   "gallery": [
+    "NW-3-629",
+    "NW-3-636"
+   ],
+   "galleryTotal": 2,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶企鹅"
+    },
+    {
+     "label": "B 站搜索 奶企鹅",
+     "url": "https://search.bilibili.com/all?keyword=奶企鹅"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naishuitun",
+   "name": "奶水豚",
+   "en": "Nai Capybara",
+   "tier": 3,
+   "group": "bio",
+   "tagline": "奶科生物 · 水豚",
+   "desc": "奶水豚是圆润平静的水豚形态，小圆耳、大肚子，属于家族周边的奶科生物。",
+   "traits": [
+    "水豚形态",
+    "圆润平静"
+   ],
+   "avatar": "family/avatars/naishuitun.webp",
+   "gallery": [
+    "NW-3-631"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶水豚"
+    },
+    {
+     "label": "B 站搜索 奶水豚",
+     "url": "https://search.bilibili.com/all?keyword=奶水豚"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naiyangtuo",
+   "name": "奶羊驼",
+   "en": "Nai Alpaca",
+   "tier": 3,
+   "group": "bio",
+   "tagline": "奶科生物 · 羊驼",
+   "desc": "奶羊驼是长脖子、头顶一撮毛的羊驼形态。",
+   "traits": [
+    "羊驼形态",
+    "长脖子"
+   ],
+   "avatar": "family/avatars/naiyangtuo.webp",
+   "gallery": [
+    "NW-3-628"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶羊驼"
+    },
+    {
+     "label": "B 站搜索 奶羊驼",
+     "url": "https://search.bilibili.com/all?keyword=奶羊驼"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naihu",
+   "name": "奶狐",
+   "en": "Nai Fox",
+   "tier": 3,
+   "group": "bio",
+   "tagline": "奶科生物 · 狐狸",
+   "desc": "奶狐是尖耳朵、蓬松大尾巴的狐狸形态。",
+   "traits": [
+    "狐狸形态",
+    "大尾巴"
+   ],
+   "avatar": "family/avatars/naihu.webp",
+   "gallery": [
+    "NW-3-632"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶狐"
+    },
+    {
+     "label": "B 站搜索 奶狐",
+     "url": "https://search.bilibili.com/all?keyword=奶狐"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naishe",
+   "name": "奶蛇",
+   "en": "Nai Snake",
+   "tier": 3,
+   "group": "bio",
+   "tagline": "奶科生物 · 眼镜蛇",
+   "desc": "奶蛇盘着下半身、戴圆框眼镜吐信子，同时也被用作十二生肖蛇年版奶蛙。",
+   "traits": [
+    "蛇形态",
+    "圆框眼镜",
+    "生肖蛇"
+   ],
+   "avatar": "family/avatars/naishe.webp",
+   "gallery": [
+    "NW-3-627"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶蛇"
+    },
+    {
+     "label": "B 站搜索 奶蛇",
+     "url": "https://search.bilibili.com/all?keyword=奶蛇"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naima",
+   "name": "奶马",
+   "en": "Zodiac Horse",
+   "tier": 3,
+   "group": "zodiac",
+   "tagline": "十二生肖 · 马",
+   "desc": "十二生肖马年版奶蛙：黄色马形、长脸短鬃，图题“马耳朵去哪了”。",
+   "traits": [
+    "生肖马"
+   ],
+   "avatar": "family/avatars/naima.webp",
+   "gallery": [
+    "NW-3-638"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶马"
+    },
+    {
+     "label": "B 站搜索 奶马",
+     "url": "https://search.bilibili.com/all?keyword=奶马"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "nainiu",
+   "name": "奶牛",
+   "en": "Zodiac Ox",
+   "tier": 3,
+   "group": "zodiac",
+   "tagline": "十二生肖 · 牛",
+   "desc": "十二生肖牛年版奶蛙：头顶弯角、憨厚的黄色奶牛，图题“牛哇”。",
+   "traits": [
+    "生肖牛"
+   ],
+   "avatar": "family/avatars/nainiu.webp",
+   "gallery": [
+    "NW-3-639"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶牛"
+    },
+    {
+     "label": "B 站搜索 奶牛",
+     "url": "https://search.bilibili.com/all?keyword=奶牛"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naizhu",
+   "name": "奶猪",
+   "en": "Zodiac Pig",
+   "tier": 3,
+   "group": "zodiac",
+   "tagline": "十二生肖 · 猪",
+   "desc": "十二生肖猪年版奶蛙：圆滚滚的小猪侧躺托脸，图题“猪事不管”。",
+   "traits": [
+    "生肖猪"
+   ],
+   "avatar": "family/avatars/naizhu.webp",
+   "gallery": [
+    "NW-3-641"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶猪"
+    },
+    {
+     "label": "B 站搜索 奶猪",
+     "url": "https://search.bilibili.com/all?keyword=奶猪"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naihou",
+   "name": "奶猴",
+   "en": "Zodiac Monkey",
+   "tier": 3,
+   "group": "zodiac",
+   "tagline": "十二生肖 · 猴",
+   "desc": "十二生肖猴年版奶蛙：圆耳朵、长尾巴的小猴抬手挠头，图题“猴挠头”。",
+   "traits": [
+    "生肖猴"
+   ],
+   "avatar": "family/avatars/naihou.webp",
+   "gallery": [
+    "NW-3-644"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶猴"
+    },
+    {
+     "label": "B 站搜索 奶猴",
+     "url": "https://search.bilibili.com/all?keyword=奶猴"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naihu-tiger",
+   "name": "奶虎",
+   "en": "Zodiac Tiger",
+   "tier": 3,
+   "group": "zodiac",
+   "tagline": "十二生肖 · 虎",
+   "desc": "十二生肖虎年版奶蛙：身上带黑色虎纹的小老虎抬爪迈步，图题“虎虎生风”。",
+   "traits": [
+    "生肖虎"
+   ],
+   "avatar": "family/avatars/naihu-tiger.webp",
+   "gallery": [
+    "NW-3-647"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶虎"
+    },
+    {
+     "label": "B 站搜索 奶虎",
+     "url": "https://search.bilibili.com/all?keyword=奶虎"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  },
+  {
+   "id": "naiyang",
+   "name": "奶羊",
+   "en": "Zodiac Goat",
+   "tier": 3,
+   "group": "zodiac",
+   "tagline": "十二生肖 · 羊",
+   "desc": "十二生肖羊年版奶蛙：头顶弯角的小羊趴在地上，图题“羊趴趴”。",
+   "traits": [
+    "生肖羊"
+   ],
+   "avatar": "family/avatars/naiyang.webp",
+   "gallery": [
+    "NW-3-648"
+   ],
+   "galleryTotal": 1,
+   "hasMore": false,
+   "aliases": [],
+   "external": [
+    {
+     "label": "奶蛙官网奶氏家族",
+     "url": "https://milkyfrog.com/"
+    },
+    {
+     "label": "在星图检索",
+     "url": "atlas.html?q=奶羊"
+    },
+    {
+     "label": "B 站搜索 奶羊",
+     "url": "https://search.bilibili.com/all?keyword=奶羊"
+    }
+   ],
+   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
+  }
+ ],
+ "edges": [
+  {
+   "source": "nailong",
+   "target": "naiwa",
+   "label": "AI 误读 / 原型",
+   "kind": "origin"
+  },
+  {
+   "source": "naiwa",
+   "target": "xiao-naiwa",
+   "label": "小号 / 幼年形态",
+   "kind": "variant"
+  },
+  {
+   "source": "naiji",
+   "target": "naidan",
+   "label": "下蛋孵化",
+   "kind": "origin"
+  },
+  {
+   "source": "naiwa",
+   "target": "naidan",
+   "label": "家族搭档",
+   "kind": "core"
+  },
+  {
+   "source": "naiwa",
+   "target": "naiji",
+   "label": "奶氏家族",
+   "kind": "core"
+  },
+  {
+   "source": "naiwa",
+   "target": "naishu",
+   "label": "欢喜冤家",
+   "kind": "pair"
+  },
+  {
+   "source": "naishu",
+   "target": "naifen",
+   "label": "欢喜冤家",
+   "kind": "pair"
+  },
+  {
+   "source": "naishu",
+   "target": "naigou",
+   "label": "最常一起玩",
+   "kind": "pair"
+  },
+  {
+   "source": "naiwa",
+   "target": "naigou",
+   "label": "家族成员",
+   "kind": "core"
+  },
+  {
+   "source": "naiwa",
+   "target": "naifen",
+   "label": "家族成员",
+   "kind": "core"
+  },
+  {
+   "source": "naiwa",
+   "target": "naimao",
+   "label": "家族成员",
+   "kind": "core"
+  },
+  {
+   "source": "naiwa",
+   "target": "naidou",
+   "label": "体型最小",
+   "kind": "core"
+  },
+  {
+   "source": "naiwa",
+   "target": "naiyu",
+   "label": "家族成员",
+   "kind": "core"
+  },
+  {
+   "source": "naiwa",
+   "target": "naishi",
+   "label": "家族成员",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "dounai",
+   "label": "混血成员 / 豆奶 CP",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "naigema",
+   "label": "肌肉版 / Sigma",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "daer-naidou",
+   "label": "兔系衍生",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "naishen",
+   "label": "神格形态",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "naitianshi",
+   "label": "天使形态",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "naitiaowa",
+   "label": "弹跳形态",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "naiba",
+   "label": "自称奶蛙他哥",
+   "kind": "fan"
+  },
+  {
+   "source": "naiwa",
+   "target": "naitu",
+   "label": "家族成员",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "naicha",
+   "label": "奶茶拟物",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "naiping",
+   "label": "奶瓶拟物",
+   "kind": "variant"
+  },
+  {
+   "source": "naiwa",
+   "target": "naixiaohui",
+   "label": "高校二创",
+   "kind": "fan"
+  },
+  {
+   "source": "naiwa",
+   "target": "naihaitun",
+   "label": "奶科生物",
+   "kind": "bio"
+  },
+  {
+   "source": "naiwa",
+   "target": "naijing",
+   "label": "奶科生物",
+   "kind": "bio"
+  },
+  {
+   "source": "naiwa",
+   "target": "naigui",
+   "label": "奶科生物",
+   "kind": "bio"
+  },
+  {
+   "source": "naiwa",
+   "target": "naiqie",
+   "label": "奶科生物",
+   "kind": "bio"
+  },
+  {
+   "source": "naiwa",
+   "target": "naishuitun",
+   "label": "奶科生物",
+   "kind": "bio"
+  },
+  {
+   "source": "naiwa",
+   "target": "naiyangtuo",
+   "label": "奶科生物",
+   "kind": "bio"
+  },
+  {
+   "source": "naiwa",
+   "target": "naihu",
+   "label": "奶科生物",
+   "kind": "bio"
+  },
+  {
+   "source": "naiwa",
+   "target": "naishe",
+   "label": "奶科生物 / 生肖蛇",
+   "kind": "bio"
+  },
+  {
+   "source": "naiwa",
+   "target": "naima",
+   "label": "生肖马",
+   "kind": "zodiac"
+  },
+  {
+   "source": "naiwa",
+   "target": "nainiu",
+   "label": "生肖牛",
+   "kind": "zodiac"
+  },
+  {
+   "source": "naiwa",
+   "target": "naizhu",
+   "label": "生肖猪",
+   "kind": "zodiac"
+  },
+  {
+   "source": "naiwa",
+   "target": "naihou",
+   "label": "生肖猴",
+   "kind": "zodiac"
+  },
+  {
+   "source": "naiwa",
+   "target": "naihu-tiger",
+   "label": "生肖虎",
+   "kind": "zodiac"
+  },
+  {
+   "source": "naiwa",
+   "target": "naiyang",
+   "label": "生肖羊",
+   "kind": "zodiac"
+  }
+ ]
+}

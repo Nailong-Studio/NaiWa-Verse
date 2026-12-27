@@ -5,7 +5,7 @@
     python3 scripts/check_site.py
     python3 scripts/check_site.py --manifest docs/assets.json --offline
 
-检查：仓库结构、清单完整性（2126 件 / NW 编号 / 文件存在）、站内链接、
+检查：仓库结构、清单完整性（2189 件 / NW 编号 / 文件存在）、站内链接、
 无外部 CDN 依赖、版本号与 CHANGELOG 一致。全部通过才返回 0。
 """
 from __future__ import annotations
@@ -88,7 +88,7 @@ def check_manifest(rep: Report, manifest: dict) -> None:
         items = manifest.get("items", [])
         s.expect(manifest.get("total") == len(items), f"total {manifest.get('total')} != items {len(items)}")
         s.expect(len(cats) == 15, f"expected 15 categories, got {len(cats)}")
-        s.expect(len(items) == 2126, f"expected 2126 items, got {len(items)}")
+        s.expect(len(items) == 2189, f"expected 2189 items, got {len(items)}")
         s.expect(sum(c.get("count", 0) for c in cats) == len(items), "category counts do not sum to items")
         cat_ids = {c["id"]: c for c in cats}
         seen_no: set[str] = set()

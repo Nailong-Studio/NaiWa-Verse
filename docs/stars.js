@@ -2,7 +2,8 @@
 (function(){
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let canvas=null, ctx=null, w=0, h=0, dpr=1;
-  let stars=[], crosses=[], shooting=[], raf=0, last=0, nextShoot=0;
+  let stars=[], crosses=[], shooting=[], dust=[], raf=0, last=0, nextShoot=0;
+  let ptr={x:-9999,y:-9999,active:false};
   let glowSprite=null, started=false, resizeTimer=0;
   function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296}}
   function makeGlow(){
@@ -37,9 +38,17 @@
       crosses.push({x:R()*w, y:R()*h, s:3.5+R()*5, tw:0.5+R()*1.1, ph:R()*6.283, a:0.3+R()*0.35});
     }
     if(!glowSprite) glowSprite=makeGlow();
+    // 星尘微粒：指针斥力 + 回位弹簧 + 阻尼
+    dust=[]; const dn=Math.round(w*h/24000);
+    for(let i=0;i<dn;i++){
+      const bx=R()*w, by=R()*h;
+      dust.push({bx,by,x:bx,y:by,vx:0,vy:0,r:0.7+R()*1.3,a:0.18+R()*0.32,warm:R()>0.55,ph:R()*6.283});
+    }
     return true;
   }
   function drawStars(T){
+    // 指针视差（极轻）
+    if(ptr.active){ ptr.sx=(ptr.sx||0); }
     ctx.clearRect(0,0,w,h);
     for(const s of stars){
       const a=s.a*(0.52+0.48*Math.sin(T*s.tw+s.ph));
@@ -59,6 +68,23 @@
       ctx.strokeStyle=`rgba(244,224,180,${Math.max(0,a).toFixed(3)})`; ctx.lineWidth=0.8;
       ctx.beginPath(); ctx.moveTo(c.x-c.s,c.y); ctx.lineTo(c.x+c.s,c.y); ctx.moveTo(c.x,c.y-c.s); ctx.lineTo(c.x,c.y+c.s); ctx.stroke();
       ctx.beginPath(); ctx.arc(c.x,c.y,1.2,0,6.2832); ctx.fillStyle=`rgba(255,246,224,${Math.max(0,a+0.18).toFixed(3)})`; ctx.fill();
+    }
+  }
+  function drawDust(dt,T){
+    if(!ctx) return;
+    for(const d of dust){
+      if(ptr.active){
+        const dx=d.x-ptr.x, dy=d.y-ptr.y, dist=Math.hypot(dx,dy);
+        if(dist<150 && dist>0.5){ const f=(1-dist/150); const k=f*f*0.085; d.vx+=dx/dist*k; d.vy+=dy/dist*k; }
+      }
+      // 缓慢的星风轨道 + 回位弹簧
+      const driftX=Math.cos(T*0.17+d.ph)*0.018, driftY=Math.sin(T*0.13+d.ph)*0.012;
+      d.vx+=(d.bx-d.x)*0.00075+driftX; d.vy+=(d.by-d.y)*0.00075+driftY;
+      d.vx*=0.935; d.vy*=0.935; d.x+=d.vx*dt*60; d.y+=d.vy*dt*60;
+      const tw=0.62+0.38*Math.sin(T*1.1+d.ph);
+      ctx.strokeStyle=d.warm?`rgba(244,214,150,${(d.a*tw).toFixed(3)})`:`rgba(196,214,244,${(d.a*tw*0.9).toFixed(3)})`;
+      ctx.lineWidth=d.r; ctx.lineCap='round';
+      ctx.beginPath(); ctx.moveTo(d.x-d.vx*2.6,d.y-d.vy*2.6); ctx.lineTo(d.x,d.y); ctx.stroke();
     }
   }
   function drawShooting(dt,T){
@@ -90,7 +116,7 @@
     if(!last) last=t;
     const dt=Math.min(0.05,(t-last)/1000); last=t;
     const T=t/1000;
-    drawStars(T); drawShooting(dt,T);
+    drawStars(T); drawDust(dt,T); drawShooting(dt,T);
     raf=requestAnimationFrame(frame);
   }
   function drawStatic(){
@@ -105,9 +131,14 @@
       ctx.strokeStyle='rgba(244,224,180,.45)'; ctx.lineWidth=.8;
       ctx.beginPath(); ctx.moveTo(c.x-c.s,c.y); ctx.lineTo(c.x+c.s,c.y); ctx.moveTo(c.x,c.y-c.s); ctx.lineTo(c.x,c.y+c.s); ctx.stroke();
     }
+    for(const d of dust){ ctx.beginPath(); ctx.arc(d.bx,d.by,d.r,0,6.2832); ctx.fillStyle=d.warm?'rgba(244,214,150,.26)':'rgba(196,214,244,.22)'; ctx.fill(); }
   }
   function start(){
-    if(!started){ document.addEventListener('visibilitychange',()=>{
+    if(!started){
+      window.addEventListener('pointermove',e=>{ if(!canvas) return; const r=canvas.getBoundingClientRect(); ptr.x=e.clientX-r.left; ptr.y=e.clientY-r.top; ptr.active=true; },{passive:true});
+      window.addEventListener('pointerdown',e=>{ if(!canvas) return; const r=canvas.getBoundingClientRect(); ptr.x=e.clientX-r.left; ptr.y=e.clientY-r.top; ptr.active=true; },{passive:true});
+      document.addEventListener('pointerleave',()=>{ ptr.active=false; });
+      window.addEventListener('blur',()=>{ ptr.active=false; }); document.addEventListener('visibilitychange',()=>{
       if(document.hidden){ cancelAnimationFrame(raf); raf=0; }
       else if(!raf && !reduce && ctx){ last=0; raf=requestAnimationFrame(frame); }
     }); started=true; }

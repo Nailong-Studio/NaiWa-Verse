@@ -1,0 +1,15 @@
+奶蛙 · 猴挠头
+
+猴挠头（生肖猴）：黄色小猴站着抬起一只手挠头，圆耳朵、长尾巴，表情困惑。
+
+角色：奶猴
+分类：表情收藏（emotes）
+分辨率：720×720
+格式：WEBP（由原片转存，长边≤1600，质量 85）
+文件大小：18794 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1763.jpg）
+作者 / 投稿：@Musemantic
+许可：lin-alg/NaiLoong 图片说明——本仓库所引用的所有图片为社区共有，如需在商业项目中使用，需征得原作者的同意；本仓库自带的图片可随意使用，仅需注明来源。本站为非商业民间档案馆，逐件署名；如权利人异议可下架。
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1763.jpg
+原始文件：JPG · SHA-256 f0ccaa897a81f71ff42cf5926eb9dbb53bc58eccd7ad3ecec60a24760937f0ab
+入库：NW-3-644 · 2026-12-27 · 奶蛙宇宙 v1.4.0 奶家人图谱批次
