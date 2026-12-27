@@ -179,7 +179,7 @@
     {g:'官', t:'奶蛙官网 ↗', s:'milkyfrog.com', u:'https://milkyfrog.com/', ext:true, k:'官网 官方 milkyfrog 奶蛙 原片'}
   ];
   const PAL_HOT = ['大笑','奶蛋','4K','圣诞','奶校徽','手工'];
-  let palData = null, palPromise = null, palOpen = false, palQuery = '', palActive = 0, palItems = [];
+  let palData = null, palPromise = null, palOpen = false, palQuery = '', palActive = 0, palItems = [], palPrevFocus = null;
   function palLoadData(){
     if(palData) return Promise.resolve(palData);
     if(palPromise) return palPromise;
@@ -209,6 +209,14 @@
       } else if(e.key==='Enter'){
         if(palItems[palActive]){ e.preventDefault(); palItems[palActive].click(); }
       } else if(e.key==='Escape'){ e.preventDefault(); NV.closePalette(); }
+      else if(e.key==='Tab'){
+        const f=[...el.querySelectorAll('input, a[href], button:not([disabled])')].filter(function(x){ return x.offsetParent!==null; });
+        if(!f.length) return;
+        const first=f[0], last=f[f.length-1];
+        if(!el.contains(document.activeElement)){ e.preventDefault(); first.focus(); }
+        else if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
+        else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
+      }
     });
     return el;
   }
@@ -300,6 +308,7 @@
   }
   NV.openPalette=function(){
     const el=palDom();
+    palPrevFocus=document.activeElement;
     palOpen=true; el.hidden=false; document.documentElement.classList.add('nv-pal-open');
     palQuery=''; palActive=0;
     const inp=el.querySelector('#nvPalInput'); inp.value='';
@@ -310,6 +319,8 @@
   NV.closePalette=function(){
     const el=document.getElementById('nvPal'); if(!el) return;
     el.hidden=true; palOpen=false; document.documentElement.classList.remove('nv-pal-open');
+    if(palPrevFocus && document.contains(palPrevFocus) && palPrevFocus.focus){ try{ palPrevFocus.focus({preventScroll:true}); }catch(e){} }
+    palPrevFocus=null;
   };
 
   document.addEventListener('DOMContentLoaded', function(){
@@ -329,6 +340,10 @@
       const k=String(e.key).toLowerCase();
       if((e.metaKey || e.ctrlKey) && k === 'k'){ e.preventDefault(); if(palOpen) NV.closePalette(); else NV.openPalette(); return; }
       if(palOpen && e.key === 'Escape'){ e.preventDefault(); NV.closePalette(); }
+      if(palOpen && e.key === 'Tab'){
+        const pel=document.getElementById('nvPal');
+        if(pel && !pel.contains(document.activeElement)){ e.preventDefault(); const pin=document.getElementById('nvPalInput'); if(pin) pin.focus(); }
+      }
     });
     document.addEventListener('click', function(e){
       const a=e.target.closest && e.target.closest('.top-search');

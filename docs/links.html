@@ -19,6 +19,7 @@
 .jump a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid rgba(239,231,212,.14);border-radius:999px;color:#cfc7b8;text-decoration:none;font-size:13px;background:rgba(255,255,255,.02)}
 .jump a b{color:#d9b45b;font-weight:500}
 .jump a:hover{border-color:rgba(217,180,91,.5);color:#efe7d4}
+.jump a[hidden]{display:none}
 .ltools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
 .ltools button{background:rgba(255,255,255,.025);border:1px solid rgba(239,231,212,.14);color:#bdb5a8;border-radius:999px;padding:8px 14px;font:inherit;font-size:12.5px;cursor:pointer}
 .ltools button b{color:#d9b45b;font-weight:500;margin-left:4px}
@@ -574,12 +575,14 @@
   const cards=[...document.querySelectorAll('.lcard')];
   const secs=[...document.querySelectorAll('.lsec')];
   const lq=document.getElementById('lq'), count=document.getElementById('lqCount'), empty=document.getElementById('lempty');
+  const jumpLinks=[...document.querySelectorAll('.jump a[href^="#"]')];
   let platform='all';
   function apply(){
     const q=(lq.value||'').trim().toLowerCase();
     let shown=0;
     cards.forEach(c=>{ const secTitle=c.closest('.lsec') && c.closest('.lsec').querySelector('h2') ? c.closest('.lsec').querySelector('h2').textContent : ''; const hay=(c.textContent+' '+secTitle+' '+(c.dataset.platform||'')).toLowerCase(); const match=(platform==='all'||c.dataset.platform===platform) && (!q || hay.includes(q)); c.hidden=!match; if(match) shown++; });
     secs.forEach(s=>{ s.hidden = ![...s.querySelectorAll('.lcard')].some(c=>!c.hidden); });
+    jumpLinks.forEach(a=>{ const sec=document.querySelector(a.getAttribute('href')); if(sec) a.hidden=sec.hidden; });
     if(count) count.textContent = (q||platform!=='all') ? `显示 ${shown} / ${cards.length} 条` : `共 ${cards.length} 条外链`;
     if(empty) empty.hidden = shown>0;
   }

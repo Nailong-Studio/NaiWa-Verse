@@ -4,7 +4,7 @@
 @font-face{font-family:"NV Sans";src:url("fonts/nv-sans-500.woff2") format("woff2");font-weight:500 700;font-display:swap}
 :root{
   --void:#06050a; --ink:#0a0810; --ink2:#110d17;
-  --ivory:#efe7d4; --muted:#9c9383; --dim:#6c6458;
+  --ivory:#efe7d4; --muted:#9c9383; --dim:#82796b;
   --gold:#d9b45b; --gold2:#f1d28c; --goldsoft:rgba(217,180,91,.24);
   --blue:#7f9cc7; --blue-soft:rgba(127,156,199,.22);
   --line:rgba(239,231,212,.11); --line2:rgba(239,231,212,.07);
@@ -882,3 +882,20 @@ html.nv-pal-open{overflow:hidden}
 .tl-jump a.on{color:#1a1612;background:#ffd83d;font-weight:700}
 .tnode{scroll-margin-top:72px}
 @media(max-width:600px){.tl-jumpbar{margin:0 14px 20px;padding:8px 10px}.tl-jumpbar .label{display:none}}
+
+/* ---------- v1.10 320px 星座卡不溢出 ---------- */
+@media(max-width:520px){
+  .zodiac{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .zcell{min-width:0;padding:16px 12px 18px}
+  .zcell .cn{font-size:17px}
+  .zcell .en{font-size:8px;letter-spacing:.14em;overflow-wrap:anywhere}
+  .zcell .desc{max-width:none;font-size:10.5px}
+  .zcell .cnt{right:10px;top:14px;font-size:15px}
+  .zcell svg.cons{width:48px;height:26px;right:8px;bottom:8px}
+}
+
+/* ---------- v1.10 可读性：页脚与细节对比度 ---------- */
+.footer{color:#998f80}
+.f-note{color:#918878}
+@media(max-width:620px){.f-note{font-size:10.5px;max-width:340px}}
+@media(max-width:350px){.hl-meta,.laugh-meta{display:none}}
