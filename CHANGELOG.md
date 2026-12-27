@@ -1,5 +1,17 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.6.0（2026-12-27）· 全站动效复活：3D 星海 / 3D 倾斜 / 游戏封面 3D 环 / 动效开关 + 修复镜像 503
+
+- **为什么之前“不动”**：① 旧代码在系统/手机开启「减少动态效果」时会停掉全站动画、星空、视频、气泡与 BGM 自动播放；② 自动播放被拦截时视频只停在静态 Poster，播放引导不可靠；③ GitHub Pages 镜像整站 922MB 超过 Pages 稳定体积上限，出现 `nv.css` / 视频 / 脚本 503，页面看起来错乱或静止。
+- **动效开关**：全站右下角新增「✦ 动效 · 开 / ✧ 动效 · 关」浮动按钮（`nv.js`，localStorage `nv_motion`，默认开）；不再随系统 `prefers-reduced-motion` 自动停掉整站，只有用户主动关才暂停动画/视频/星空/图谱/3D 环；关闭时鼠标仍可复位并显示静态帧。
+- **3D 星海**：重写 `stars.js`——透视投影星流（近星拖尾、缓慢向观众流动）、十字星芒、星尘指针斥力/回位弹簧、偶发流星；所有页面生效，受动效开关控制。
+- **自动播放兜底**：`family.html` 视频被拦截或暂停时显示「▶ 点一下，让奶蛙狂笑」脉冲按钮，点击舞台/按钮/任意首次触摸均可重试播放；`index.html` 奶家人入口视频新增「▶ 点一下，看奶蛙狂笑」引导（第一次点播视频、第二次点进奶家人），不再只有静态 Poster。
+- **真 3D 动效**：`nv.js` 新增 `NV.bindTilt()`，桌面指针在 `.laugh-card`、`.fam-teaser-visual`、`.zcell`、`.tl-col`、`.mcard`、`.loop-card`、`.gshot`、`.gcover` 上产生带阻尼的 3D 透视倾斜；`family.html` 游戏素材墙新增 **16 款奶蛙游戏封面 3D 圆柱环**（自动旋转、拖动甩转带惯性、暂停/继续按钮、离屏自动暂停、动效关时停止）；封面环用真实游戏封面做 3D 空间排布。
+- **更多界面动起来**：官方展厅 HA 摇摆、点阵背景缓慢漂移、狂笑卡呼吸金边、官网实拍卡片上下浮动、材料卡悬停浮起、动态卡片轻入场（`cardIn`）；物理星图新增沿关系流动的金色光粒与选中/悬停边光晕；首页/星图卡片可 3D 倾斜。
+- **修复镜像 503**：`.github/workflows/pages.yml` 改为部署 `.github/pages-mirror/` 轻量跳转页（1KB 级，脚本自动把 `/NaiWa-Verse/<path>` 转发到 `https://naiwa-verse.pages.dev/<path>`），不再上传 922MB 的 `docs/` 到 GitHub Pages；主站仍为 Cloudflare Pages。
+- **小修**：`404.html` 补载 `stars.js` 与 `nv.js`（有星海与动效开关）；动效按钮点击不再误触发 BGM；`docs/index.html` 不再用旧 reduced-motion 停视频脚本；`family.html` 内所有 `prefers-reduced-motion` 停视频/停气泡规则移除，改由 `html.motion-off` 控制。
+- **验收**：本地 1440/768/390/360 全站逐页无报错、无横向溢出、reveal 全部触发；默认桌面与模拟 `prefers-reduced-motion: reduce` 下视频均自动循环、气泡与动效运行；动效关后视频暂停/星空停止/图谱停止/3D 环停止，重载保持关闭，点「▶ 点一下，让奶蛙狂笑」自动重新开启并播放；3D 倾斜实测产生 `--tilt-x/--tilt-y`；3D 封面环旋转与拖动实测变化；关系光粒帧间变化；视频暂停时播放按钮可见且点击恢复；`check_site.py --offline` 通过。
+
 ## v1.5.0（2026-12-27）· 官网狂笑原片循环 + 官网/游戏素材库 + 原创星海 BGM
 
 - **3D 展位 → 官网原片循环**：移除自建 3D 奶蛙与 PBR 贴图（`family-3d.js`、本地 three.js、`family/tex/`），首屏换成奶蛙官网 `mf-stream.mp4`（720×1122 / 17.5s / 790 KB / H.264+AAC）`autoplay loop muted playsinline` 自动循环；保留静音/原声切换、点击播放回退与 `prefers-reduced-motion` 静态 Poster 支持。

@@ -1,4 +1,4 @@
-name: Deploy Temple to Pages
+name: Deploy Mirror Redirect to Pages
 on:
   push:
     branches: [main]
@@ -24,6 +24,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
+          path: .github/pages-mirror
       - id: deployment
         uses: actions/deploy-pages@v4

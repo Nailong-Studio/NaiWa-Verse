@@ -20,6 +20,9 @@
 .fam-teaser-visual:hover video{transform:scale(1.025)}
 .fam-teaser-visual:before{content:"HA";position:absolute;left:12px;top:6px;z-index:0;font-weight:700;font-size:88px;line-height:1;letter-spacing:-.08em;color:#ffd83d;transform:rotate(-8deg);text-shadow:2px 2px 0 #1a1612;pointer-events:none}
 .fam-teaser-tag{position:absolute;left:12px;bottom:11px;z-index:2;font-size:10px;font-weight:700;letter-spacing:.14em;color:#ffd83d;border-radius:999px;padding:5px 10px;background:#1a1612;white-space:nowrap}
+.fam-teaser-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;background:#1a1612;color:#ffd83d;border-radius:999px;padding:10px 16px;font-size:12px;font-weight:700;box-shadow:3px 3px 0 #ffd83d;white-space:nowrap;pointer-events:none;animation:teaserPulse 1.8s ease-in-out infinite}
+.fam-teaser-play[hidden]{display:none}
+@keyframes teaserPulse{0%,100%{box-shadow:3px 3px 0 #ffd83d,0 0 0 0 rgba(255,216,61,.5)}50%{box-shadow:3px 3px 0 #ffd83d,0 0 0 12px rgba(255,216,61,0)}}
 .fam-teaser-copy{padding:6px 8px 6px 2px}
 .fam-teaser-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .fam-teaser-row a{display:block;width:46px;height:46px;border-radius:12px;overflow:hidden;border:1px solid rgba(239,231,212,.18);background:#0e0c18;transition:transform .25s,border-color .25s}
@@ -146,6 +149,7 @@
     <a class="fam-teaser-visual" href="family.html" aria-label="奶蛙官网狂笑原片循环放映">
       <video src="official/mf-stream.mp4" poster="official/mf-poster.jpg" autoplay loop muted playsinline webkit-playsinline preload="metadata" aria-label="奶蛙狂笑 官网原片循环"></video>
       <div class="fam-teaser-tag">OFFICIAL LOOP · 奶蛙狂笑 · 官网原片</div>
+      <span class="fam-teaser-play" id="teaserPlay" hidden>▶ 点一下，看奶蛙狂笑</span>
     </a>
     <div class="fam-teaser-copy">
       <div class="fam-teaser-row" id="famTeaserAvatars"></div>
@@ -218,8 +222,19 @@ fetch('family.json').then(r=>r.json()).then(f=>{
 }).catch(()=>{});
 </script>
 <script>
-/* teaser video reduce */
-(function(){ if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ const v=document.querySelector('#family-teaser video'); if(v){ v.removeAttribute('autoplay'); try{ v.pause(); }catch(e){} } } })();
+/* teaser video：自动循环 + 被拦截时显示播放引导（不再随系统减少动态偏好停掉） */
+(function(){
+  const v=document.querySelector('#family-teaser video'), b=document.querySelector('.fam-teaser-visual'), p=document.getElementById('teaserPlay');
+  if(!v) return;
+  const M=()=>!(window.NV && NV.motion===false);
+  function upd(){ const paused=v.paused||v.readyState<2; if(p) p.hidden=!paused; if(b) b.classList.toggle('paused',paused); }
+  function play(){ if(window.NV && NV.motion===false) NV.setMotion(true); v.muted=true; try{ const pr=v.play(); if(pr&&pr.catch) pr.catch(()=>{}); }catch(e){} setTimeout(upd,700); }
+  v.addEventListener('play',upd); v.addEventListener('playing',upd); v.addEventListener('pause',upd); v.addEventListener('ended',upd);
+  v.addEventListener('canplay',function(){ if(v.paused && M()) play(); upd(); });
+  if(b) b.addEventListener('click',function(e){ if(v.paused){ e.preventDefault(); play(); } });
+  window.addEventListener('nv:motion',function(){ if(M() && v.paused) play(); upd(); });
+  setTimeout(upd,900); upd();
+})();
 </script>
 </body>
 </html>
