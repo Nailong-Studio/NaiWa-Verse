@@ -3,26 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>奶蛙宇宙 · NAIWA VERSE — 一只黄色蛙的前世今生与 2189 件藏品</title>
-<meta name="description" content="奶蛙宇宙：从一次 AI 误读开始的非官方档案馆。2189 件藏品、15 个星座、前世今生编年史与全网搜集的每一张奶蛙。">
+<title>奶蛙宇宙 · 奶蛙官网狂笑原片 · NAIWA VERSE — 2189 件奶蛙藏品</title>
+<meta name="description" content="奶蛙宇宙：一只黄色团子笑成的非官方档案馆。首页循环奶蛙官网狂笑原片，收着奶氏家族 17 位官方成员、76 款奶蛙游戏、2189 件奶蛙藏品、前世今生与全网奶蛙素材。">
 <meta name="theme-color" content="#06050a">
 <link rel="canonical" href="https://naiwa-verse.pages.dev/">
 <meta property="og:title" content="奶蛙宇宙 · NAIWA VERSE">
 <meta property="og:description" content="从一次 AI 误读开始，一只黄色团子长成了自己的宇宙。">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://naiwa-verse.pages.dev/official/mf-poster.jpg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="nv.css">
 <style>
 .fam-teaser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:22px;border:1px solid rgba(239,231,212,.12);border-radius:20px;padding:18px;background:linear-gradient(140deg,rgba(255,255,255,.035),rgba(255,255,255,.012));align-items:center}
-.fam-teaser-visual{position:relative;border-radius:14px;overflow:hidden;border:2px solid #1a1612;aspect-ratio:4/3;background:#fffcf2;display:flex;align-items:center;justify-content:center;isolation:isolate;box-shadow:4px 4px 0 #ffd83d}
-.fam-teaser-visual video{position:relative;z-index:1;height:100%;width:auto;max-width:100%;object-fit:contain;display:block;background:#fffcf2;mix-blend-mode:multiply;transition:transform .5s}
-.fam-teaser-visual:hover video{transform:scale(1.025)}
-.fam-teaser-visual:before{content:"HA";position:absolute;left:12px;top:6px;z-index:0;font-weight:700;font-size:88px;line-height:1;letter-spacing:-.08em;color:#ffd83d;transform:rotate(-8deg);text-shadow:2px 2px 0 #1a1612;pointer-events:none}
+.fam-teaser-visual{position:relative;border-radius:14px;overflow:hidden;border:2px solid #1a1612;aspect-ratio:4/3;background:#fffcf2;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:7px;padding:9px;isolation:isolate;box-shadow:4px 4px 0 #ffd83d}
+.fam-teaser-visual img{width:100%;height:100%;object-fit:cover;display:block;border-radius:10px;border:2px solid #1a1612;background:#ffd83d;min-height:0}
+.fam-teaser-visual img:nth-child(2n){background:#f3dfa5}
+.fam-teaser-visual img:nth-child(2){object-fit:contain;padding:3px}
 .fam-teaser-tag{position:absolute;left:12px;bottom:11px;z-index:2;font-size:10px;font-weight:700;letter-spacing:.14em;color:#ffd83d;border-radius:999px;padding:5px 10px;background:#1a1612;white-space:nowrap}
-.fam-teaser-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;background:#1a1612;color:#ffd83d;border-radius:999px;padding:10px 16px;font-size:12px;font-weight:700;box-shadow:3px 3px 0 #ffd83d;white-space:nowrap;pointer-events:none;animation:teaserPulse 1.8s ease-in-out infinite}
-.fam-teaser-play[hidden]{display:none}
-@keyframes teaserPulse{0%,100%{box-shadow:3px 3px 0 #ffd83d,0 0 0 0 rgba(255,216,61,.5)}50%{box-shadow:3px 3px 0 #ffd83d,0 0 0 12px rgba(255,216,61,0)}}
 .fam-teaser-copy{padding:6px 8px 6px 2px}
 .fam-teaser-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .fam-teaser-row a{display:block;width:46px;height:46px;border-radius:12px;overflow:hidden;border:1px solid rgba(239,231,212,.18);background:#0e0c18;transition:transform .25s,border-color .25s}
@@ -34,6 +32,101 @@
 .fam-teaser-copy p{font-size:12.5px;line-height:1.95;color:#a9a193;font-weight:300}
 .fam-teaser-btn{display:inline-block;margin-top:13px;color:#e7d2a0;font-size:12.5px;letter-spacing:.08em;text-decoration:none;border-bottom:1px solid rgba(217,180,91,.45);padding-bottom:3px}
 @media(max-width:820px){.fam-teaser{grid-template-columns:1fr;padding:12px}.fam-teaser-row a{width:38px;height:38px}.fam-teaser-stats b{font-size:22px}}
+
+/* ---------- NAIWA 首页主视觉：官网狂笑原片 + 奶氏家族 ---------- */
+.hero.hero-naiwa{grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:34px;padding:30px 64px 20px;min-height:738px;align-items:center}
+.hero-naiwa .hero-copy{padding-left:0}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;padding:5px 13px 5px 6px;border:1px solid rgba(255,216,61,.55);border-radius:999px;background:rgba(255,216,61,.09);font-size:11.5px;letter-spacing:.06em;color:#f1d28c}
+.hero-badge img{width:28px;height:28px;border-radius:50%;object-fit:cover;border:1.5px solid #ffd83d;background:#fffcf2}
+.hero-badge b{color:#fff3c8;font-weight:600}
+.hero-badge i{font-style:normal;font-size:9px;font-weight:700;letter-spacing:.12em;color:#1a1612;background:#ffd83d;border-radius:999px;padding:2px 7px}
+.hero-naiwa h1{font-family:var(--serif);font-weight:700;font-size:clamp(64px,7.4vw,116px);line-height:1.02;letter-spacing:.02em;margin:18px 0 8px;white-space:nowrap;color:#f4ecd9;text-shadow:0 0 70px rgba(217,180,91,.2);display:flex;align-items:center;gap:10px}
+.hero-naiwa h1 .nw{display:inline-block;background:#ffd83d;color:#1a1612;padding:0 .07em .02em;border-radius:14px;transform:rotate(-2deg);box-shadow:5px 5px 0 rgba(0,0,0,.45);text-shadow:none;letter-spacing:.04em}
+.hero-naiwa h1 em{font-style:normal;background:linear-gradient(180deg,#f6e3b4 8%,#d9b45b 58%,#a97f2d 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-naiwa .latin{font-size:11.5px;letter-spacing:.68em;color:#978e7e;margin-bottom:22px}
+.hero-naiwa .lede{font-size:15px;line-height:2;color:#b9b09f;max-width:540px;font-weight:300}
+.hero-naiwa .lede b{color:#ffe08a;font-weight:400}
+.hero-cta-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.hero-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(239,231,212,.2);border-radius:999px;padding:10px 16px;color:#e4d9c5;font-size:12px;letter-spacing:.05em;text-decoration:none;background:rgba(255,255,255,.025);transition:background .2s,border-color .2s,color .2s,transform .2s}
+.hero-btn:hover{border-color:#ffd83d;color:#ffe59a;transform:translateY(-1px)}
+.hero-btn.primary{background:#ffd83d;border-color:#ffd83d;color:#1a1612;font-weight:700;box-shadow:3px 3px 0 rgba(0,0,0,.4)}
+.hero-btn.primary:hover{background:#fff3c8;color:#1a1612}
+.hero-naiwa .searchbar{margin-top:22px;max-width:520px}
+.hero-naiwa .stats{margin-top:24px}
+.home-laugh{position:relative;border-radius:24px;overflow:hidden;background:#1a1612;border:2px solid #ffd83d;box-shadow:0 34px 90px -40px rgba(255,216,61,.62),8px 8px 0 rgba(26,22,18,.9);animation:homeLaughFloat 7s ease-in-out infinite;z-index:2}
+@keyframes homeLaughFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+.home-laugh.paused{animation-play-state:paused}
+.home-laugh.paused .hl-bubble,.home-laugh.paused .hl-ticker-track{animation-play-state:paused;opacity:.85}
+.hl-stage{position:relative;height:574px;background:#fffcf2;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#1a1612;isolation:isolate}
+.hl-stage:before{content:"";position:absolute;inset:0;z-index:0;opacity:.55;background-image:radial-gradient(rgba(26,22,18,.11) 1px,transparent 1.2px);background-size:15px 15px;animation:hlDots 16s linear infinite;pointer-events:none}
+@keyframes hlDots{to{background-position:15px 15px}}
+.hl-ha{position:absolute;z-index:0;font-family:var(--sans);font-weight:700;font-size:156px;line-height:.8;letter-spacing:-.08em;color:#ffd83d;pointer-events:none;user-select:none;text-shadow:3px 3px 0 #1a1612}
+.hl-ha.h1{left:-10px;top:28px;animation:hlHa1 6.4s ease-in-out infinite}
+.hl-ha.h2{right:-12px;bottom:50px;font-size:104px;color:rgba(26,22,18,.1);text-shadow:none;animation:hlHa2 8.2s ease-in-out infinite}
+@keyframes hlHa1{0%,100%{transform:rotate(-10deg) translateY(0)}50%{transform:rotate(-6deg) translateY(-10px)}}
+@keyframes hlHa2{0%,100%{transform:rotate(9deg) translateY(0)}50%{transform:rotate(5deg) translateY(-7px)}}
+.hl-video{position:relative;z-index:1;height:100%;width:auto;max-width:100%;object-fit:contain;background:#fffcf2;mix-blend-mode:multiply;display:block;user-select:none}
+.hl-bubble{position:absolute;z-index:3;font-weight:700;font-size:24px;letter-spacing:-.02em;color:#1a1612;background:#ffd83d;border:1.5px solid #1a1612;border-radius:999px;padding:3px 10px;box-shadow:2px 2px 0 #1a1612;opacity:0;animation:hlBubble 4.2s ease-out infinite;pointer-events:none;white-space:nowrap}
+.hl-bubble.b1{left:5%;top:31%;animation-delay:.2s;background:#ffd83d;transform:rotate(-9deg)}
+.hl-bubble.b2{right:5%;top:23%;animation-delay:1.4s;background:#fff;transform:rotate(7deg)}
+.hl-bubble.b3{left:8%;top:55%;animation-delay:2.4s;background:#fff;font-size:19px;transform:rotate(6deg)}
+.hl-bubble.b4{right:6%;top:47%;animation-delay:3.1s;font-size:20px;transform:rotate(-7deg)}
+@keyframes hlBubble{0%{opacity:0;translate:0 18px;scale:.86}12%{opacity:1;scale:1}72%{opacity:1}100%{opacity:0;translate:0 -46px;scale:1.04}}
+.hl-top{position:absolute;left:14px;right:14px;top:12px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;pointer-events:none}
+.hl-pill{font-size:10.5px;font-weight:700;letter-spacing:.12em;color:#fffcf2;background:#1a1612;border-radius:999px;padding:6px 11px;white-space:nowrap}
+.hl-meta{font-size:10px;color:#1a1612;background:rgba(255,252,242,.86);border:1px solid rgba(26,22,18,.25);border-radius:999px;padding:5px 9px;white-space:nowrap}
+.hl-bottom{position:absolute;left:16px;right:16px;bottom:14px;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;gap:10px;pointer-events:none}
+.hl-title b{display:block;font-size:17px;font-weight:700;color:#1a1612;line-height:1.2}
+.hl-title span{display:block;font-size:11px;color:#5b5146;margin-top:2px}
+.hl-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end;pointer-events:auto}
+.hl-btn{font-size:11px;font-weight:600;color:#1a1612;background:rgba(255,252,242,.92);border:1.5px solid #1a1612;border-radius:999px;padding:6px 10px;text-decoration:none;white-space:nowrap;line-height:1.2}
+.hl-btn:hover{background:#ffd83d}
+.hl-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:6;border:2px solid #1a1612;border-radius:999px;background:#ffd83d;color:#1a1612;font:inherit;font-size:14px;font-weight:700;letter-spacing:.02em;padding:12px 20px;cursor:pointer;box-shadow:3px 3px 0 #1a1612;animation:hlPlayPulse 1.8s ease-in-out infinite;white-space:nowrap}
+.hl-play[hidden]{display:none}
+@keyframes hlPlayPulse{0%,100%{box-shadow:3px 3px 0 #1a1612,0 0 0 0 rgba(255,216,61,.55)}50%{box-shadow:3px 3px 0 #1a1612,0 0 0 14px rgba(255,216,61,0)}}
+.hl-ticker{height:38px;overflow:hidden;background:#1a1612;color:#ffd83d;border-top:2px solid #1a1612;display:flex;align-items:center}
+.hl-ticker-track{display:flex;width:max-content;white-space:nowrap;font-weight:700;font-size:13px;letter-spacing:.1em;animation:hlTicker 24s linear infinite;will-change:transform}
+.hl-ticker-half{display:flex;gap:32px;padding-right:32px;flex:none}
+.hl-ticker-half span{display:inline-flex;align-items:center;gap:32px}
+.hl-ticker-half span:after{content:"✦";color:#fff;opacity:.6;font-size:10px}
+@keyframes hlTicker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* 奶氏家族头像跑马灯 */
+.family-strip{position:relative;z-index:2;margin:12px 64px 18px;padding:17px 0 15px;border-top:1px solid rgba(255,216,61,.28);border-bottom:1px solid rgba(255,216,61,.2);background:linear-gradient(90deg,rgba(255,216,61,.055),transparent 28%,transparent 72%,rgba(255,216,61,.055))}
+.fs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:13px}
+.fs-head h3{font-family:var(--serif);font-size:22px;font-weight:500;letter-spacing:.05em;color:#f0e7d5;margin-top:8px}
+.fs-side{font-size:11.5px;color:#9c9383;line-height:1.8;text-align:right}
+.fs-side a{color:#ffd83d}
+.fs-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.fs-track{display:flex;width:max-content;animation:fsMarquee 38s linear infinite;will-change:transform}
+.fs-marquee:hover .fs-track{animation-play-state:paused}
+@keyframes fsMarquee{to{transform:translateX(-50%)}}
+.fs-half{display:flex;gap:16px;padding-right:16px;flex:none}
+.fs-item{display:flex;flex-direction:column;align-items:center;gap:6px;width:78px;text-decoration:none;flex:none}
+.fs-item img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#fffcf2;border:2px solid #ffd83d;box-shadow:0 0 0 1px rgba(0,0,0,.4),0 8px 20px -10px rgba(255,216,61,.5);transition:transform .25s}
+.fs-item:hover img{transform:translateY(-4px) rotate(-3deg)}
+.fs-item b{font-size:10.5px;font-weight:500;color:#cfc6b5;letter-spacing:.04em;white-space:nowrap}
+@media(max-width:860px){
+  .hero.hero-naiwa{display:block;padding:22px 20px 16px;min-height:0}
+  .hero-badge{font-size:10.5px;padding:4px 11px 4px 5px;gap:7px}
+  .hero-badge img{width:24px;height:24px}
+  .hero-naiwa h1{font-size:60px;gap:8px;margin:16px 0 8px}
+  .hero-naiwa .latin{font-size:8px;letter-spacing:.42em;margin-bottom:14px}
+  .hero-naiwa .lede{font-size:13px;line-height:1.95}
+  .hero-cta-row{gap:8px;margin-top:16px}
+  .hero-btn{padding:9px 13px;font-size:11.5px}
+  .hero-naiwa .searchbar{margin-top:18px}
+  .home-laugh{margin-top:18px;border-radius:20px;box-shadow:5px 5px 0 rgba(26,22,18,.9),0 24px 60px -34px rgba(255,216,61,.6)}
+  .hl-stage{height:430px}
+  .hl-ha{font-size:96px}.hl-ha.h2{font-size:68px}
+  .hl-bubble{font-size:16px;padding:2px 7px}
+  .hl-title b{font-size:14px}.hl-title span{font-size:9.5px}
+  .hl-btn{font-size:10px;padding:5px 8px}
+  .hl-top{left:10px;right:10px;top:10px}.hl-pill{font-size:9.5px;padding:5px 8px}.hl-meta{font-size:9px;padding:4px 7px}
+  .hl-ticker{height:34px}.hl-ticker-track{font-size:11.5px}
+  .family-strip{margin:16px 20px 14px;padding:14px 0 12px}
+  .fs-head{display:block}.fs-head h3{font-size:18px}.fs-side{text-align:left;margin-top:8px;font-size:10.5px}
+  .fs-item{width:66px}.fs-item img{width:54px;height:54px}.fs-item b{font-size:9.5px}
+}
 </style>
 </head>
 <body>
@@ -46,7 +139,7 @@
 
 <header class="top">
   <a class="brand" href="index.html">
-    <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="14.5" stroke="#d9b45b" stroke-width="1.1"/><ellipse cx="20" cy="20" rx="18" ry="7" transform="rotate(-24 20 20)" stroke="#d9b45b" stroke-width=".8" opacity=".6"/><circle cx="20" cy="20" r="5.2" stroke="#efe7d4" stroke-width="1.1"/><circle cx="20" cy="20" r="1.9" fill="#d9b45b"/><circle cx="34.6" cy="11.2" r="2.1" fill="#efe7d4"/><circle cx="6.5" cy="28.4" r="1.5" fill="#d9b45b"/></svg>
+    <img class="brand-face" src="official/mf-logo.webp" alt="奶蛙">
     <span><b>奶蛙宇宙</b><i>NAIWA VERSE</i></span>
   </a>
   <nav class="nav" aria-label="主导航">
@@ -64,16 +157,21 @@
   </div>
 </header>
 
-<!-- ============ HERO ============ -->
-<section class="hero">
+<!-- ============ HERO · NAIWA ============ -->
+<section class="hero hero-naiwa" id="home-hero">
   <div class="hero-copy">
-    <div class="eyebrow">NAIWA VERSE · 民间非官方档案馆</div>
-    <h1>奶蛙<em>宇宙</em></h1>
+    <div class="hero-badge"><img src="official/mf-logo.webp" alt="奶蛙"><span><b>奶蛙 Milky Frog</b> · 民间非官方档案馆</span><i>LIVE LOOP</i></div>
+    <h1><span class="nw">奶蛙</span><em>宇宙</em></h1>
     <div class="latin">THE NAIWA VERSE · EST. 2024.10.02</div>
-    <p class="lede">从一次 AI 误读开始，一只黄色团子长成了自己的宇宙。这里收着它的<b style="white-space:nowrap">前世今生</b>、<b>两千一百八十九件星骸</b>，以及全网每一张还在笑的脸。</p>
+    <p class="lede">一只黄色团子，从一次 AI 误读里笑成了自己的宇宙。这里收着<b>奶蛙官网的狂笑原片</b>、<b>奶氏家族 17 位成员</b>、<b>76 款奶蛙游戏</b>与 <b>2189 件奶蛙星骸</b>——点开任何一张，都是它还在笑的脸。</p>
+    <div class="hero-cta-row">
+      <a class="hero-btn primary" href="family.html">▶ 看奶蛙狂笑 · 进奶家人</a>
+      <a class="hero-btn" href="#family-strip">奶氏家族 17 位 ↓</a>
+      <a class="hero-btn" href="atlas.html">进星图找奶蛙 →</a>
+    </div>
     <form class="searchbar" action="atlas.html" method="get" role="search">
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg>
-      <input type="search" name="q" placeholder="搜索星体、作者、出处、年代…" aria-label="搜索星体">
+      <input type="search" name="q" placeholder="搜索奶蛙星体、作者、出处、年代…" aria-label="搜索星体">
       <kbd>⌘ K</kbd>
       <button class="go" type="submit">进入星图 →</button>
     </form>
@@ -85,22 +183,38 @@
     </div>
   </div>
 
-  <div class="hero-visual">
-    <div class="p-coord">RA 20h 41m · DEC +42° 18′<br><b>NW-1-040 · 主星</b></div>
-    <a class="planet" href="work.html?id=NW-1-040" aria-label="星月夜 星体档案"><img src="preview/classic/奶蛙-星月夜.webp" alt="星月夜 · 奶蛙再创作"></a>
-    <svg class="orbit" viewBox="0 0 720 760" fill="none" aria-hidden="true">
-      <g class="orb-ring orb-a" transform="rotate(-18 360 360)"><ellipse cx="360" cy="360" rx="322" ry="198" stroke="rgba(217,180,91,.42)" stroke-width="1" stroke-dasharray="2 8"/></g>
-      <g class="orb-ring orb-b" transform="rotate(24 360 360)"><ellipse cx="360" cy="360" rx="336" ry="252" stroke="rgba(239,231,212,.16)" stroke-width="1"/></g>
-      <circle class="orb-dash" cx="360" cy="360" r="286" stroke="rgba(217,180,91,.26)" stroke-width="1" stroke-dasharray="2 8"/>
-      <circle cx="360" cy="360" r="330" stroke="rgba(239,231,212,.07)" stroke-width="1"/>
-      <g stroke="rgba(217,180,91,.55)" stroke-width="1"><path d="M360 6v14M360 740v14M6 360h14M700 360h14"/><path d="M262 20l4 10M458 20l-4 10M262 700l4-10M458 700l-4-10"/></g>
-      <circle class="tw" cx="118" cy="452" r="3" fill="#d9b45b" style="animation-delay:-1.1s"/><circle class="tw" cx="610" cy="252" r="2.4" fill="#efe7d4" opacity=".8" style="animation-delay:-2.3s"/><circle class="tw" cx="588" cy="512" r="2" fill="#d9b45b" opacity=".8" style="animation-delay:-.6s"/><circle class="tw" cx="206" cy="176" r="1.8" fill="#efe7d4" opacity=".6" style="animation-delay:-3s"/>
-    </svg>
-    <a class="sat sat-s1" href="work.html?id=NW-1-008" aria-label="创造奶蛙 02"><img src="preview/classic/奶蛙-创造奶蛙-02.webp" alt="创造奶蛙 02"></a>
-    <a class="sat sat-s2" href="work.html?id=NW-1-037" aria-label="戴珍珠耳环的少女"><img src="preview/classic/奶蛙-戴珍珠耳环的少女.webp" alt="戴珍珠耳环的少女"></a>
-    <a class="sat sat-s3" href="work.html?id=NW-1-014" aria-label="向日葵"><img src="preview/classic/奶蛙-向日葵.webp" alt="向日葵"></a>
-    <a class="p-caption" href="work.html?id=NW-1-040"><b>主星 · 《星月夜》</b><span>NW-1-040 · 1200 × 896 · MIT</span></a>
+  <div class="home-laugh" id="homeLaughCard" data-tilt aria-label="奶蛙狂笑 · 官网原片循环">
+    <div class="hl-stage">
+      <span class="hl-ha h1" aria-hidden="true">HA</span>
+      <span class="hl-ha h2" aria-hidden="true">HA</span>
+      <span class="hl-bubble b1" aria-hidden="true">哈哈哈</span>
+      <span class="hl-bubble b2" aria-hidden="true">HAHA</span>
+      <span class="hl-bubble b3" aria-hidden="true">嘎嘎嘎</span>
+      <span class="hl-bubble b4" aria-hidden="true">啊哈哈</span>
+      <div class="hl-top"><span class="hl-pill">奶蛙 Milky Frog · 官网原片</span><span class="hl-meta">720×1122 · 17.5s · LOOP</span></div>
+      <video id="homeLaugh" class="hl-video" autoplay loop muted playsinline webkit-playsinline preload="auto" poster="official/mf-poster.jpg" aria-label="奶蛙狂笑 官网原片循环">
+        <source src="official/mf-stream.mp4" type="video/mp4">
+      </video>
+      <button type="button" class="hl-play" id="homeLaughPlay" hidden aria-label="播放奶蛙狂笑">▶ 点一下，让奶蛙狂笑</button>
+      <div class="hl-bottom">
+        <div class="hl-title"><b>奶蛙 Milky Frog</b><span>点一下，就狂笑。</span></div>
+        <div class="hl-actions"><a class="hl-btn" href="family.html#official">官网素材库 →</a><a class="hl-btn" href="family.html#gameRing">游戏封面 3D 环 ↻</a></div>
+      </div>
+    </div>
+    <div class="hl-ticker" aria-hidden="true"><div class="hl-ticker-track"><div class="hl-ticker-half"><span>哈哈哈哈哈</span><span>MILKY FROG</span><span>点一下就够了</span><span>HAHAHA</span><span>赛博诵经</span><span>笑到发抖</span></div><div class="hl-ticker-half"><span>哈哈哈哈哈</span><span>MILKY FROG</span><span>点一下就够了</span><span>HAHAHA</span><span>赛博诵经</span><span>笑到发抖</span></div></div></div>
   </div>
+</section>
+
+<!-- ============ NAIWA FAMILY STRIP ============ -->
+<section class="family-strip" id="family-strip" aria-label="奶氏家族 17 位官方成员">
+  <div class="fs-head">
+    <div>
+      <div class="eyebrow">MILKY FROG FAMILY · 奶氏家族</div>
+      <h3>官网 No.00–16，17 张奶蛙家族的脸</h3>
+    </div>
+    <div class="fs-side">官方头像来自 milkyfrog.com「奶氏家族」· 外加社区亲戚共 37 位<br><a href="family.html">打开奶家人关系图谱 →</a></div>
+  </div>
+  <div class="fs-marquee"><div class="fs-track" id="fsTrack"></div></div>
 </section>
 
 <!-- ============ CONSTELLATION RAIL ============ -->
@@ -146,10 +260,14 @@
     <div class="side">奶龙、奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼、十二生肖与奶科生物——39 条关系用弹簧与斥力实时计算，可拖拽、可点击；右侧循环的是奶蛙官网的狂笑原片，还能换片、开 BGM、看 76 款奶蛙游戏。<br><a class="more" style="display:inline-block;margin-top:12px" href="family.html">打开奶家人图谱 <span>→</span></a></div>
   </div>
   <div class="fam-teaser">
-    <a class="fam-teaser-visual" href="family.html" aria-label="奶蛙官网狂笑原片循环放映">
-      <video src="official/mf-stream.mp4" poster="official/mf-poster.jpg" autoplay loop muted playsinline webkit-playsinline preload="metadata" aria-label="奶蛙狂笑 官网原片循环"></video>
-      <div class="fam-teaser-tag">OFFICIAL LOOP · 奶蛙狂笑 · 官网原片</div>
-      <span class="fam-teaser-play" id="teaserPlay" hidden>▶ 点一下，看奶蛙狂笑</span>
+    <a class="fam-teaser-visual" href="family.html" aria-label="奶氏家族与奶蛙游戏">
+      <img src="family/avatars/naiwa.webp" alt="奶蛙" loading="lazy">
+      <img src="family/avatars/naidan.webp" alt="奶蛋" loading="lazy">
+      <img src="family/avatars/naishu.webp" alt="奶鼠" loading="lazy">
+      <img src="family/avatars/naigou.webp" alt="奶狗" loading="lazy">
+      <img src="family/avatars/naiji.webp" alt="奶鸡" loading="lazy">
+      <img src="family/avatars/naimao.webp" alt="奶猫" loading="lazy">
+      <div class="fam-teaser-tag">奶氏家族 17 张官方脸 + 76 款游戏</div>
     </a>
     <div class="fam-teaser-copy">
       <div class="fam-teaser-row" id="famTeaserAvatars"></div>
@@ -222,17 +340,30 @@ fetch('family.json').then(r=>r.json()).then(f=>{
 }).catch(()=>{});
 </script>
 <script>
-/* teaser video：自动循环 + 被拦截时显示播放引导（不再随系统减少动态偏好停掉） */
+/* 奶氏家族头像跑马灯 */
 (function(){
-  const v=document.querySelector('#family-teaser video'), b=document.querySelector('.fam-teaser-visual'), p=document.getElementById('teaserPlay');
+  const O=['naiwa','xiao-naiwa','naidan','naishu','naifen','naigou','naidou','naishi','dounai','naiji','naigema','naimao','naiyu','daer-naidou','naishen','naitianshi','naitiaowa'];
+  fetch('family.json').then(r=>r.json()).then(f=>{
+    const track=document.getElementById('fsTrack'); if(!track) return;
+    const by=Object.fromEntries(f.nodes.map(n=>[n.id,n]));
+    const half=O.filter(id=>by[id]).map(id=>`<a class="fs-item" href="family.html" aria-label="${NV.esc(by[id].name)}"><img src="${NV.enc(by[id].avatar)}" alt="${NV.esc(by[id].name)}" loading="lazy"><b>${NV.esc(by[id].name)}</b></a>`).join('');
+    track.innerHTML=`<div class="fs-half">${half}</div><div class="fs-half" aria-hidden="true">${half}</div>`;
+  }).catch(()=>{});
+})();
+/* 首页官网狂笑原片：自动循环 + 被拦截时显示播放入口 */
+(function(){
+  const v=document.getElementById('homeLaugh'), b=document.getElementById('homeLaughCard'), p=document.getElementById('homeLaughPlay');
   if(!v) return;
   const M=()=>!(window.NV && NV.motion===false);
-  function upd(){ const paused=v.paused||v.readyState<2; if(p) p.hidden=!paused; if(b) b.classList.toggle('paused',paused); }
+  function upd(){ const paused=v.paused||v.ended||v.readyState<2; if(p) p.hidden=!paused; if(b) b.classList.toggle('paused',paused); }
   function play(){ if(window.NV && NV.motion===false) NV.setMotion(true); v.muted=true; try{ const pr=v.play(); if(pr&&pr.catch) pr.catch(()=>{}); }catch(e){} setTimeout(upd,700); }
   v.addEventListener('play',upd); v.addEventListener('playing',upd); v.addEventListener('pause',upd); v.addEventListener('ended',upd);
   v.addEventListener('canplay',function(){ if(v.paused && M()) play(); upd(); });
-  if(b) b.addEventListener('click',function(e){ if(v.paused){ e.preventDefault(); play(); } });
+  if(p) p.addEventListener('click',function(e){ e.stopPropagation(); play(); });
+  if(b) b.addEventListener('click',function(e){ if(e.target.closest('a,button')) return; if(v.paused) play(); });
   window.addEventListener('nv:motion',function(){ if(M() && v.paused) play(); upd(); });
+  window.addEventListener('pointerdown',function(e){ if(v.paused && M() && !(e.target && e.target.closest && e.target.closest('#nvMotionBtn'))) play(); },{passive:true});
+  if(!M()){ upd(); } else { try{ const pr=v.play(); if(pr&&pr.catch) pr.catch(()=>{}); }catch(e){} }
   setTimeout(upd,900); upd();
 })();
 </script>

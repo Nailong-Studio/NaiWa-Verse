@@ -33,7 +33,7 @@ img{display:block}
 /* ---------- top nav ---------- */
 .top{position:relative;z-index:30;display:flex;align-items:center;justify-content:space-between;height:78px;padding:0 64px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(6,5,10,.72),rgba(6,5,10,.18))}
 .brand{display:flex;align-items:center;gap:13px}
-.brand svg{width:34px;height:34px;flex:none}
+.brand svg,.brand .brand-face{width:38px;height:38px;flex:none;border-radius:50%}.brand .brand-face{object-fit:cover;background:#fffcf2;border:2px solid #ffd83d;box-shadow:0 0 20px rgba(255,216,61,.35)}
 .brand b{display:block;font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.18em;line-height:1}
 .brand i{display:block;font-style:normal;font-size:8.5px;letter-spacing:.46em;color:var(--muted);margin-top:5px}
 .nav{display:flex;gap:40px;font-size:13px;letter-spacing:.12em;color:#b9b0a0;font-weight:400}
@@ -462,7 +462,7 @@ a.intake{display:block}
 /* ============ MOBILE ============ */
 @media(max-width:860px){
   .top{padding:0 20px;height:64px;position:relative}
-  .brand svg{width:28px;height:28px}
+  .brand svg,.brand .brand-face{width:32px;height:32px}
   .brand b{font-size:15px;letter-spacing:.16em}
   .brand i{font-size:7px;letter-spacing:.38em}
   .top-right{gap:12px}
