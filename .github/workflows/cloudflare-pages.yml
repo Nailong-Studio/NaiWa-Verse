@@ -6,6 +6,7 @@ on:
     paths:
       - 'docs/**'
       - 'scripts/check_site.py'
+      - '.github/workflows/cloudflare-pages.yml'
   workflow_dispatch:
 
 permissions:
