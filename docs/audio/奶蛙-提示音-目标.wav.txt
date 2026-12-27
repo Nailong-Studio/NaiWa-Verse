@@ -1,0 +1,14 @@
+奶蛙 · 桌宠提示音 · 目标
+
+目标状态的桌宠短提示音；由仓库脚本 build_pet_assets.py 生成，时长约 0.2 秒。
+
+分类：音效语音（audio）
+时长：约 0.23 秒
+文件大小：10188 字节
+来源：https://github.com/liaosongjie/Codex-Voice-Input/blob/main/assets/pet/sounds/target.wav
+作者 / 投稿：liaosongjie
+许可：MIT
+原始路径：target.wav
+原始文件：WAV · 10188 字节 · SHA-256 fb795c5733a15ab688e3492e92899e6848b8836ba292222063a60b185de143c1
+入库：NW-14-019 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+

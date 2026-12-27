@@ -1,0 +1,15 @@
+奶蛙 · 界面音效 · Croak
+
+0.46 秒的奶蛙呱声音效，低沉一声「croak」，由项目脚本合成。
+
+分类：音效语音（audio）
+时长：约 0.46 秒
+文件大小：40616 字节
+来源：https://github.com/alaricchanchs-crypto/dsh-naiwa-studio/blob/main/assets/naiwa-croak.wav
+作者 / 投稿：alaricchanchs-crypto
+许可：CC BY-NC 4.0（素材；代码 MIT）
+原始路径：naiwa-croak.wav
+原始文件：WAV · 40616 字节 · SHA-256 b0c801fbfffa93626fe63b4356115a4002733aa03a5854af740b233b5b02adcd
+入库：NW-14-014 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+
+署名：alaricchanchs-crypto/dsh-naiwa-studio（素材 CC BY-NC 4.0）；启动视频由 Minimax H3 生成，机械语音由 edge-tts 合成，音效由该项目脚本合成，详见仓库 CREDITS.md；禁止商业使用。

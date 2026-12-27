@@ -1,0 +1,15 @@
+奶蛙 · 启动语音 · Membrane sealed
+
+约 1 秒的机械合成语音：「Membrane sealed」；edge-tts 合成 TTS，用于赛博开机动画（第 2 句）。
+
+分类：音效语音（audio）
+时长：约 1.09 秒
+文件大小：52442 字节
+来源：https://github.com/alaricchanchs-crypto/dsh-naiwa-studio/blob/main/assets/startup/vo-2.wav
+作者 / 投稿：alaricchanchs-crypto
+许可：CC BY-NC 4.0（素材；代码 MIT）
+原始路径：vo-2.wav
+原始文件：WAV · 52442 字节 · SHA-256 1b41a0906b8ea291db1cb86b20ff78a648315af8cc8b76c20fa9501ae3e8e60c
+入库：NW-14-010 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+
+署名：alaricchanchs-crypto/dsh-naiwa-studio（素材 CC BY-NC 4.0）；启动视频由 Minimax H3 生成，机械语音由 edge-tts 合成，音效由该项目脚本合成，详见仓库 CREDITS.md；禁止商业使用。

@@ -10,4 +10,4 @@
 许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
 原始路径：dist/meme/奶蛙的对称生活/对称的吐烟奶蛙.gif
 原始文件：GIF · 301937 字节 · SHA-256 889fbe1c147aa3a52e145111b5a4627d2bcba3763dc29efeb4c60e14c5f6c94b
-入库：NW-3-1762 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-096 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

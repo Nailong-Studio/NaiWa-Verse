@@ -1,0 +1,15 @@
+奶蛙 · 奶蛙魔性长笑
+
+15.7 秒的奶蛙长笑，「咳哈哈哈哈」一声接一声，无背景音乐，适合当铃声或视频垫音。
+
+分类：音效语音（audio）
+时长：约 15.7 秒
+文件大小：125804 字节
+来源：https://github.com/lin-alg/NaiLoong/blob/main/assets/audio/nailong_laugh.mp3
+作者 / 投稿：lin-alg/NaiLoong 语音库
+许可：社区共有（lin-alg/NaiLoong；非商业署名收录）
+原始路径：nailong_laugh.mp3
+原始文件：MP3 · 125804 字节 · SHA-256 716c2d58d02c6543057a7adf6637b8224886f6f0d7c06ffa34bfdf18dde72c33
+入库：NW-14-003 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+
+说明：lin-alg/NaiLoong 的 README 仅对图片作社区共有说明，未单列音频许可；本站按非商业民间档案逐件署名，如权利人异议可联系下架。

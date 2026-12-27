@@ -1,0 +1,16 @@
+奶蛙 · 赛博开机 · 全息奶蛙
+
+赛博朋克启动界面：数据流在隧道尽头汇聚，全息光柱里的奶蛙由虚影成形、睁眼，机械语音同步念出四句启动口令，随后故障转场接入系统（5.6 秒，1920×1080，含 TTS 合成语音与音效）。
+
+分类：同人短片（fan-videos）
+分辨率：1920×1080
+时长：约 5.62 秒
+文件大小：6698718 字节
+来源：https://github.com/alaricchanchs-crypto/dsh-naiwa-studio/blob/main/assets/startup/naiwa-startup.mp4
+作者 / 投稿：alaricchanchs-crypto
+许可：CC BY-NC 4.0（素材；代码 MIT）
+原始路径：naiwa-startup.mp4
+原始文件：MP4 · 6698718 字节 · SHA-256 312a7965da5b40c42c4c400f68a83e0b50335c7745cb8d0219e0a4b1f662628c
+入库：NW-13-004 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+
+署名：alaricchanchs-crypto/dsh-naiwa-studio（素材 CC BY-NC 4.0）；启动视频由 Minimax H3 生成，机械语音由 edge-tts 合成，音效由该项目脚本合成，详见仓库 CREDITS.md；禁止商业使用。

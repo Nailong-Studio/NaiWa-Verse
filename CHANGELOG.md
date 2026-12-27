@@ -1,5 +1,16 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.3.0（2026-12-27）· 描述分类重编 + 语音/视频补录（19 件）
+
+- **藏品规模**：2112 → **2131 件**：`audio` 音效语音 2 → **19**（新增 17 件）；`fan-videos` 同人短片 3 → **5**（新增 2 支）；`classic` 62 → **183**、`laugh-gallery` 26 → **51**、`art` 52 → **1082**、`emotes` 1765 → **589**（1666 件社区投稿按画面重新归类），其余星座不变。
+- **逐图重写描述**：1666 件 lin-alg/NaiLoong 社区投稿全部重新逐图核对，用一句 18–50 字中文写清主体动作、场景/道具与清晰可见的文字，替换原「标签模板」式描述；同名登记卡同步改写。
+- **分类重编**：按画面（名画改编 / 大笑主题 / 艺术场景 / 带字表情）重新分类，1666 件社区投稿拆分为 classic 121 件、laugh-gallery 25 件、art 1030 件、emotes 490 件；v1.1.0 的 408 件编号保持不变，社区件按新分类续编，文件与缩略图移入对应星座目录。
+- **新增语音/音效 17 件**：lin-alg/NaiLoong 社区语音 6 件（魔性长笑、Hola~ 嘎巴跌、嘎脚塞、嘎嘎滴啦水、嘟噗、奶蛋 · 安~迪~）；alaricchanchs-crypto/dsh-naiwa-studio 7 件（4 句启动语音 + boop / croak / send，CC BY-NC 4.0）；liaosongjie/Codex-Voice-Input 4 件桌宠提示音（MIT）。
+- **新增同人视频 2 件**：alaricchanchs-crypto/dsh-naiwa-studio《赛博开机 · 全息奶蛙》（5.6 秒 1080p，含 TTS 语音与音效，CC BY-NC 4.0）；XiangyuBi0519/naiwa-pet《桌宠动作全状态预览》（约 9 秒屏录，无音轨，MIT）。
+- **站外视频登记**：全网搜集页新增「站外视频」区块，登记《奶蛙·彼岸》（B 站，8 分 27 秒，项目 syydaniel/naiwa-beyond）与《奶蛙测试 The Naiwa Test》（抖音，9:16，项目 ericchan916/naiwa-test）；因无可再分发视频文件，仅提供外链。
+- **未收录**：B 站切片二次上传的 mp3、来源不明或素材站音频、B 站来源视频均未收录，原因写入 `docs/SOURCES.md`。
+- **页面与门禁**：首页 / 星图 / Manifest / README / CONTRIBUTING / `scripts/check_site.py` 总数同步 2131；`docs/collect.html` 初始计数同步 2131 / 1802 / 17，并新增站外视频区块；`docs/SOURCES.md` 增补第十三批，`docs/DUPLICATES.md` 补登记。
+
 ## v1.2.0（2026-12-27）· 全网表情库大入库（1704 件）
 
 - **全网搜集**：从开源表情库 [lin-alg/NaiLoong](https://github.com/lin-alg/NaiLoong)（投稿提交 Musemantic、bwz2026、linki2k）收录 1666 件奶蛙图片与动图；补录 WencueCryforme/NaiWa-Universe 33 件图/动图与 1 支短片；补录 nit5607/naiwa-art-style 4 件角色设定与合集海报。

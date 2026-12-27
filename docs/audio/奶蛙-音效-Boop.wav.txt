@@ -1,0 +1,15 @@
+奶蛙 · 界面音效 · Boop
+
+0.24 秒的界面点击音效，短促一声「boop」，由项目脚本合成。
+
+分类：音效语音（audio）
+时长：约 0.24 秒
+文件大小：21212 字节
+来源：https://github.com/alaricchanchs-crypto/dsh-naiwa-studio/blob/main/assets/naiwa-boop.wav
+作者 / 投稿：alaricchanchs-crypto
+许可：CC BY-NC 4.0（素材；代码 MIT）
+原始路径：naiwa-boop.wav
+原始文件：WAV · 21212 字节 · SHA-256 ecd5bd4e78769fbf979e1f8c5f75efc7e761bff66848311d8539dcb9712c7096
+入库：NW-14-013 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+
+署名：alaricchanchs-crypto/dsh-naiwa-studio（素材 CC BY-NC 4.0）；启动视频由 Minimax H3 生成，机械语音由 edge-tts 合成，音效由该项目脚本合成，详见仓库 CREDITS.md；禁止商业使用。

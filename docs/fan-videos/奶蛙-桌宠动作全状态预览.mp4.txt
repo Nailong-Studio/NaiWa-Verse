@@ -1,0 +1,15 @@
+奶蛙 · 桌宠动作全状态预览
+
+约 9 秒的屏录预览：奶蛙在浅灰背景上依次演示向右跑、捧腹大笑、摸肚思考等动作，无旁白与配乐（384×440）。
+
+分类：同人短片（fan-videos）
+分辨率：384×440
+时长：约 8.96 秒
+文件大小：204366 字节
+来源：https://github.com/XiangyuBi0519/naiwa-pet/blob/main/previews/all-states.mp4
+作者 / 投稿：XiangyuBi0519
+许可：MIT
+原始路径：all-states.mp4
+原始文件：MP4 · 624525 字节 · SHA-256 6fbfb27c0d5b1726bd8a65e6742a4cccf86a8fa52676df187f8ee17aa366e0b4
+入库：NW-13-005 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+

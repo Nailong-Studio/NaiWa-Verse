@@ -292,3 +292,45 @@ NaiwaPixel 为[像素奶蛙数字博物馆](https://naiwapixel.github.io/)的「
 
 - `python3 scripts/build_assets.py --check` 可在本地复核全库素材、分类计数与缩略图完整性。
 
+## 第十三批（v1.3.0，2026-12-27）：社区素材描述/分类重编 + 语音音效与同人视频
+
+### 一、1666 件社区投稿逐图重写描述与分类重编
+
+- **范围**：v1.2.0 从 [lin-alg/NaiLoong](https://github.com/lin-alg/NaiLoong) 收录的 1666 件投稿（Musemantic、bwz2026、linki2k 等作者/投稿人，逐件署名与原始 SHA-256 见同名 `.txt`）。
+- **描述**：全部 1666 件逐张查看画面（GIF 取首帧）重写为一句 18–50 字中文描述；只写确定可见的主体动作、场景/道具与文字，不再使用泛化标签模板。
+- **分类**：依据画面内容重新归入四类——**圣典名画** 121 件（西方经典名画/雕塑/宗教艺术/世界地标改编）、**大笑藏馆** 25 件（画面主题为咧嘴大笑/捧腹笑/狂笑/笑到打滚等）、**艺术场景** 1030 件（无聊天配文/无梗图文字的插画、风景、3D 场景、摄影感画面、拟物/角色场景）、**表情收藏** 490 件（带字表情包、聊天反应图、模式切换、emoji 图标、品牌玩梗、词汇卡片、cos 贴纸、搞怪短动图）。带配文/梗图用途的文字优先归 emotes；小红书、AI 生成等平台水印/署名不单独算表情包文字。
+- **编号与文件**：v1.1.0 的 408 件编号保持不变；1666 件社区投稿按新分类与原 lin 下标顺序续编，原图、缩略图、登记卡迁入对应星座目录；旧版 `emotes/奶蛙-社区-*` 原编号不再保留。
+- **说明**：分类与描述为视觉/文本模型辅助编目后抽查，如发现具体条目描述或分类不准确，欢迎 Issue 指正，逐条修正。
+
+### 二、新增语音与音效（17 件，`audio` 2 → 19）
+
+| 来源 | 件数 | 文件 | 许可 | 说明 |
+|---|---:|---|---|---|
+| [lin-alg/NaiLoong](https://github.com/lin-alg/NaiLoong/tree/main/assets/audio) | 6 | `nailong_laugh.mp3`、`hola_ganbadie.mp3`、`gajiaosai.mp3`、`gagadilashui.mp3`、`dupu.mp3`、`andi.mp3` | 社区共有（README 仅对图片作说明，音频未单列许可） | 魔性长笑（15.7s）、Hola~ 嘎巴跌、嘎脚塞、嘎嘎滴啦水、嘟噗、奶蛋安迪；按非商业民间档案逐件署名，如权利人异议可联系下架 |
+| [alaricchanchs-crypto/dsh-naiwa-studio](https://github.com/alaricchanchs-crypto/dsh-naiwa-studio) | 7 | `assets/startup/vo-1..4.wav`、`assets/naiwa-boop.wav`、`assets/naiwa-croak.wav`、`assets/naiwa-send.mp3` | CC BY-NC 4.0（素材；代码 MIT） | 四句启动语音「Initializing Naiwa / Membrane sealed / Naiwa awakening / Harness online」（edge-tts 合成 TTS）与 boop / croak / send 三个脚本合成音效；保留 CREDITS.md 署名，禁止商业使用 |
+| [liaosongjie/Codex-Voice-Input](https://github.com/liaosongjie/Codex-Voice-Input) | 4 | `assets/pet/sounds/busy.wav`、`error.wav`、`listen.wav`、`target.wav` | MIT | 忙碌 / 出错 / 倾听 / 目标四个桌宠提示音，由 `scripts/maintainer/build_pet_assets.py` 生成 |
+
+### 三、新增同人视频（2 件，`fan-videos` 3 → 5）
+
+- **《赛博开机 · 全息奶蛙》**——[alaricchanchs-crypto/dsh-naiwa-studio `assets/startup/naiwa-startup.mp4`](https://github.com/alaricchanchs-crypto/dsh-naiwa-studio/blob/main/assets/startup/naiwa-startup.mp4)：5.62 秒，1920×1080，H.264 + AAC 双声道；赛博启动界面数据流汇聚，全息光柱中奶蛙由虚影成形睁眼，含 TTS 语音与音效。许可 CC BY-NC 4.0；画面由 Minimax H3 生成，语音 edge-tts。
+- **《桌宠动作全状态预览》**——[XiangyuBi0519/naiwa-pet `previews/all-states.mp4`](https://github.com/XiangyuBi0519/naiwa-pet/blob/main/previews/all-states.mp4)：8.96 秒，384×440，无音轨；屏录展示奶蛙 running-right / belly-laughter / running 等动作。许可 MIT。
+
+### 四、站外视频（仅登记链接，不托管文件）
+
+- **《奶蛙·彼岸》**——8 分 27 秒 3D 动画短片，B 站 <https://www.bilibili.com/video/BV15cn664EJQ/>；制作项目 [syydaniel/naiwa-beyond](https://github.com/syydaniel/naiwa-beyond)（MIT，仓库只有制作文档/剧照，未提供视频文件）。
+- **《奶蛙测试 The Naiwa Test》**——9:16 纯代码动画，抖音 <https://v.douyin.com/jFsSveywc4A>；制作项目 [ericchan916/naiwa-test](https://github.com/ericchan916/naiwa-test)（MIT，README 明确只开源源码与高清剧照，不提供 MP4 下载）。
+- 以上两支视频无可再分发文件，仅在 `docs/collect.html`「站外视频」区块登记标题、时长、平台与项目出处，版权归原作者所有。
+
+### 五、核查后未收录的声音 / 视频
+
+| 来源 | 内容 | 未收录原因 |
+|---|---|---|
+| [gezi-wen/dsh-naiwa-laugh](https://github.com/gezi-wen/dsh-naiwa-laugh) | 7 个 mp3 | README 来源表写明是 B 站视频 BV1JT496HEYN / BV1KCZ2BXEiD 切片，不能按仓库 MIT 再分发 |
+| Lurek-st/codex-pet-naiwa-enhanced | `nailong-laugh.mp3` | 来源/署名不明，README 声明第三方素材不在 MIT 内 |
+| LiuSailing/NaiWaDesktopPet | 音频 | 文件名带 aigei / sucai999 等素材站来源，授权不明 |
+| WencueCryforme/NaiWa-Universe | `dist/sound/奶蛙专属BGM/人鱼的眼泪.mp3` | 疑似第三方歌曲，不随仓库许可再分发 |
+| ZhangGuannanHIT/MilkFrog | `video1.mp4`、`video2.mp4` | README 注明视频素材来自 B 站 BV1auFZzaE4W / BV1Ja98BHEdz，非作者原创视频 |
+| gotocx/milky-frog-golden-snow | `laugh*.wav` | NOTICE 明说没有 MIT 再授权证明 |
+| ericchan916/naiwa-test | `naiwa_laugh_voice.wav` | 仓库含音频但 README 仅说明开源源码与高清剧照，是否可再分发不明确，暂不收录 |
+| nwverse/naiwa-pet | 39 个 .mov 与 GitHub 附件宣传视频 | 附件链接下载 403；动画素材为桌宠片段，暂不纳入视频馆 |
+

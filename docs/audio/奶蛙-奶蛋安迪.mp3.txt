@@ -1,0 +1,15 @@
+奶蛙 · 奶蛋 · 安~迪~
+
+约 1.6 秒的奶蛋呼唤语音，一字一顿念着「安~迪~」。
+
+分类：音效语音（audio）
+时长：约 1.61 秒
+文件大小：13112 字节
+来源：https://github.com/lin-alg/NaiLoong/blob/main/assets/audio/andi.mp3
+作者 / 投稿：lin-alg/NaiLoong 语音库
+许可：社区共有（lin-alg/NaiLoong；非商业署名收录）
+原始路径：andi.mp3
+原始文件：MP3 · 13112 字节 · SHA-256 99a144f7d0fdc5a747c4dc326272c6185b7bd095ed1688aba3cccb7900434858
+入库：NW-14-008 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+
+说明：lin-alg/NaiLoong 的 README 仅对图片作社区共有说明，未单列音频许可；本站按非商业民间档案逐件署名，如权利人异议可联系下架。

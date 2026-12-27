@@ -1,0 +1,14 @@
+奶蛙 · 奶蛙在雨中思考人生
+
+奶蛙坐在雨中，靠着栏杆低头沉思，背景可见雨幕与尖顶建筑。
+
+分类：艺术场景（art）
+分辨率：451×300
+格式：GIF 动图（保留原始文件字节）
+文件大小：1176865 字节
+来源：https://github.com/musemantic/NaiLoong/blob/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0050.gif
+作者 / 投稿：@Musemantic
+许可：lin-alg/NaiLoong 图片说明——本仓库所引用的所有图片为社区共有，如需在商业项目中使用，需征得原作者的同意；本仓库自带的图片可随意使用，仅需注明来源。本站为非商业民间档案馆，逐件署名；如权利人异议可下架。
+原始路径：assets/memes/naiwa_0050.gif
+原始文件：GIF · 1176865 字节 · SHA-256 ac79a91dab24c43dcb6f473a7e015d69cbe7f0dc413a198fe5972fff31e8f65d
+入库：NW-7-1007 · 2026-12-27 · 奶蛙宇宙 v1.3.0 分类重编批次

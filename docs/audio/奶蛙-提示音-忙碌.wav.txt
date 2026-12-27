@@ -1,0 +1,14 @@
+奶蛙 · 桌宠提示音 · 忙碌
+
+忙碌状态的桌宠短提示音；由仓库脚本 build_pet_assets.py 生成，时长约 0.2 秒。
+
+分类：音效语音（audio）
+时长：约 0.18 秒
+文件大小：7982 字节
+来源：https://github.com/liaosongjie/Codex-Voice-Input/blob/main/assets/pet/sounds/busy.wav
+作者 / 投稿：liaosongjie
+许可：MIT
+原始路径：busy.wav
+原始文件：WAV · 7982 字节 · SHA-256 57068e02aae51c4741377d60fabf7b184d7910ab65a0c70ce525c6bb2b76b551
+入库：NW-14-016 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+
