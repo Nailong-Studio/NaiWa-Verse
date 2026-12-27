@@ -655,3 +655,138 @@ a.intake{display:block}
   .tnode .core .yr{font-size:7.5px !important;letter-spacing:0 !important;line-height:1.3}
   .tnode .core .yr small{font-size:6px;letter-spacing:.08em}
 }
+
+/* ============================================================
+   宇宙动效 · Motion layer
+   ============================================================ */
+@keyframes nebDriftA{from{transform:translate3d(0,0,0) scale(1);opacity:.55}to{transform:translate3d(5vw,4vw,0) scale(1.16);opacity:.95}}
+@keyframes nebDriftB{from{transform:translate3d(0,0,0) scale(1.06);opacity:.5}to{transform:translate3d(-4vw,-5vw,0) scale(.94);opacity:.9}}
+@keyframes planetFloat{0%,100%{transform:translate(-50%,-50%) translateY(0)}50%{transform:translate(-50%,-50%) translateY(-11px)}}
+@keyframes planetGlow{0%,100%{box-shadow:0 0 0 1px rgba(217,180,91,.45),0 0 110px rgba(217,180,91,.2),inset 0 0 70px rgba(4,4,10,.7)}50%{box-shadow:0 0 0 1px rgba(217,180,91,.62),0 0 160px rgba(217,180,91,.36),inset 0 0 70px rgba(4,4,10,.7)}}
+@keyframes orbA{from{transform:rotate(-18deg)}to{transform:rotate(342deg)}}
+@keyframes orbB{from{transform:rotate(24deg)}to{transform:rotate(-336deg)}}
+@keyframes dashLoop{to{stroke-dashoffset:-80}}
+@keyframes spinSlow{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes starTw{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes dotPulse{0%,100%{box-shadow:0 0 0 4px rgba(217,180,91,.1),0 0 14px rgba(217,180,91,.45)}50%{box-shadow:0 0 0 6px rgba(217,180,91,.16),0 0 26px rgba(217,180,91,.85)}}
+@keyframes ringPulse{0%,100%{border-color:rgba(217,180,91,.42);box-shadow:0 0 0 0 rgba(217,180,91,0)}50%{border-color:rgba(217,180,91,.8);box-shadow:0 0 24px 2px rgba(217,180,91,.16)}}
+@keyframes orbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes spineRun{0%{top:-12%;opacity:0}12%{opacity:1}88%{opacity:1}100%{top:104%;opacity:0}}
+@keyframes sheen{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes haloRim{0%,100%{opacity:.25}50%{opacity:.6}}
+
+/* 漂浮星云（固定视口，随滚动像近景云气） */
+.stage::before,.stage::after{content:"";position:fixed;pointer-events:none;z-index:0;border-radius:50%;will-change:transform,opacity}
+.stage::before{left:-16vw;top:-22vw;width:78vw;height:78vw;background:radial-gradient(circle at 50% 50%,rgba(217,180,91,.13),rgba(217,180,91,.04) 42%,transparent 66%);animation:nebDriftA 26s ease-in-out infinite alternate}
+.stage::after{right:-24vw;bottom:-30vw;width:88vw;height:88vw;background:radial-gradient(circle at 50% 50%,rgba(86,118,178,.15),rgba(86,118,178,.04) 44%,transparent 68%);animation:nebDriftB 34s ease-in-out infinite alternate}
+
+/* 主视觉 */
+.hero-visual{transform:translate3d(calc(var(--mx,0)*10px),calc(var(--my,0)*10px),0);will-change:transform}
+.hero-visual::before{content:"";position:absolute;left:50%;top:47%;width:680px;height:680px;border-radius:50%;pointer-events:none;z-index:0;
+  background:conic-gradient(from 0deg,transparent 0deg,rgba(217,180,91,.13) 65deg,transparent 130deg,rgba(127,156,199,.12) 230deg,transparent 310deg);
+  filter:blur(34px);transform:translate(-50%,-50%);animation:spinSlow 46s linear infinite}
+.planet{animation:planetFloat 9s ease-in-out infinite,planetGlow 7s ease-in-out infinite;will-change:transform}
+.planet img{transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.planet:hover img{transform:scale(1.035)}
+.hero-visual .orbit .orb-a{transform-origin:360px 360px;transform-box:view-box;animation:orbA 70s linear infinite}
+.hero-visual .orbit .orb-b{transform-origin:360px 360px;transform-box:view-box;animation:orbB 130s linear infinite}
+.hero-visual .orbit .orb-dash{animation:dashLoop 26s linear infinite}
+.hero-visual .orbit .orb-dash2{animation:dashLoop 36s linear infinite reverse}
+.hero-visual .orbit .tw{animation:starTw 3.8s ease-in-out infinite}
+.sat{animation:bob 7.6s ease-in-out infinite;will-change:transform;transition:box-shadow .4s}
+.sat-s2{animation-duration:9.2s;animation-delay:-2.3s}
+.sat-s3{animation-duration:6.4s;animation-delay:-4.1s}
+.sat:hover{box-shadow:0 16px 46px rgba(0,0,0,.7),0 0 40px rgba(217,180,91,.65)}
+.p-caption{transition:color .3s}
+.p-caption:hover b{color:var(--gold2)}
+
+/* 星座索引：悬浮、星图高亮 */
+.zcell{transition:background .35s,border-color .35s,box-shadow .4s}
+.zcell:hover{background:radial-gradient(220px 150px at 70% 20%,rgba(217,180,91,.2),transparent 70%),rgba(15,12,24,.75);box-shadow:inset 0 0 40px rgba(217,180,91,.06)}
+.zcell.hl{animation:haloRim 5.5s ease-in-out infinite}
+.zcell svg.cons{transition:opacity .4s}
+.zcell:hover svg.cons{opacity:.95}
+
+/* 十五星座横滑带：首尾渐隐 */
+.rail{-webkit-mask-image:linear-gradient(90deg,transparent,#000 2.5%,#000 97.5%,transparent);mask-image:linear-gradient(90deg,transparent,#000 2.5%,#000 97.5%,transparent)}
+.rail a{transition:background .3s,color .3s}
+.rail a:hover .nm{color:var(--gold2)}
+.rail a:hover{background:rgba(217,180,91,.08)}
+
+/* 时间轴预览节点呼吸 */
+.tl-col:before{animation:dotPulse 3.8s ease-in-out infinite}
+.tl-col:nth-child(2):before{animation-delay:-.9s}
+.tl-col:nth-child(3):before{animation-delay:-1.8s}
+.tl-col:nth-child(4):before{animation-delay:-2.7s}
+
+/* 胶囊按钮上的流光 */
+.btn-gold,.searchbar .go,.btn-gold:is(a){background-size:200% 100%}
+.btn-gold:hover,.searchbar .go:hover{background-position:100% 50%;animation:sheen 1.8s ease infinite}
+
+/* 星图天球：星点闪烁、星座悬停、光环流动 */
+#skymap .star{animation:starTw 3.4s ease-in-out infinite}
+#skymap g.cluster{transition:filter .35s}
+#skymap g.cluster:hover{filter:drop-shadow(0 0 10px rgba(217,180,91,.45))}
+#skymap .halo{animation:dashLoop 22s linear infinite}
+#skymap .halo2{animation:dashLoop 30s linear infinite reverse}
+
+/* 轨道陈列：画框轻浮、弧线流动 */
+.orbit-stage svg.arc path:first-child{animation:dashLoop 32s linear infinite}
+.orb .frame{transition:border-color .4s,box-shadow .5s}
+.orb .frame img{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.orbit-row .orb:nth-child(1) .frame{animation:orbFloat 7.2s ease-in-out infinite -1.2s}
+.orbit-row .orb:nth-child(2) .frame{animation:orbFloat 8.4s ease-in-out infinite -3s}
+.orbit-row .orb:nth-child(3) .frame{animation:orbFloat 9.6s ease-in-out infinite -4.5s}
+.orbit-row .orb:nth-child(4) .frame{animation:orbFloat 8.1s ease-in-out infinite -2.2s}
+.orbit-row .orb:nth-child(5) .frame{animation:orbFloat 7.4s ease-in-out infinite -5.4s}
+.orb:hover .frame{border-color:rgba(217,180,91,.75);box-shadow:0 30px 70px rgba(0,0,0,.7),0 0 60px rgba(217,180,91,.3)}
+.orb:hover .frame img{transform:scale(1.035)}
+
+/* 档案条目悬停滑动 */
+.rec{transition:background .3s,padding-left .35s}
+.rec:hover{padding-left:18px}
+.rec .go{transition:transform .35s}
+.rec:hover .go{transform:translateX(5px)}
+
+/* 详情页：主图光晕、环脉动 */
+.art-main{position:relative}
+.chamber .rings circle,.chamber .rings ellipse{animation:haloRim 9s ease-in-out infinite}
+.record .narr{border-left-color:rgba(217,180,91,.7)}
+.btn-ghost{transition:border-color .3s,color .3s,background .3s}
+.btn-ghost:hover{border-color:rgba(217,180,91,.6);color:var(--gold2);background:rgba(217,180,91,.06)}
+.same .s{transition:transform .35s}
+.same .s:hover{transform:translateY(-3px)}
+
+/* 前世今生：中心环呼吸、光点沿轴下行 */
+.tnode .core .ring{animation:ringPulse 5.4s ease-in-out infinite}
+.tnode:nth-child(odd) .core .ring{animation-delay:-2.2s}
+.timeline .spine{overflow:visible}
+.timeline .spine::after{content:"";position:absolute;left:-1px;width:3px;height:90px;border-radius:2px;
+  background:linear-gradient(180deg,transparent,rgba(241,210,140,.85),transparent);animation:spineRun 7.5s linear infinite;pointer-events:none}
+
+/* 全网搜集：来源行高亮 */
+.lrow{transition:background .3s}
+.lrow:hover{background:rgba(217,180,91,.05)}
+
+/* 入场揭示 */
+.rv-item{opacity:0;transform:translateY(22px);transition:opacity .95s cubic-bezier(.16,.8,.24,1),transform .95s cubic-bezier(.16,.8,.24,1);transition-delay:var(--rv-d,0ms)}
+.rv-item.in{opacity:1;transform:none}
+
+/* 页脚轻呼吸分隔线 */
+.footer{border-top-color:rgba(217,180,91,.2)}
+
+/* 手机端减弱体量，保留关键动效 */
+@media(max-width:860px){
+  .hero-visual::before{width:420px;height:420px;filter:blur(24px)}
+  .stage::before{width:120vw;height:120vw;left:-30vw;top:-20vw}
+  .stage::after{width:130vw;height:130vw;right:-35vw;bottom:-30vw}
+  .rec:hover{padding-left:0}
+}
+
+/* 尊重系统减少动态偏好 */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important;transition-duration:.01ms !important}
+  .rv-item{opacity:1 !important;transform:none !important}
+  .hero-visual{transform:none !important}
+}

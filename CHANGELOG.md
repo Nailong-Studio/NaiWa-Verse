@@ -1,5 +1,14 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.1.0（2026-12-27）· 宇宙动效 + 全面去 nailoong 域名
+
+- **活星野**：Canvas 星点呼吸、十字星芒闪烁、偶发流星；固定视口的星云缓慢漂移呼吸。
+- **首页主视觉**：主星缓慢悬浮 + 光环脉动；两圈星轨反向旋转、虚线流动；三颗卫星各自浮动；桌面端鼠标轻微视差。
+- **星图页**：天球星点闪烁、选中星座的双环流动、星座悬停辉光；轨道陈列画框轻浮、弧线流动、悬停放大。
+- **全站微动效**：滚动入场（淡入上浮、逐项错峰）、时间轴节点呼吸与光点沿轴下行、按钮流光、来源行/档案条悬停反馈；全部尊重 `prefers-reduced-motion`。
+- **域名与品牌**：Cloudflare Pages 项目切到新项目 **`naiwa-verse`**（https://naiwa-verse.pages.dev/），canonical / sitemap / robots / README / Issue 模板全部更新；GitHub 组织显示名改为 **NaiWa Studio**（slug 仍为 Nailong-Studio）。
+- **素材登记卡**：121 份同名 `.txt` 中的旧产品名同步为 `NaiWa-Verse`（外部仓库名如 `lin-alg/NaiLoong` 保持原样）。
+
 ## v1.0.0（2026-12-27）· 重构为奶蛙宇宙（星图档案馆）
 
 - **仓库更名**：`NaiLoong-Universe` → `NaiWa-Verse`，定位改为「奶蛙宇宙」总档案馆：前世今生 + 全网搜集 + 全部素材（408 件 / 15 星座）。

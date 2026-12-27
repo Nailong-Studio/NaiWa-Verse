@@ -6,7 +6,7 @@
 <title>奶蛙宇宙 · NAIWA VERSE — 一只黄色蛙的前世今生与 408 件藏品</title>
 <meta name="description" content="奶蛙宇宙：从一次 AI 误读开始的非官方档案馆。408 件藏品、15 个星座、前世今生编年史与全网搜集的每一张奶蛙。">
 <meta name="theme-color" content="#06050a">
-<link rel="canonical" href="https://nailoong-universe.pages.dev/">
+<link rel="canonical" href="https://naiwa-verse.pages.dev/">
 <meta property="og:title" content="奶蛙宇宙 · NAIWA VERSE">
 <meta property="og:description" content="从一次 AI 误读开始，一只黄色团子长成了自己的宇宙。">
 <meta property="og:type" content="website">
@@ -66,12 +66,12 @@
     <div class="p-coord">RA 20h 41m · DEC +42° 18′<br><b>NW-1-040 · 主星</b></div>
     <a class="planet" href="work.html?id=NW-1-040" aria-label="星月夜 星体档案"><img src="preview/classic/奶蛙-星月夜.webp" alt="星月夜 · 奶蛙再创作"></a>
     <svg class="orbit" viewBox="0 0 720 760" fill="none" aria-hidden="true">
-      <g transform="rotate(-18 360 360)"><ellipse cx="360" cy="360" rx="322" ry="198" stroke="rgba(217,180,91,.42)" stroke-width="1" stroke-dasharray="2 8"/></g>
-      <g transform="rotate(24 360 360)"><ellipse cx="360" cy="360" rx="336" ry="252" stroke="rgba(239,231,212,.16)" stroke-width="1"/></g>
-      <circle cx="360" cy="360" r="286" stroke="rgba(217,180,91,.26)" stroke-width="1" stroke-dasharray="1 7"/>
+      <g class="orb-ring orb-a" transform="rotate(-18 360 360)"><ellipse cx="360" cy="360" rx="322" ry="198" stroke="rgba(217,180,91,.42)" stroke-width="1" stroke-dasharray="2 8"/></g>
+      <g class="orb-ring orb-b" transform="rotate(24 360 360)"><ellipse cx="360" cy="360" rx="336" ry="252" stroke="rgba(239,231,212,.16)" stroke-width="1"/></g>
+      <circle class="orb-dash" cx="360" cy="360" r="286" stroke="rgba(217,180,91,.26)" stroke-width="1" stroke-dasharray="2 8"/>
       <circle cx="360" cy="360" r="330" stroke="rgba(239,231,212,.07)" stroke-width="1"/>
       <g stroke="rgba(217,180,91,.55)" stroke-width="1"><path d="M360 6v14M360 740v14M6 360h14M700 360h14"/><path d="M262 20l4 10M458 20l-4 10M262 700l4-10M458 700l-4-10"/></g>
-      <circle cx="118" cy="452" r="3" fill="#d9b45b"/><circle cx="610" cy="252" r="2.4" fill="#efe7d4" opacity=".8"/><circle cx="588" cy="512" r="2" fill="#d9b45b" opacity=".8"/><circle cx="206" cy="176" r="1.8" fill="#efe7d4" opacity=".6"/>
+      <circle class="tw" cx="118" cy="452" r="3" fill="#d9b45b" style="animation-delay:-1.1s"/><circle class="tw" cx="610" cy="252" r="2.4" fill="#efe7d4" opacity=".8" style="animation-delay:-2.3s"/><circle class="tw" cx="588" cy="512" r="2" fill="#d9b45b" opacity=".8" style="animation-delay:-.6s"/><circle class="tw" cx="206" cy="176" r="1.8" fill="#efe7d4" opacity=".6" style="animation-delay:-3s"/>
     </svg>
     <a class="sat sat-s1" href="work.html?id=NW-1-008" aria-label="创造奶蛙 02"><img src="preview/classic/奶蛙-创造奶蛙-02.webp" alt="创造奶蛙 02"></a>
     <a class="sat sat-s2" href="work.html?id=NW-1-037" aria-label="戴珍珠耳环的少女"><img src="preview/classic/奶蛙-戴珍珠耳环的少女.webp" alt="戴珍珠耳环的少女"></a>
@@ -160,6 +160,7 @@
         <span class="idx">${String(c.index).padStart(2,'0')} · CONSTELLATION</span><span class="cnt">${c.count}<small>件</small></span>
         <div class="cn">${esc(c.name)}</div><div class="en">${esc(c.en)}</div><p class="desc">${esc(c.desc)}</p>
         <svg class="cons" viewBox="0 0 74 40" aria-hidden="true">${constellationSvg(i)}</svg></a>`).join('');
+    if(NV.observeReveal) NV.observeReveal(document.getElementById('zodiac'));
     if(NV.drawStars) NV.drawStars();
   }).catch(e=>{ console.error(e); });
 })();

@@ -6,7 +6,7 @@
 <title>全网搜集 · 奶蛙宇宙 NAIWA VERSE</title>
 <meta name="description" content="奶蛙宇宙 · 全网搜集：每一件入库素材的来源、作者、授权与原始链接，逐条登记在册。">
 <meta name="theme-color" content="#06050a">
-<link rel="canonical" href="https://nailoong-universe.pages.dev/collect.html">
+<link rel="canonical" href="https://naiwa-verse.pages.dev/collect.html">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="nv.css">
@@ -129,8 +129,9 @@
       $('extMore').classList.toggle('hidden', ext.length<=extLimit);
       $('extMore').textContent=`展开全部外部星体 · 已显示 ${Math.min(extLimit,ext.length)} / ${ext.length}`;
     }
-    $('extMore').addEventListener('click',()=>{ extLimit+=32; renderExt(); if(NV.drawStars) NV.drawStars(); });
+    $('extMore').addEventListener('click',()=>{ extLimit+=32; renderExt(); if(NV.observeReveal) NV.observeReveal(document.getElementById('extGrid')); if(NV.drawStars) NV.drawStars(); });
     renderExt();
+    if(NV.observeReveal){ NV.observeReveal(document.getElementById('cstats')); NV.observeReveal(document.getElementById('ledger')); NV.observeReveal(document.getElementById('extGrid')); }
     if(NV.drawStars) NV.drawStars();
   }).catch(e=>{ console.error(e); document.querySelector('.c-hero .side').textContent='素材清单加载失败：'+e.message; });
 })();

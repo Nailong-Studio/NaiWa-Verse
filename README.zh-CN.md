@@ -2,7 +2,7 @@
 
 **从一次 AI 误读开始的非官方档案馆：408 件藏品、15 个星座、前世今生与全网搜集素材。**
 
-[![Live](https://img.shields.io/badge/live-nailoong--universe.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://nailoong-universe.pages.dev/)
+[![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
 [![Mirror](https://img.shields.io/badge/mirror-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nailong-studio.github.io/NaiWa-Verse/)
 [![Stars](https://img.shields.io/github/stars/Nailong-Studio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/Nailong-Studio/NaiWa-Verse/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
@@ -68,7 +68,7 @@ python3 scripts/check_site.py
 python3 -m http.server 8765 --directory docs
 ```
 
-CI 在每次 push / PR 时运行同一脚本；`main` 分支的 `docs/**` 变更会自动部署到 Cloudflare Pages（`nailoong-universe` 项目）与 GitHub Pages。
+CI 在每次 push / PR 时运行同一脚本；`main` 分支的 `docs/**` 变更会自动部署到 Cloudflare Pages（`naiwa-verse` 项目）与 GitHub Pages。
 
 ## 姐妹仓库
 

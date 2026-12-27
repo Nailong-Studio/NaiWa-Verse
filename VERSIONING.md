@@ -25,4 +25,4 @@ Every release keeps these in agreement:
 1. Update `VERSION`, add a `CHANGELOG.md` heading and bump `docs/assets.json` `version`.
 2. Run `python3 scripts/check_site.py` — must print `RESULT: PASS`.
 3. Commit with an imperative subject, tag `vX.Y.Z`, push `main` + tag.
-4. Verify Cloudflare Pages (`nailoong-universe`) and GitHub Pages deployments.
+4. Verify Cloudflare Pages (`naiwa-verse`) and GitHub Pages deployments.

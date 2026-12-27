@@ -6,7 +6,7 @@
 <title>星体档案 · 奶蛙宇宙 NAIWA VERSE</title>
 <meta name="description" content="奶蛙宇宙 · 星体档案：每件素材的原作、编号、来源、授权与下载。">
 <meta name="theme-color" content="#06050a">
-<link rel="canonical" href="https://nailoong-universe.pages.dev/work.html">
+<link rel="canonical" href="https://naiwa-verse.pages.dev/work.html">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="nv.css">
@@ -154,6 +154,7 @@
         <div class="lb">SAME CONSTELLATION · 同一星座</div>
         <div class="row">${sameHtml}</div>
       </div>`;
+    if(NV.observeReveal){ NV.observeReveal(document.getElementById('detail')); }
     if(NV.drawStars) NV.drawStars();
   }).catch(e=>{
     console.error(e);

@@ -2,7 +2,7 @@
 
 **A fan-run archive that started with one AI misread: 408 assets, 15 constellations, an origin chronicle and a provenance ledger.**
 
-[![Live](https://img.shields.io/badge/live-nailoong--universe.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://nailoong-universe.pages.dev/)
+[![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
 [![Mirror](https://img.shields.io/badge/mirror-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nailong-studio.github.io/NaiWa-Verse/)
 [![Stars](https://img.shields.io/github/stars/Nailong-Studio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/Nailong-Studio/NaiWa-Verse/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
@@ -47,7 +47,7 @@ python3 scripts/check_site.py      # manifest, links, asset files, versions
 python3 -m http.server 8765 --directory docs
 ```
 
-CI runs the same script on every push/PR; pushes to `main` under `docs/**` deploy to Cloudflare Pages (`nailoong-universe`) and GitHub Pages.
+CI runs the same script on every push/PR; pushes to `main` under `docs/**` deploy to Cloudflare Pages (`naiwa-verse`) and GitHub Pages.
 
 ## Sister repository
 

@@ -6,7 +6,7 @@
 <title>星图 · 奶蛙宇宙 NAIWA VERSE</title>
 <meta name="description" content="奶蛙宇宙星图：十五个星座、408 件藏品。按星座浏览，或检索编号、标题、作者与出处。">
 <meta name="theme-color" content="#06050a">
-<link rel="canonical" href="https://nailoong-universe.pages.dev/atlas.html">
+<link rel="canonical" href="https://naiwa-verse.pages.dev/atlas.html">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="nv.css">
@@ -157,14 +157,14 @@
       const cg=el('g',{class:'cluster','data-zone':c.id,tabindex:'0',role:'button','aria-label':c.name+' '+c.count+' 件','pointer-events':'all'});
       el('circle',{cx:L.x,cy:L.y+L.r*0.55,r:L.r+44,fill:'rgba(0,0,0,0)','stroke-width':0},cg);
       if(hl){
-        el('circle',{cx:L.x,cy:L.y,r:L.r+34,fill:'none',stroke:'rgba(217,180,91,.35)','stroke-width':1,'stroke-dasharray':'2 6'},cg);
-        el('circle',{cx:L.x,cy:L.y,r:L.r+22,fill:'none',stroke:'rgba(217,180,91,.22)','stroke-width':1},cg);
+        el('circle',{class:'halo',cx:L.x,cy:L.y,r:L.r+34,fill:'none',stroke:'rgba(217,180,91,.35)','stroke-width':1,'stroke-dasharray':'2 6'},cg);
+        el('circle',{class:'halo2',cx:L.x,cy:L.y,r:L.r+22,fill:'none',stroke:'rgba(217,180,91,.22)','stroke-width':1,'stroke-dasharray':'1 7'},cg);
       }
       const pts=[];
       for(let k=0;k<L.n;k++){ const ang=rnd()*Math.PI*2, rr=Math.sqrt(rnd())*L.r*0.92; pts.push([L.x+Math.cos(ang)*rr, L.y+Math.sin(ang)*rr]); }
       const ordered=[...pts].sort((a,b)=>Math.atan2(a[1]-L.y,a[0]-L.x)-Math.atan2(b[1]-L.y,b[0]-L.x));
       el('polyline',{points:ordered.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' '),fill:'none',stroke:hl?'rgba(241,210,140,.6)':'rgba(217,180,91,.42)','stroke-width':1},cg);
-      pts.forEach((p,k)=>{ if(k===0){ el('circle',{cx:p[0],cy:p[1],r:8,fill:'rgba(217,180,91,.16)'},cg); el('circle',{cx:p[0],cy:p[1],r:3.2,fill:'#f5e7c6'},cg);} else el('circle',{cx:p[0],cy:p[1],r:hl?2:1.7,fill:'#ead7a8',opacity:.9},cg); });
+      pts.forEach((p,k)=>{ const dl='animation-delay:-'+(rnd()*4).toFixed(2)+'s'; if(k===0){ el('circle',{cx:p[0],cy:p[1],r:8,fill:'rgba(217,180,91,.16)'},cg); el('circle',{class:'star',style:dl,cx:p[0],cy:p[1],r:3.2,fill:'#f5e7c6'},cg);} else el('circle',{class:'star',style:dl,cx:p[0],cy:p[1],r:hl?2:1.7,fill:'#ead7a8',opacity:.9},cg); });
       const ly=L.y+L.r+26;
       const t=el('text',{x:L.x,y:ly,'text-anchor':'middle','font-family':'Noto Serif CJK SC,serif','font-size':hl?20:14,fill:hl?'#f1d28c':'#e2d9c5','letter-spacing':hl?'3':'1.5'},cg); t.textContent=c.name;
       if(hl){
@@ -287,6 +287,7 @@
   function render(){
     syncChrome();
     if(state.view==='grid'){ renderGrid(); } else { renderOrbitZone(); }
+    if(NV.observeReveal){ NV.observeReveal(document.getElementById('orbitView')); NV.observeReveal(document.getElementById('gridView')); }
     if(NV.drawStars) NV.drawStars();
   }
 
