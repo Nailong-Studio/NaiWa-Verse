@@ -1,6 +1,6 @@
 # NaiWa Verse · 奶蛙宇宙
 
-**A fan-run archive that started with one AI misread: 2131 assets, 15 constellations, an origin chronicle and a provenance ledger.**
+**A fan-run archive that started with one AI misread: 2126 assets, 15 constellations, an origin chronicle and a provenance ledger.**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
 [![Mirror](https://img.shields.io/badge/mirror-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nailong-studio.github.io/NaiWa-Verse/)
@@ -19,7 +19,7 @@ A small archive indexed as a star atlas. The universe is the navigation system, 
 - **Stars** = every catalogued asset, numbered `NW-<category>-<index>` (e.g. `NW-1-037`)
 - **Orbits** = the origin & afterlife timeline
 
-Five pages ship in `docs/`:
+Six pages ship in `docs/`:
 
 | Page | File | What it holds |
 | --- | --- | --- |
@@ -28,12 +28,13 @@ Five pages ship in `docs/`:
 | Celestial Record | `docs/work.html?id=NW-1-037` | Large image / video / audio, number, source, licence, provenance card, same-constellation picks |
 | Origin & Afterlife | `docs/history.html` | Eight milestones from the 2024-10-02 Xingye AI misread to the 2026-11 overseas wave, with evidence grades and references |
 | Open Collection | `docs/collect.html` | Source ledger: every external source, author, licence and count, plus external stars |
+| External Link Ledger | `docs/links.html` | 63 off-site links: Bilibili films, fan animation, clay/craft UP creators, Douyin / Xiaohongshu shares, GIF & meme archives — links only |
 
 Fully static, zero build step, zero external CDN dependencies; self-hosted woff2 font subsets.
 
 ## Single source of truth
 
-- **`docs/assets.json`** — 2131 items across 15 categories: `no`, title, narrative, file, thumbnail, preview, source, licence and sidecar card.
+- **`docs/assets.json`** — 2126 items across 15 categories: `no`, title, narrative, file, thumbnail, preview, source, licence and sidecar card.
 - **Originals** live in `docs/<category>/` with a same-named `.txt` provenance card.
 - **Thumbnails** in `docs/thumbs/` (≤480px), **previews** in `docs/preview/` (≤1600px WebP).
 - See `docs/SOURCES.md`, `docs/DUPLICATES.md`, `docs/VOICE.md`.

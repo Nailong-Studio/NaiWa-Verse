@@ -1,9 +1,9 @@
 {
  "name": "奶蛙宇宙 · 素材总清单",
  "repo": "Nailong-Studio/NaiWa-Verse",
- "version": "1.3.0",
+ "version": "1.3.1",
  "generated": "2026-12-27",
- "total": 2131,
+ "total": 2126,
  "categories": [
   {
    "id": "classic",
@@ -113,7 +113,7 @@
    "id": "audio",
    "name": "音效语音",
    "desc": "奶蛙笑声、语音、启动口令与提示音效",
-   "count": 19,
+   "count": 14,
    "index": 14,
    "en": "Audio"
   },
@@ -46724,28 +46724,6 @@
    "no": "NW-14-007"
   },
   {
-   "id": "audio/奶蛙-奶蛋安迪.mp3",
-   "category": "audio",
-   "categoryName": "音效语音",
-   "title": "奶蛋 · 安~迪~",
-   "file": "audio/奶蛙-奶蛋安迪.mp3",
-   "raw": "audio/奶蛙-奶蛋安迪.mp3",
-   "thumb": "thumbs/audio/奶蛙-奶蛋安迪.webp",
-   "type": "audio",
-   "bytes": 13112,
-   "narrative": "约 1.6 秒的奶蛋呼唤语音，一字一顿念着「安~迪~」。",
-   "license": "社区共有（lin-alg/NaiLoong；非商业署名收录）",
-   "source": "lin-alg/NaiLoong（社区语音）",
-   "form": "naiwa",
-   "width": 0,
-   "height": 0,
-   "preview": null,
-   "sidecar": "audio/奶蛙-奶蛋安迪.mp3.txt",
-   "categoryIndex": 14,
-   "categoryEn": "Audio",
-   "no": "NW-14-008"
-  },
-  {
    "id": "audio/奶蛙-启动语音-1.wav",
    "category": "audio",
    "categoryName": "音效语音",
@@ -46765,7 +46743,7 @@
    "sidecar": "audio/奶蛙-启动语音-1.wav.txt",
    "categoryIndex": 14,
    "categoryEn": "Audio",
-   "no": "NW-14-009"
+   "no": "NW-14-008"
   },
   {
    "id": "audio/奶蛙-启动语音-2.wav",
@@ -46787,7 +46765,7 @@
    "sidecar": "audio/奶蛙-启动语音-2.wav.txt",
    "categoryIndex": 14,
    "categoryEn": "Audio",
-   "no": "NW-14-010"
+   "no": "NW-14-009"
   },
   {
    "id": "audio/奶蛙-启动语音-3.wav",
@@ -46809,7 +46787,7 @@
    "sidecar": "audio/奶蛙-启动语音-3.wav.txt",
    "categoryIndex": 14,
    "categoryEn": "Audio",
-   "no": "NW-14-011"
+   "no": "NW-14-010"
   },
   {
    "id": "audio/奶蛙-启动语音-4.wav",
@@ -46831,7 +46809,7 @@
    "sidecar": "audio/奶蛙-启动语音-4.wav.txt",
    "categoryIndex": 14,
    "categoryEn": "Audio",
-   "no": "NW-14-012"
+   "no": "NW-14-011"
   },
   {
    "id": "audio/奶蛙-音效-Boop.wav",
@@ -46853,7 +46831,7 @@
    "sidecar": "audio/奶蛙-音效-Boop.wav.txt",
    "categoryIndex": 14,
    "categoryEn": "Audio",
-   "no": "NW-14-013"
+   "no": "NW-14-012"
   },
   {
    "id": "audio/奶蛙-音效-Croak.wav",
@@ -46875,7 +46853,7 @@
    "sidecar": "audio/奶蛙-音效-Croak.wav.txt",
    "categoryIndex": 14,
    "categoryEn": "Audio",
-   "no": "NW-14-014"
+   "no": "NW-14-013"
   },
   {
    "id": "audio/奶蛙-音效-Send.mp3",
@@ -46897,95 +46875,7 @@
    "sidecar": "audio/奶蛙-音效-Send.mp3.txt",
    "categoryIndex": 14,
    "categoryEn": "Audio",
-   "no": "NW-14-015"
-  },
-  {
-   "id": "audio/奶蛙-提示音-忙碌.wav",
-   "category": "audio",
-   "categoryName": "音效语音",
-   "title": "桌宠提示音 · 忙碌",
-   "file": "audio/奶蛙-提示音-忙碌.wav",
-   "raw": "audio/奶蛙-提示音-忙碌.wav",
-   "thumb": "thumbs/audio/奶蛙-提示音-忙碌.webp",
-   "type": "audio",
-   "bytes": 7982,
-   "narrative": "忙碌状态的桌宠短提示音；由仓库脚本 build_pet_assets.py 生成，时长约 0.2 秒。",
-   "license": "MIT",
-   "source": "liaosongjie/Codex-Voice-Input（MIT）",
-   "form": "naiwa",
-   "width": 0,
-   "height": 0,
-   "preview": null,
-   "sidecar": "audio/奶蛙-提示音-忙碌.wav.txt",
-   "categoryIndex": 14,
-   "categoryEn": "Audio",
-   "no": "NW-14-016"
-  },
-  {
-   "id": "audio/奶蛙-提示音-出错.wav",
-   "category": "audio",
-   "categoryName": "音效语音",
-   "title": "桌宠提示音 · 出错",
-   "file": "audio/奶蛙-提示音-出错.wav",
-   "raw": "audio/奶蛙-提示音-出错.wav",
-   "thumb": "thumbs/audio/奶蛙-提示音-出错.webp",
-   "type": "audio",
-   "bytes": 14156,
-   "narrative": "出错状态的桌宠短提示音；由仓库脚本 build_pet_assets.py 生成，时长约 0.2 秒。",
-   "license": "MIT",
-   "source": "liaosongjie/Codex-Voice-Input（MIT）",
-   "form": "naiwa",
-   "width": 0,
-   "height": 0,
-   "preview": null,
-   "sidecar": "audio/奶蛙-提示音-出错.wav.txt",
-   "categoryIndex": 14,
-   "categoryEn": "Audio",
-   "no": "NW-14-017"
-  },
-  {
-   "id": "audio/奶蛙-提示音-倾听.wav",
-   "category": "audio",
-   "categoryName": "音效语音",
-   "title": "桌宠提示音 · 倾听",
-   "file": "audio/奶蛙-提示音-倾听.wav",
-   "raw": "audio/奶蛙-提示音-倾听.wav",
-   "thumb": "thumbs/audio/奶蛙-提示音-倾听.webp",
-   "type": "audio",
-   "bytes": 9744,
-   "narrative": "倾听状态的桌宠短提示音；由仓库脚本 build_pet_assets.py 生成，时长约 0.2 秒。",
-   "license": "MIT",
-   "source": "liaosongjie/Codex-Voice-Input（MIT）",
-   "form": "naiwa",
-   "width": 0,
-   "height": 0,
-   "preview": null,
-   "sidecar": "audio/奶蛙-提示音-倾听.wav.txt",
-   "categoryIndex": 14,
-   "categoryEn": "Audio",
-   "no": "NW-14-018"
-  },
-  {
-   "id": "audio/奶蛙-提示音-目标.wav",
-   "category": "audio",
-   "categoryName": "音效语音",
-   "title": "桌宠提示音 · 目标",
-   "file": "audio/奶蛙-提示音-目标.wav",
-   "raw": "audio/奶蛙-提示音-目标.wav",
-   "thumb": "thumbs/audio/奶蛙-提示音-目标.webp",
-   "type": "audio",
-   "bytes": 10188,
-   "narrative": "目标状态的桌宠短提示音；由仓库脚本 build_pet_assets.py 生成，时长约 0.2 秒。",
-   "license": "MIT",
-   "source": "liaosongjie/Codex-Voice-Input（MIT）",
-   "form": "naiwa",
-   "width": 0,
-   "height": 0,
-   "preview": null,
-   "sidecar": "audio/奶蛙-提示音-目标.wav.txt",
-   "categoryIndex": 14,
-   "categoryEn": "Audio",
-   "no": "NW-14-019"
+   "no": "NW-14-014"
   },
   {
    "id": "assets/奶蛙-logo.jpg",

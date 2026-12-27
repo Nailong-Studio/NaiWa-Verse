@@ -1,0 +1,571 @@
+{
+ "version": "1.3.1",
+ "updated": "2026-12-27",
+ "intro": "站外链接总账：只登记公开页面地址，不搬运无再分发许可的图片、GIF 与视频；视频/图库版权归原作者与平台所有。",
+ "sections": [
+  {
+   "id": "animation",
+   "name": "原创动画 · 3D 短片 · AI 短片",
+   "desc": "B 站上的奶蛙原创动画、3D 短片与 AI 二创长片；只登记原视频地址，不搬运视频文件。",
+   "items": [
+    {
+     "title": "【夏雷】奶蛙与奶家人｜一场在水光倒影中奏响的交响乐｜原创动画",
+     "url": "https://www.bilibili.com/video/BV1zzSNzREiv/",
+     "platform": "B站",
+     "bvid": "BV1zzSNzREiv",
+     "author": "亚尧澳奇",
+     "date": "2026-12-22",
+     "note": "正片 0:52，另有 2 段拍摄花絮；3D 原创动画"
+    },
+    {
+     "title": "不必在意别人眼观【忧郁奶蛙】",
+     "url": "https://www.bilibili.com/video/BV1sVWn6tEYJ/",
+     "platform": "B站",
+     "bvid": "BV1sVWn6tEYJ",
+     "author": "阿吖_aya",
+     "date": "2026-11-13",
+     "note": "3D 动画短篇，虚幻引擎制作"
+    },
+    {
+     "title": "《奶蛙奥特曼》第50集《飞得更高》",
+     "url": "https://www.bilibili.com/video/BV144Hr6HEvh/",
+     "platform": "B站",
+     "bvid": "BV144Hr6HEvh",
+     "author": "李人也",
+     "date": "2026-10-04",
+     "note": "原创 3D 动画，奶蛙为 AI 生成模型"
+    },
+    {
+     "title": "奶蛙，我想停下来，慢一点......",
+     "url": "https://www.bilibili.com/video/BV1Ntng64Ee7/",
+     "platform": "B站",
+     "bvid": "BV1Ntng64Ee7",
+     "author": "哈莫子HMZ",
+     "date": "2026-10-18",
+     "note": "AI 短片 / 意识流鬼畜"
+    },
+    {
+     "title": "从奶龙到奶蛙，来时路……",
+     "url": "https://www.bilibili.com/video/BV1bHpi65EfN/",
+     "platform": "B站",
+     "bvid": "BV1bHpi65EfN",
+     "author": "海恩OvO塞弗罗",
+     "date": "2026-10-10",
+     "note": "奶龙→奶蛙的来时路混剪"
+    },
+    {
+     "title": "奶蛙的神圣飞升",
+     "url": "https://www.bilibili.com/video/BV1U5U7ziELX/",
+     "platform": "B站",
+     "bvid": "BV1U5U7ziELX",
+     "author": "明明无心",
+     "date": "2026-12-20",
+     "note": "3D 动画短片"
+    },
+    {
+     "title": "离谱的奶蛙和papa",
+     "url": "https://www.bilibili.com/video/BV1CxcXzuETr/",
+     "platform": "B站",
+     "bvid": "BV1CxcXzuETr",
+     "author": "爱吃奶萌炒饭",
+     "date": "2026-03-10",
+     "note": "AI 动画，奶蛙 / 奶papa / 奶尼尔客串"
+    },
+    {
+     "title": "奶蛙危机第一集:一切的开始😱",
+     "url": "https://www.bilibili.com/video/BV1Xwbv6fE43/",
+     "platform": "B站",
+     "bvid": "BV1Xwbv6fE43",
+     "author": "熬夜冠军非典瓜",
+     "date": "2026-08-17",
+     "note": "像素风系列：一群人与奶蛙对抗的搞笑故事"
+    },
+    {
+     "title": "所以，我决定成为一只奶蛙【奶蛙 x ヨルシカ】【AI整活放映厅】",
+     "url": "https://www.bilibili.com/video/BV1ycSpzyEML/",
+     "platform": "B站",
+     "bvid": "BV1ycSpzyEML",
+     "author": "",
+     "date": "",
+     "note": "AI 整活 / 音乐向短片"
+    },
+    {
+     "title": "意外穿越到奶蛙世界",
+     "url": "https://www.bilibili.com/video/BV1Kseb6EECq/",
+     "platform": "B站",
+     "bvid": "BV1Kseb6EECq",
+     "author": "",
+     "date": "",
+     "note": "AI 剧情短片"
+    },
+    {
+     "title": "以第一视角打开奶蛙的一生",
+     "url": "https://www.bilibili.com/video/BV1yAo4BsEvP/",
+     "platform": "B站",
+     "bvid": "BV1yAo4BsEvP",
+     "author": "奶史_",
+     "date": "",
+     "note": "第一视角剧情短片"
+    },
+    {
+     "title": "奶蛙的童年 奶蛙喜欢捡东西吃 【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1HykrzkEP2/",
+     "platform": "B站",
+     "bvid": "BV1HykrzkEP2",
+     "author": "我不是烤王",
+     "date": "",
+     "note": "AI 短片"
+    },
+    {
+     "title": "奶顿发现苹果定律",
+     "url": "https://www.bilibili.com/video/BV1zyLe6NE3s/",
+     "platform": "B站",
+     "bvid": "BV1zyLe6NE3s",
+     "author": "",
+     "date": "",
+     "note": "AI 脑洞短片"
+    },
+    {
+     "title": "很神圣",
+     "url": "https://www.bilibili.com/video/BV1ZQUUzrEfw/",
+     "platform": "B站",
+     "bvid": "BV1ZQUUzrEfw",
+     "author": "亚尧澳奇",
+     "date": "",
+     "note": "短片"
+    },
+    {
+     "title": "《奶蛙·彼岸》",
+     "url": "https://www.bilibili.com/video/BV15cn664EJQ/",
+     "platform": "B站",
+     "bvid": "BV15cn664EJQ",
+     "author": "syydaniel/naiwa-beyond",
+     "date": "",
+     "note": "8 分 27 秒 3D 动画短片；项目 MIT，仅文档/剧照，无视频文件（此前已登记）"
+    }
+   ]
+  },
+  {
+   "id": "handbook",
+   "name": "手书 · 描改 · 舞蹈 · 鬼畜",
+   "desc": "B 站手书 / meme / 舞蹈 / 鬼畜类视频；多数为逐帧或模板二创。",
+   "items": [
+    {
+     "title": "奶蛙这么可爱真是抱歉",
+     "url": "https://www.bilibili.com/video/BV1dhK16gEkx/",
+     "platform": "B站",
+     "bvid": "BV1dhK16gEkx",
+     "author": "炫炫常乐",
+     "date": "2026-07-20",
+     "note": "逐帧动画 / 描改手书"
+    },
+    {
+     "title": "【奶蛙手书】是奶龙就来看我画的兄弟",
+     "url": "https://www.bilibili.com/video/BV1EcC1zHEf7/",
+     "platform": "B站",
+     "bvid": "BV1EcC1zHEf7",
+     "author": "雨茜XD",
+     "date": "2026-12-13",
+     "note": "一日速成手书动画"
+    },
+    {
+     "title": "[奶蛙×奶龙手书]像个笨蛋一样(这算不算水仙",
+     "url": "https://www.bilibili.com/video/BV1rV8v6LEqT/",
+     "platform": "B站",
+     "bvid": "BV1rV8v6LEqT",
+     "author": "",
+     "date": "2026-08-24",
+     "note": "同人手书 / meme"
+    },
+    {
+     "title": "【奶蛙x豆包meme】l love you so……?",
+     "url": "https://www.bilibili.com/video/BV1WMHf6tELt/",
+     "platform": "B站",
+     "bvid": "BV1WMHf6tELt",
+     "author": "某火柴灬灬",
+     "date": "2026-10-06",
+     "note": "同人手书 / meme"
+    },
+    {
+     "title": "奶蛙舞，喽啰试着跳了",
+     "url": "https://www.bilibili.com/video/BV1ZE3K6CEWd/",
+     "platform": "B站",
+     "bvid": "BV1ZE3K6CEWd",
+     "author": "",
+     "date": "2026-07-25",
+     "note": "奶蛙舞 / 原创动画"
+    },
+    {
+     "title": "这奶蛙跳舞有力气，道士都不敢收啊(cr:@拐一斤)",
+     "url": "https://www.bilibili.com/video/BV1xrUTzMEFg/",
+     "platform": "B站",
+     "bvid": "BV1xrUTzMEFg",
+     "author": "元气小师妹在此",
+     "date": "2026-12-15",
+     "note": "舞蹈 / 鬼畜，转载自 @拐一斤"
+    },
+    {
+     "title": "奶蛙之舞",
+     "url": "https://www.bilibili.com/video/BV1fnRTBWExr/",
+     "platform": "B站",
+     "bvid": "BV1fnRTBWExr",
+     "author": "瞌睡虫星野",
+     "date": "2026-05-01",
+     "note": "奶蛙一家搞抽象"
+    },
+    {
+     "title": "奶蛙趣味舞",
+     "url": "https://www.bilibili.com/video/BV1g6Wu6gEaN/",
+     "platform": "B站",
+     "bvid": "BV1g6Wu6gEaN",
+     "author": "从新开始66",
+     "date": "2026-11-10",
+     "note": "舞蹈 / 鬼畜，初音未来"
+    },
+    {
+     "title": "《奶蛙stlye-全明星版》",
+     "url": "https://www.bilibili.com/video/BV15ZDKBvE8w/",
+     "platform": "B站",
+     "bvid": "BV15ZDKBvE8w",
+     "author": "爱吃奶萌炒饭",
+     "date": "2026-04-04",
+     "note": "江南 Style 鬼畜全明星"
+    },
+    {
+     "title": "每天闲着没事学奶蛙蹦达两下 感觉想明白了很多事",
+     "url": "https://www.bilibili.com/video/BV16uWA6TEt8/",
+     "platform": "B站",
+     "bvid": "BV16uWA6TEt8",
+     "author": "x月下琥珀x",
+     "date": "2026-10-13",
+     "note": "奶蛙舞 / 恋爱循环向"
+    }
+   ]
+  },
+  {
+   "id": "clay",
+   "name": "手工 · 橡皮泥 · 超轻黏土 · 脆皮捏捏 UP主",
+   "desc": "捏橡皮泥、超轻黏土、脆皮捏捏、3D 打印/造物的奶蛙手工 UP 主；点视频可进 B 站看作者主页与合集。",
+   "items": [
+    {
+     "title": "粘土自制可动奶蛙，未上色，预告",
+     "url": "https://www.bilibili.com/video/BV1HZCyzWEhZ/",
+     "platform": "B站",
+     "bvid": "BV1HZCyzWEhZ",
+     "author": "白菜顿黄金",
+     "date": "2026-12-13",
+     "note": "超轻粘土 / 可动奶蛙"
+    },
+    {
+     "title": "如何制作一个奶蛙",
+     "url": "https://www.bilibili.com/video/BV1pUao6UEwz/",
+     "platform": "B站",
+     "bvid": "BV1pUao6UEwz",
+     "author": "昼青青昼",
+     "date": "2026-09-30",
+     "note": "手工教程 / DIY / meshy"
+    },
+    {
+     "title": "艺术的奶蛙",
+     "url": "https://www.bilibili.com/video/BV1xStw6REPr/",
+     "platform": "B站",
+     "bvid": "BV1xStw6REPr",
+     "author": "昼青青昼",
+     "date": "2026-08-28",
+     "note": "手工 / 青蛙 / 奶蛙"
+    },
+    {
+     "title": "自由的奶蛙…",
+     "url": "https://www.bilibili.com/video/BV1UYaa6QExd/",
+     "platform": "B站",
+     "bvid": "BV1UYaa6QExd",
+     "author": "虾虾虾捏",
+     "date": "2026-09-27",
+     "note": "一起做手工吧"
+    },
+    {
+     "title": "奶胡 为你引路",
+     "url": "https://www.bilibili.com/video/BV1cAWy6pEtD/",
+     "platform": "B站",
+     "bvid": "BV1cAWy6pEtD",
+     "author": "--孔方--",
+     "date": "2026-11-14",
+     "note": "超轻黏土，奶蛙二创，作品可售"
+    },
+    {
+     "title": "随机教会一个路过的网友如何用蜜雪不倒翁制作奶蛙(第二期)",
+     "url": "https://www.bilibili.com/video/BV1Qybv6cE1q/",
+     "platform": "B站",
+     "bvid": "BV1Qybv6cE1q",
+     "author": "钛星长毛兔",
+     "date": "2026-08-18",
+     "note": "模型制作 / 手工涂装教程"
+    },
+    {
+     "title": "一口气捏完一桌脆皮捏捏! 爆浆奶脚、嬉皮笑脸蛙、圣诞奶蛙球...",
+     "url": "https://www.bilibili.com/video/BV1nvyKzUEmt/",
+     "platform": "B站",
+     "bvid": "BV1nvyKzUEmt",
+     "author": "是科学吖",
+     "date": "2026-12-13",
+     "note": "脆皮捏捏 / 解压 / 无人声"
+    },
+    {
+     "title": "从高中手搓铠甲退化到大学造奶蛙，牢肠经历了什么......",
+     "url": "https://www.bilibili.com/video/BV1xvJ66gEuC/",
+     "platform": "B站",
+     "bvid": "BV1xvJ66gEuC",
+     "author": "墨成次元工坊",
+     "date": "2026-10-15",
+     "note": "造奶蛙 / 手工 vlog"
+    },
+    {
+     "title": "奶蛙手工（小石头头头头头头头头头头）",
+     "url": "http://www.iqiyi.com/v_19wkgr1fpig.html",
+     "platform": "爱奇艺",
+     "author": "小石头头头头头头头头头头",
+     "date": "2026-09-11",
+     "note": "00:56 手工视频，爱奇艺转载页"
+    },
+    {
+     "title": "奶龙家族请求出战 沉浸式的一期（小珊宅宅捏圈霸总）",
+     "url": "https://v.douyin.com/4Jiy3HFYhlw/",
+     "platform": "抖音",
+     "author": "小珊宅宅捏圈霸总",
+     "date": "",
+     "note": "捏圈/黏土向抖音分享链接，需在抖音打开"
+    }
+   ]
+  },
+  {
+   "id": "abstract",
+   "name": "整活 · 抽象系列 · 选择类",
+   "desc": "B 站上的奶蛙抽象系列、选择类互动与整活合集。",
+   "items": [
+    {
+     "title": "奶蛙洗脚水饮料",
+     "url": "https://www.bilibili.com/video/BV1JVLh6fELc/",
+     "platform": "B站",
+     "bvid": "BV1JVLh6fELc",
+     "author": "",
+     "date": "",
+     "note": "整活 / 抽象短片"
+    },
+    {
+     "title": "奶蜗",
+     "url": "https://www.bilibili.com/video/BV11ajY67ESE/",
+     "platform": "B站",
+     "bvid": "BV11ajY67ESE",
+     "author": "",
+     "date": "",
+     "note": "奶蛙 × 蜗牛 抽象短片"
+    },
+    {
+     "title": "选择奶蛙还是奶块？",
+     "url": "https://www.bilibili.com/video/BV1WSYJ6jEif/",
+     "platform": "B站",
+     "bvid": "BV1WSYJ6jEif",
+     "author": "",
+     "date": "",
+     "note": "选择类 / 抽象互动"
+    },
+    {
+     "title": "选择奶蛙还是奶蛇",
+     "url": "https://www.bilibili.com/video/BV1n9pJ67EMd/",
+     "platform": "B站",
+     "bvid": "BV1n9pJ67EMd",
+     "author": "奶点_",
+     "date": "",
+     "note": "2:26，选择类系列"
+    },
+    {
+     "title": "选择一个奶伴陪你逃出诡异邮轮",
+     "url": "https://www.bilibili.com/video/BV1vVtA6TEht/",
+     "platform": "B站",
+     "bvid": "BV1vVtA6TEht",
+     "author": "别在纠缠本少",
+     "date": "",
+     "note": "1:35，选择类系列"
+    },
+    {
+     "title": "全网呼叫奶家人！",
+     "url": "https://www.bilibili.com/video/BV17t9xBBEeW/",
+     "platform": "B站",
+     "bvid": "BV17t9xBBEeW",
+     "author": "",
+     "date": "",
+     "note": "0:22，整活短片"
+    },
+    {
+     "title": "小鸟欢乐的在树上叽叽喳喳~",
+     "url": "https://www.bilibili.com/video/BV1JAjH6BEDU/",
+     "platform": "B站",
+     "bvid": "BV1JAjH6BEDU",
+     "author": "邪恶小奶蛙",
+     "date": "",
+     "note": "0:25，邪恶小奶蛙"
+    },
+    {
+     "title": "奶蛙只是在看你",
+     "url": "https://www.bilibili.com/video/BV1sCNy6JE76/",
+     "platform": "B站",
+     "bvid": "BV1sCNy6JE76",
+     "author": "",
+     "date": "",
+     "note": "0:30，凝视类短片"
+    },
+    {
+     "title": "选择奶粉还是奶鼠",
+     "url": "https://www.bilibili.com/video/BV13ExC6gEAY/",
+     "platform": "B站",
+     "bvid": "BV13ExC6gEAY",
+     "author": "",
+     "date": "",
+     "note": "2:07，选择类"
+    },
+    {
+     "title": "奶龙告了奶蛙！律师事务所发布声明（广州日报）",
+     "url": "https://www.bilibili.com/video/BV1bXmRzGEhT/",
+     "platform": "B站",
+     "bvid": "BV1bXmRzGEhT",
+     "author": "广州日报",
+     "date": "2026-12-17",
+     "note": "新闻/事件视频，非二创；供了解 2026-12-16 权利方声明背景"
+    }
+   ]
+  },
+  {
+   "id": "douyin",
+   "name": "抖音 / 小红书分享链接（打不开或下载不了的地址）",
+   "desc": "这些链接来自公开帖子里的抖音/小红书分享口令，多数需要跳到 App 才能播放；本站不下载、不转存，只把地址原样留在这里。短链可能随平台规则失效。",
+   "items": [
+    {
+     "title": "《奶蛙测试 The Naiwa Test》",
+     "url": "https://v.douyin.com/jFsSveywc4A",
+     "platform": "抖音",
+     "author": "ericchan916（项目 MIT）",
+     "note": "9:16 纯代码动画；此前已登记"
+    },
+    {
+     "title": "奶蛙只想要个家",
+     "url": "https://v.douyin.com/96rxRa1K8eU/",
+     "platform": "抖音",
+     "author": "奶团",
+     "note": "#奶蛙 #感动 #家"
+    },
+    {
+     "title": "他的生日，只有两个馒头！（第一集）",
+     "url": "https://v.douyin.com/S64Qp-wdACw/",
+     "platform": "抖音",
+     "author": "肥鸡煲",
+     "note": "奶蛙剧情短片系列"
+    },
+    {
+     "title": "奶蛙吞咽了太多意义，但生命只需呼吸",
+     "url": "https://v.douyin.com/HOXfeZTnVg4/",
+     "platform": "抖音",
+     "author": "嵇绍",
+     "note": "#奶蛙 #委屈"
+    },
+    {
+     "title": "奶蛙：一百分的家",
+     "url": "https://v.douyin.com/sMT2Ud6saJw/",
+     "platform": "抖音",
+     "author": "铃溪AIGC",
+     "note": "#奶蛙 #豆包 #治愈；另有第二集分享"
+    },
+    {
+     "title": "植奶大战僵奶",
+     "url": "https://v.douyin.com/QATJpRY37lg/",
+     "platform": "抖音",
+     "author": "暖杀🔥",
+     "note": "奶蛙植物大战僵尸可爱向"
+    },
+    {
+     "title": "奶龙捧腹大笑（尿啊版）原版出处",
+     "url": "https://v.douyin.com/3_5g_fmG8fk/",
+     "platform": "抖音",
+     "author": "（原贴未署名）",
+     "note": "奶蛙笑声/捧腹大笑梗的声音来源线索，并非奶蛙正片"
+    },
+    {
+     "title": "奶蛙情绪帖（小红书分享）",
+     "url": "https://xhslink.cn/o/28HMhGO7WAj",
+     "platform": "小红书",
+     "author": "公开帖子分享",
+     "note": "小红书短链，需在 App 打开"
+    },
+    {
+     "title": "抖音「奶蛙」搜索入口",
+     "url": "https://www.douyin.com/search/%E5%A5%B6%E8%9B%99",
+     "platform": "抖音",
+     "author": "",
+     "note": "站内搜索页；登录/验证后可见更多视频"
+    },
+    {
+     "title": "小红书「奶蛙」搜索入口",
+     "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%B6%E8%9B%99",
+     "platform": "小红书",
+     "author": "",
+     "note": "站内搜索页；登录后可见笔记与图片"
+    },
+    {
+     "title": "B 站「奶蛙」搜索入口",
+     "url": "https://search.bilibili.com/all?keyword=%E5%A5%B6%E8%9B%99",
+     "platform": "B站",
+     "author": "",
+     "note": "站内搜索页；视频数量最多"
+    }
+   ]
+  },
+  {
+   "id": "archives",
+   "name": "动态图 · 表情包 · 图库站（外链）",
+   "desc": "这些站收集了大量奶蛙 GIF 动图、表情包、头像和视频；多数未给出可再分发许可或为第三方转载，所以只登记入口，不批量搬图。",
+   "items": [
+    {
+     "title": "naiwa.meme — 奶蛙表情包 / GIF / 头像 / 壁纸 / 视频",
+     "url": "https://naiwa.meme/",
+     "platform": "图库",
+     "note": "204 张表情包（66 张 GIF）、101 款头像、76 张壁纸、352 个视频；站内素材注明来源/许可，视频跳转原平台"
+    },
+    {
+     "title": "naiwa.meme — 表情包大全（GIF 动图）",
+     "url": "https://naiwa.meme/stickers/",
+     "platform": "图库",
+     "note": "按大笑、无语、生气、卖萌等分类，可长按保存；另见 /stickers/daily/ 日常 124 张"
+    },
+    {
+     "title": "MemeBako — 奶蛙表情包 / 名画二创 / 立绘",
+     "url": "https://memebako.com/naiwa/memes",
+     "platform": "图库",
+     "note": "273 张素材、5 类；另见 /nailong/naiwa（219 件专题）"
+    },
+    {
+     "title": "叮叮素材库 — 137 张奶蛙 GIF 表情包（AcFun 介绍页）",
+     "url": "https://www.acfun.cn/a/ac49108626",
+     "platform": "素材站",
+     "note": "第三方转载介绍，指向网盘下载；授权不明，仅登记链接"
+    },
+    {
+     "title": "ddsck.com — 新版奶蛙表情包网盘页",
+     "url": "https://ddsck.com/sucai/naiwa.html",
+     "platform": "素材站",
+     "note": "137 张 GIF / 约 113 MB；第三方素材站，下载前请自行核对授权"
+    },
+    {
+     "title": "App Store — 奶蛙表情包（400+ 动图贴纸）",
+     "url": "https://apps.apple.com/cn/app/%E5%A5%B6%E8%9B%99%E8%A1%A8%E6%83%85%E5%8C%85-%E9%AD%94%E6%80%A7%E6%90%9E%E7%AC%91%E5%8A%A8%E5%9B%BE%E6%96%97%E5%9B%BE%E7%A5%9E%E5%99%A8%E4%B8%80%E7%82%B9%E5%8F%91%E5%BE%AE%E4%BF%A1/id6813778216",
+     "platform": "App Store",
+     "note": "iPhone 应用，400+ 动图，每天免费 5 次，Pro ¥8 买断"
+    },
+    {
+     "title": "奶蛙官网 milkyfrog.com（奶蛙科技 / 小游戏）",
+     "url": "https://milkyfrog.com/",
+     "platform": "官网",
+     "note": "北京奶蛙科技官网，含奶蛙小游戏与红包封面入口"
+    }
+   ]
+  }
+ ]
+}

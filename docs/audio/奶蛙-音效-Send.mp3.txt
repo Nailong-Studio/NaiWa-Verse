@@ -10,6 +10,6 @@
 许可：CC BY-NC 4.0（素材；代码 MIT）
 原始路径：naiwa-send.mp3
 原始文件：MP3 · 18392 字节 · SHA-256 2286de812e735ffc2e5f9a712ad534ad5d8aaba6d95df4095de762b9560ec586
-入库：NW-14-015 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
+入库：NW-14-014 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
 
 署名：alaricchanchs-crypto/dsh-naiwa-studio（素材 CC BY-NC 4.0）；启动视频由 Minimax H3 生成，机械语音由 edge-tts 合成，音效由该项目脚本合成，详见仓库 CREDITS.md；禁止商业使用。
