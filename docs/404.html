@@ -4,8 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>迷航 · 奶蛙宇宙</title>
-<link rel="icon" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="nv.css">
+<style>
+.notfound{position:relative;z-index:3;text-align:center;padding:56px 20px 96px}
+.nf-face{width:136px;height:136px;border-radius:50%;object-fit:cover;border:3px solid #ffd83d;background:#fffcf2;margin:0 auto 24px;display:block;box-shadow:0 0 0 8px rgba(255,216,61,.12),0 18px 50px -18px rgba(255,216,61,.65);animation:nfFloat 5.4s ease-in-out infinite}
+@keyframes nfFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.notfound h1{font-family:var(--serif);font-size:52px;line-height:1.15;letter-spacing:.06em;color:#f4ecd9;margin-bottom:14px}
+.notfound p{font-size:13.5px;line-height:2;color:#a9a091;max-width:520px;margin:0 auto}
+.nf-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:26px}
+.nf-actions a{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(239,231,212,.2);border-radius:999px;padding:10px 17px;color:#e4d9c5;font-size:12.5px;letter-spacing:.05em;text-decoration:none;background:rgba(255,255,255,.025);transition:border-color .2s,color .2s,background .2s}
+.nf-actions a:hover{border-color:#ffd83d;color:#ffe59a}
+.nf-actions a.primary{background:#ffd83d;border-color:#ffd83d;color:#1a1612;font-weight:700;box-shadow:3px 3px 0 rgba(0,0,0,.4)}
+.nf-actions a.primary:hover{background:#fff3c8;color:#1a1612}
+@media(max-width:600px){.notfound h1{font-size:36px}.nf-face{width:110px;height:110px}}
+</style>
 </head>
 <body>
 <div class="stage">
@@ -21,9 +36,15 @@
   <div class="top-right"><a class="top-search" href="atlas.html">星图</a></div>
 </header>
 <div class="notfound">
-  <h1>迷航了</h1>
-  <p>这片星域没有登记在册的星体，可能已经搬家或从未存在。<br>回到星图，重新找一颗。</p>
-  <a href="index.html">回到奶蛙宇宙 →</a>
+  <img class="nf-face" src="official/mf-logo.webp" alt="奶蛙">
+  <h1>奶蛙也迷路了</h1>
+  <p>这片星域没有登记在册的星体，可能已经搬家或从未存在。<br>别急，奶蛙还在这里笑着——回主页或星图重新找一颗。</p>
+  <div class="nf-actions">
+    <a class="primary" href="index.html">回到奶蛙宇宙 →</a>
+    <a href="atlas.html">打开星图</a>
+    <a href="family.html">看奶家人</a>
+    <a href="https://milkyfrog.com/" target="_blank" rel="noopener">奶蛙官网 ↗</a>
+  </div>
 </div>
 </div>
 </div>

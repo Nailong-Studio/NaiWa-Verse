@@ -8,21 +8,20 @@
   function rand(a,b){ return a+Math.random()*(b-a); }
   function setup(){
     canvas=document.getElementById('stars'); if(!canvas) return false;
-    const stage=canvas.parentElement;
-    w=stage.clientWidth||window.innerWidth; h=Math.max(stage.scrollHeight||window.innerHeight, window.innerHeight);
-    dpr=Math.min(window.devicePixelRatio||1,1.55);
+    w=Math.max(1,window.innerWidth); h=Math.max(1,window.innerHeight);
+    dpr=Math.min(window.devicePixelRatio||1,1.5);
     canvas.width=Math.round(w*dpr); canvas.height=Math.round(h*dpr);
     ctx=canvas.getContext('2d'); ctx.setTransform(dpr,0,0,dpr,0,0);
     // 三层透视星：z 越小越近，慢慢向观众流过来
-    const n=Math.min(440, Math.max(170, Math.round(w*h/5200)));
+    const n=Math.min(380, Math.max(140, Math.round(w*h/6000)));
     stars=[];
     for(let i=0;i<n;i++){
       const z=0.08+Math.random()*0.92;
       stars.push({x:rand(-1,1), y:rand(-1,1), z, r:rand(.55,1.7), a:rand(.32,.92), warm:Math.random()<.36, tw:rand(.6,2.6), ph:Math.random()*6.283, v:rand(.014,.038)});
     }
-    const cn=Math.max(10,Math.round(w/110)); crosses=[];
+    const cn=Math.max(9,Math.round(w/120)); crosses=[];
     for(let i=0;i<cn;i++) crosses.push({x:rand(0,w), y:rand(0,h), s:rand(3.5,8.5), tw:rand(.5,1.5), ph:Math.random()*6.283, a:rand(.3,.6)});
-    dust=[]; const dn=Math.round(w*h/26000);
+    dust=[]; const dn=Math.round(w*h/30000);
     for(let i=0;i<dn;i++){
       const bx=rand(0,w), by=rand(0,h);
       dust.push({bx,by,x:bx,y:by,vx:0,vy:0,r:rand(.7,1.6),a:rand(.16,.4),warm:Math.random()<.58,ph:Math.random()*6.283});

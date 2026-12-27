@@ -179,6 +179,17 @@
     }
     NV.observeReveal(document);
     initParallax();
+    // ⌘K / Ctrl+K 聚焦搜索；Esc 失焦
+    document.addEventListener('keydown', function(e){
+      if((e.metaKey || e.ctrlKey) && String(e.key).toLowerCase() === 'k'){
+        const inp = document.querySelector('input[type="search"]');
+        if(inp){ e.preventDefault(); inp.scrollIntoView({block:'center', behavior:NV.motion ? 'smooth' : 'auto'}); inp.focus(); inp.select(); }
+      } else if(e.key === 'Escape'){
+        const a = document.activeElement;
+        if(a && a.matches && a.matches('input[type="search"]')) a.blur();
+      }
+    });
+    document.querySelectorAll('.searchbar kbd').forEach(function(k){ k.style.cursor='pointer'; k.title='按 ⌘K / Ctrl+K 聚焦搜索'; k.addEventListener('click', function(){ const inp=this.closest('.searchbar') && this.closest('.searchbar').querySelector('input[type="search"]'); if(inp){ inp.focus(); inp.select(); } }); });
   });
   window.addEventListener('load', function(){
     setTimeout(function(){

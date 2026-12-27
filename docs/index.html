@@ -12,7 +12,9 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://naiwa-verse.pages.dev/official/mf-poster.jpg">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="nv.css">
 <style>
 .fam-teaser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:22px;border:1px solid rgba(239,231,212,.12);border-radius:20px;padding:18px;background:linear-gradient(140deg,rgba(255,255,255,.035),rgba(255,255,255,.012));align-items:center}
@@ -127,6 +129,16 @@
   .fs-head{display:block}.fs-head h3{font-size:18px}.fs-side{text-align:left;margin-top:8px;font-size:10.5px}
   .fs-item{width:66px}.fs-item img{width:54px;height:54px}.fs-item b{font-size:9.5px}
 }
+
+.home-games-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.hgcard{display:block;position:relative;border:1.5px solid rgba(239,231,212,.14);border-radius:14px;overflow:hidden;background:#100d19;text-decoration:none;color:#efe7d4;transition:border-color .25s,box-shadow .25s;animation:cardIn .5s cubic-bezier(.2,.7,.3,1) backwards}
+.hgcard img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-bottom:1px solid rgba(239,231,212,.1);background:#fffcf2}
+.hgcard div{padding:8px 9px 9px}
+.hgcard b{display:block;font-size:12px;font-weight:500;color:#f0e7d5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hgcard span{display:block;font-size:9.5px;color:#8f8778;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hgcard:hover{border-color:#ffd83d;box-shadow:4px 4px 0 rgba(255,216,61,.35)}
+.hgcard.nv-tilt:hover{transform:perspective(1100px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) translateY(-3px)}
+@media(max-width:860px){.home-games-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.hgcard div{padding:6px 7px}.hgcard b{font-size:11px}}
 </style>
 </head>
 <body>
@@ -278,6 +290,18 @@
   </div>
 </section>
 
+<!-- ============ NAIWA GAMES ============ -->
+<section class="sec" id="home-games" style="padding-top:84px">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow">MILKY FROG GAMES · 奶蛙小游戏</div>
+      <h2 style="margin-top:16px">奶蛙游戏 76 款，<br>点开就笑</h2>
+    </div>
+    <div class="side">封面全部从奶蛙官网游戏收录页拉回：奶蛙农场、奶蛙矿工、合成大奶蛙、奶蛙神跑、奶蛙放屁、奶娃 Jump…… 还有 6 张本站实际打开游戏截的实拍。<br><a class="more" style="display:inline-block;margin-top:12px" href="family.html#games-wall">去游戏素材墙 &amp; 3D 封面环 <span>→</span></a></div>
+  </div>
+  <div class="home-games-grid" id="homeGames"></div>
+</section>
+
 <!-- ============ WEB COLLECTION ============ -->
 <section class="sec" style="padding-top:84px">
   <div class="sec-head">
@@ -298,7 +322,7 @@
 <footer class="footer">
   <div class="f-brand">奶蛙宇宙<span>NAIWA VERSE</span></div>
   <div class="f-note">民间非官方档案 · 奶蛙是网友对「奶龙」的二次创作，角色原型权利归原权利人 · 素材以各条目登记的授权为准</div>
-  <div class="f-links"><a href="atlas.html">星图</a><a href="history.html">前世今生</a><a href="collect.html">全网搜集</a><a href="family.html">奶家人</a><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a></div>
+  <div class="f-links"><a href="atlas.html">星图</a><a href="history.html">前世今生</a><a href="collect.html">全网搜集</a><a href="family.html">奶家人</a><a href="https://milkyfrog.com/" target="_blank" rel="noopener">奶蛙官网 ↗</a><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a></div>
 </footer>
 
 </div>
@@ -365,6 +389,17 @@ fetch('family.json').then(r=>r.json()).then(f=>{
   window.addEventListener('pointerdown',function(e){ if(v.paused && M() && !(e.target && e.target.closest && e.target.closest('#nvMotionBtn'))) play(); },{passive:true});
   if(!M()){ upd(); } else { try{ const pr=v.play(); if(pr&&pr.catch) pr.catch(()=>{}); }catch(e){} }
   setTimeout(upd,900); upd();
+})();
+</script>
+<script>
+/* 首页奶蛙游戏 12 款精选 */
+(function(){
+  const grid=document.getElementById('homeGames'); if(!grid) return;
+  fetch('official/games.json').then(r=>r.json()).then(g=>{
+    const picks=g.games.filter(x=>x.cover).slice(0,12);
+    grid.innerHTML=picks.map(x=>`<a class="hgcard" data-tilt href="${x.url}" target="_blank" rel="noopener" title="${x.name} · ${x.author}"><img src="${x.cover}" alt="${x.name}" loading="lazy"><div><b>${x.name}</b><span>${x.author}</span></div></a>`).join('');
+    if(window.NV && NV.bindTilt) NV.bindTilt(grid);
+  }).catch(()=>{});
 })();
 </script>
 </body>

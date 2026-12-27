@@ -19,16 +19,16 @@ img{display:block}
 ::selection{background:rgba(217,180,91,.35);color:#fff}
 
 /* ---------- atmosphere ---------- */
-.stage{position:relative;isolation:isolate;overflow:hidden}
-#stars{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.stage{position:relative;isolation:isolate;overflow:hidden;min-height:100vh}
+#stars{position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:1;pointer-events:none}
 .nebula{position:absolute;inset:0;z-index:0;pointer-events:none;background:
   radial-gradient(1000px 720px at 78% 16%, rgba(217,180,91,.12), transparent 62%),
   radial-gradient(1100px 820px at 8% 66%, rgba(64,96,150,.17), transparent 66%),
   radial-gradient(820px 560px at 62% 108%, rgba(163,74,50,.11), transparent 64%),
   linear-gradient(180deg,#08060d 0%,#06050a 52%,#08070e 100%)}
-.grain{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.42;mix-blend-mode:overlay;
+.grain{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.42;mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.42'/%3E%3C/svg%3E")}
-.page{position:relative;z-index:2}
+.page{position:relative;z-index:3}
 
 /* ---------- top nav ---------- */
 .top{position:relative;z-index:30;display:flex;align-items:center;justify-content:space-between;height:78px;padding:0 64px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(6,5,10,.72),rgba(6,5,10,.18))}
