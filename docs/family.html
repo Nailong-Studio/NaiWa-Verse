@@ -162,12 +162,12 @@
   </div>
   <div class="fam-tools">
     <input id="famSearch" type="search" placeholder="搜索成员：奶蛋 / 奶鼠 / 生肖 / 校徽…" autocomplete="off" aria-label="搜索奶家人">
-    <button type="button" class="fam-gbtn on" data-group="all">全部 <b>37</b></button>
-    <button type="button" class="fam-gbtn" data-group="core">核心家族 <b>10</b></button>
-    <button type="button" class="fam-gbtn" data-group="variant">衍生形态 <b>12</b></button>
-    <button type="button" class="fam-gbtn" data-group="bio">奶科生物 <b>8</b></button>
-    <button type="button" class="fam-gbtn" data-group="zodiac">十二生肖 <b>6</b></button>
-    <button type="button" class="fam-gbtn" data-group="fan">高校 / 社群 <b>2</b></button>
+    <button type="button" class="fam-gbtn on" data-group="all">全部 <b id="cnt-all">37</b></button>
+    <button type="button" class="fam-gbtn" data-group="core">核心家族 <b id="cnt-core">11</b></button>
+    <button type="button" class="fam-gbtn" data-group="variant">衍生形态 <b id="cnt-variant">10</b></button>
+    <button type="button" class="fam-gbtn" data-group="bio">奶科生物 <b id="cnt-bio">8</b></button>
+    <button type="button" class="fam-gbtn" data-group="zodiac">十二生肖 <b id="cnt-zodiac">6</b></button>
+    <button type="button" class="fam-gbtn" data-group="fan">高校 / 社群 <b id="cnt-fan">2</b></button>
     <button type="button" class="fam-gbtn fam-reset" id="famReset">重置布局 ↺</button>
   </div>
   <div class="graph-layout">
@@ -234,6 +234,7 @@ document.getElementById('fsNodes').textContent = nodes.length;
 document.getElementById('fsEdges').textContent = edges.length;
 document.getElementById('fsGallery').textContent = new Set(nodes.flatMap(n => n.gallery)).size;
 document.getElementById('fsOfficial').textContent = nodes.filter(n => n.id !== 'nailong' && ['naiwa','xiao-naiwa','naidan','naishu','naifen','naigou','naidou','naishi','dounai','naiji','naigema','naimao','naiyu','daer-naidou','naishen','naitianshi','naitiaowa'].includes(n.id)).length;
+for (const g of ['all','core','variant','bio','zodiac','fan']) { const el = document.getElementById('cnt-' + g); if (el) el.textContent = g === 'all' ? nodes.length : nodes.filter(n => n.group === g).length; }
 
 // ---- force graph ----
 const cv = document.getElementById('famGraph'), ctx = cv.getContext('2d');
