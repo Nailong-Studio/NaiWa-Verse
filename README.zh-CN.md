@@ -26,7 +26,7 @@
 | 首页 · 星门 | `docs/index.html` | 主星《星月夜》、搜索、十五星座索引、编年前瞻、最新入库 |
 | 星图 | `docs/atlas.html` | 十五星座全星图（可点击）、星座轨道陈列、档案条目、方格视图与全站检索 |
 | 星体档案 | `docs/work.html?id=NW-1-037` | 大图 / 视频 / 音频、编号、来源、授权、登记卡与同星座推荐 |
-| 奶家人 | `docs/family.html` | 37 位奶家人、39 条关系：可拖拽物理星图、角色档案与馆藏图、3D 奶蛙本尊展位（PBR 贴图）与成员名录 |
+| 奶家人 | `docs/family.html` | 37 位奶家人、39 条关系：可拖拽物理星图、角色档案与馆藏图；奶蛙官网狂笑原片自动循环（可选片）、官网背景复刻、原创星海 BGM《星海狂笑》、76 款奶蛙游戏封面与 6 张实拍 |
 | 前世今生 | `docs/history.html` | 2020 奶龙前史 → 2024.10.02 星野 AI 误读 → 2026.12 律师声明与图谱上线的十一个里程碑，每个节点标注证据强度与出处 |
 | 全网搜集 | `docs/collect.html` | 来源账本：每一条外部来源、作者、许可与件数，以及外部星体一览 |
 | 外链总账 | `docs/links.html` | 63 条站外链接：B 站原创动画、手书、橡皮泥/黏土手工 UP 主、抖音/小红书分享与 GIF 图库入口，只登记地址 |
@@ -50,8 +50,8 @@
 ├── docs/                 ← 直接发布的静态站（Cloudflare Pages / GitHub Pages 都指向这里）
 │   ├── index.html  atlas.html  family.html  work.html  history.html  collect.html  links.html  404.html
 │   ├── family.json  links.json        ← 奶家人关系数据（37 节点 / 39 边）、外链总账
-│   ├── family-3d.js  vendor/          ← 3D 展位与本地 three.js 模块
-│   ├── family/avatars/  family/tex/   ← 37 张角色头像、PBR 贴图与星云环境图
+│   ├── official/                      ← 官网狂笑原片 / Poster / Logo / 官网实拍 / 原创 BGM / 76 款游戏封面与实拍
+│   ├── family/avatars/                ← 37 张角色头像（含 17 张官方家族头像）
 │   ├── nv.css  nv.js  stars.js  ← 样式、全站脚本、活星野（星尘指针物理）
 │   ├── assets.json       ← 2189 件总清单（唯一事实源）
 │   ├── preview/ thumbs/  ← 网页预览图与缩略图

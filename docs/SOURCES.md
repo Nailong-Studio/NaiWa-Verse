@@ -371,6 +371,19 @@ NaiwaPixel 为[像素奶蛙数字博物馆](https://naiwapixel.github.io/)的「
   - 每件仍配同名 `.txt` 登记卡（注明原始路径、SHA-256、来源与许可）及缩略图/预览图；分类计数：classic 183、laugh-gallery 51、emotes 650、poses 24、poses-wall 24、pet 79、art 1084、hd 22、4k 5、mobile 6、frames 35、videos 6、fan-videos 5、audio 14、assets 1。
 - **奶家人关系数据 `docs/family.json`**：37 个节点、39 条关系（来源：官方家族 milkyfrog.com「奶氏家族 No.00–16」、微博/小红书流传的《奶家族谱》、lin-alg/NaiLoong 的 naidan/others 分类、社区梗）。字段含 `id/name/en/tier/group/tagline/desc/traits/avatar/gallery/galleryTotal/hasMore/aliases/external/avatarCredit`。节点分五组：core（核心家族）、variant（衍生形态）、bio（奶科生物）、zodiac（十二生肖）、fan（高校/社群）。
 - **角色头像 `docs/family/avatars/*.webp` 37 张**：17 张为 milkyfrog.com 官方家族头像（`static.milkyfrog.com/assets/family/fam-00..16-*.webp`，仅作角色识别、版权归官方）；其余 20 张由馆藏缩略图或官方家族头像派生（奶龙、奶霸、奶校徽与奶科生物等）。26 个节点带馆藏画廊（共 91 件关联），11 个节点仅有官方/派生头像并在页面明确标注“暂未找到更多开源馆藏”。
-- **3D 展位素材 `docs/family/tex/`**：皮肤 albedo/normal/rough（1024²）、肚皮 albedo/normal/rough（512²）、眼睛贴图（512²）、星云环境全景图（2048×1024）与静态回退图 `naiwa-3d-fallback.webp`，均为本站用 numpy/PIL 程序化生成/实拍截图，不含第三方素材；`docs/vendor/three.module.min.js` 为本地打包的 three.js r160（MIT），无 CDN 依赖。
+- **3D 展位素材 `docs/family/tex/`（v1.5.0 已移除，改为官网原片循环 + 原创 BGM）**：皮肤 albedo/normal/rough（1024²）、肚皮 albedo/normal/rough（512²）、眼睛贴图（512²）、星云环境全景图（2048×1024）与静态回退图 `naiwa-3d-fallback.webp`，均为本站用 numpy/PIL 程序化生成/实拍截图，不含第三方素材；`docs/vendor/three.module.min.js` 为本地打包的 three.js r160（MIT），无 CDN 依赖。
 - **外链总账**：v1.3.1 的 63 条站外链接保持不变，详见 `docs/links.json`。
 - **“狼爸/奶爸”核对**：公开检索未发现与奶蛙相关的“狼爸”角色；按读音与上下文，更可能指奶龙/奶龙创作者谢承恩（媒体称“奶龙之父/奶爸”）。历史页已补 2020 奶龙前史、2026.02 Seedance 2.0、2026.12.16 律师声明三个节点并标注来源；不虚构不存在的“狼爸”条目。
+
+
+---
+
+## 十五、v1.5.0 · 官网狂笑原片循环 + 官网/游戏素材库 + 原创星海 BGM
+
+- **替换 3D**：移除自建 3D 展位相关文件（`docs/family-3d.js`、`docs/vendor/three.module.min.js`、`docs/family/tex/*`）；首屏改为 `<video autoplay loop muted playsinline>` 循环播放奶蛙官网狂笑原片，支持选片（官网原片 / 馆藏高清版 / 社区短片）与视频原声开关，保留 `prefers-reduced-motion` 回退（静态 Poster + 点击播放）。
+- **官网素材（`docs/official/`）**：从 https://milkyfrog.com/ 与 https://static.milkyfrog.com/ 拉取——狂笑原片 `mf-stream.mp4`（720×1122 / 24fps / 17.5s / H.264+AAC / 790 KB，原始地址 `https://static.milkyfrog.com/assets/mf-stream-90303387e2.mp4`）、首帧 Poster `mf-poster.jpg`、Logo `mf-logo.webp`、官网首页实拍 `site-home.webp`；官网「奶氏家族」17 张官方头像此前已归档于 `docs/family/avatars/`。版权归奶蛙官网所有，仅非商业展示并注明来源、可下架。
+- **官网背景复刻**：`family.html#official` 的奶油底 `#FFFCF2` + 墨黑 `#1A1612` + 奶蛙黄 `#FFD83D` 设计取自官网视觉（点阵纹理、HA 装饰、巨字标题、手机舞台、哈哈哈哈滚动 ticker、虚线统计栏）；首页奶家人 teaser 同步换成官网原片循环与官网配色边框。
+- **奶蛙游戏素材**：官网游戏收录页 `https://milkyfrog.com/games` 的 84 张卡片去重 76 款游戏，下载官网雪碧图 `sprite-f65b6dff.webp` 按 background-position 裁切为 76 张 256×256 封面（`docs/official/games/covers/`），元数据写入 `docs/official/games.json`；另用浏览器实际打开 6 款网页游戏截取 1280×800 实拍（缩为 960×600 WebP）——奶蛙农场（萝卜，nwdnc.pages.dev）、奶蛙矿工（一个小鸡萍，milkyfrog.com/kuanggong）、合成大奶蛙（十二月的狼头，yhsome.github.io/BigNaiWa/v1/）、奶蛙神跑（网友作品，naiwa.me）、奶蛙放屁（二奶，naiwa-fart.pages.dev/）、奶娃 Jump（网友作品，naiwai-jump.github.io/）。只收录封面与截图、不搬运游戏代码/音频。
+- **选片台**：候选 3 段——官网原片（默认，720×1122 / 17.5s / 790 KB）、馆藏高清版 `cand-laugh-hd.mp4`（由 `videos/奶蛙-大笑.mp4` HEVC 1080×1474 转 H.264 720×982 / 15.4s / 1.1 MB，原片来自奶蛙艺术圣殿 NW-12-005）、社区短片 `fan-videos/奶蛙-爆笑短片.mp4`（WencueCryforme/NaiWa-Universe，MIT，480×600 / 14.2s）；选择存 localStorage。官网原片与 NW-12-005 为同一套动画，官网版不重复入 assets.json。
+- **原创 BGM**：`docs/official/bgm-cosmic-giggle.m4a`《星海狂笑》——text_to_music 生成（初始 m4a 152s / 193 kbps / 3.68 MB），ffmpeg 以首尾 2s 交叉淡化制成 150s 无缝循环（AAC 128k / 2.44 MB）；不含第三方采样。`family.html` 右下角固定 BGM 开关；受浏览器自动播放策略限制，首次点击/触摸页面后开始播放（音量 0.42），可随时开关并记忆；`prefers-reduced-motion` 下不自动播放；开启视频原声时 BGM 自动降到 0.12。
+- **门禁/文档**：`assets.json` version 1.5.0，馆藏仍 2189 件；`VERSION` v1.5.0；CHANGELOG / README / README.zh-CN / DUPLICATES / history.html 同步；新增 `docs/official/README.md` 记录逐项来源与许可。

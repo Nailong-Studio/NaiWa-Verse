@@ -15,10 +15,11 @@
 <link rel="stylesheet" href="nv.css">
 <style>
 .fam-teaser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:22px;border:1px solid rgba(239,231,212,.12);border-radius:20px;padding:18px;background:linear-gradient(140deg,rgba(255,255,255,.035),rgba(255,255,255,.012));align-items:center}
-.fam-teaser-visual{position:relative;border-radius:14px;overflow:hidden;border:1px solid rgba(217,180,91,.25);aspect-ratio:4/3;background:radial-gradient(circle at 50% 45%,#11122a,#06050d 75%);display:block}
-.fam-teaser-visual img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s}
-.fam-teaser-visual:hover img{transform:scale(1.035)}
-.fam-teaser-tag{position:absolute;left:12px;bottom:11px;font-size:10px;letter-spacing:.18em;color:#e2c57f;border:1px solid rgba(217,180,91,.35);border-radius:999px;padding:5px 10px;background:rgba(6,5,12,.68);backdrop-filter:blur(6px)}
+.fam-teaser-visual{position:relative;border-radius:14px;overflow:hidden;border:2px solid #1a1612;aspect-ratio:4/3;background:#fffcf2;display:flex;align-items:center;justify-content:center;isolation:isolate;box-shadow:4px 4px 0 #ffd83d}
+.fam-teaser-visual video{position:relative;z-index:1;height:100%;width:auto;max-width:100%;object-fit:contain;display:block;background:#fffcf2;mix-blend-mode:multiply;transition:transform .5s}
+.fam-teaser-visual:hover video{transform:scale(1.025)}
+.fam-teaser-visual:before{content:"HA";position:absolute;left:12px;top:6px;z-index:0;font-weight:700;font-size:88px;line-height:1;letter-spacing:-.08em;color:#ffd83d;transform:rotate(-8deg);text-shadow:2px 2px 0 #1a1612;pointer-events:none}
+.fam-teaser-tag{position:absolute;left:12px;bottom:11px;z-index:2;font-size:10px;font-weight:700;letter-spacing:.14em;color:#ffd83d;border-radius:999px;padding:5px 10px;background:#1a1612;white-space:nowrap}
 .fam-teaser-copy{padding:6px 8px 6px 2px}
 .fam-teaser-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .fam-teaser-row a{display:block;width:46px;height:46px;border-radius:12px;overflow:hidden;border:1px solid rgba(239,231,212,.18);background:#0e0c18;transition:transform .25s,border-color .25s}
@@ -139,17 +140,17 @@
       <div class="eyebrow">NAIWA FAMILY · 奶家人关系图谱</div>
       <h2 style="margin-top:16px">37 位奶家人，<br>围成一张会动的星图</h2>
     </div>
-    <div class="side">奶龙、奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼、十二生肖与奶科生物——39 条关系用弹簧与斥力实时计算，可拖拽、可点击；每个角色都挂着能找到的头像与馆藏图。<br><a class="more" style="display:inline-block;margin-top:12px" href="family.html">打开奶家人图谱 <span>→</span></a></div>
+    <div class="side">奶龙、奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼、十二生肖与奶科生物——39 条关系用弹簧与斥力实时计算，可拖拽、可点击；右侧循环的是奶蛙官网的狂笑原片，还能换片、开 BGM、看 76 款奶蛙游戏。<br><a class="more" style="display:inline-block;margin-top:12px" href="family.html">打开奶家人图谱 <span>→</span></a></div>
   </div>
   <div class="fam-teaser">
-    <a class="fam-teaser-visual" href="family.html" aria-label="奶蛙本尊 3D 展位">
-      <img src="family/tex/naiwa-3d-fallback.webp" alt="奶蛙本尊 3D 展位 · PBR 贴图" loading="lazy">
-      <div class="fam-teaser-tag">3D ARCHIVE · 拖拽旋转 / 点击大笑</div>
+    <a class="fam-teaser-visual" href="family.html" aria-label="奶蛙官网狂笑原片循环放映">
+      <video src="official/mf-stream.mp4" poster="official/mf-poster.jpg" autoplay loop muted playsinline webkit-playsinline preload="metadata" aria-label="奶蛙狂笑 官网原片循环"></video>
+      <div class="fam-teaser-tag">OFFICIAL LOOP · 奶蛙狂笑 · 官网原片</div>
     </a>
     <div class="fam-teaser-copy">
       <div class="fam-teaser-row" id="famTeaserAvatars"></div>
       <div class="fam-teaser-stats"><div><b>37</b><span>位成员</span></div><div><b>39</b><span>条关系</span></div><div><b>63</b><span>件新图入库</span></div><div><b>17</b><span>官方家族脸</span></div></div>
-      <p>从奶蛙本尊的梨形星体，到奶蛋那句“安~迪~”，再到高校奶校徽、奶科生物和十二生肖：家族既有 milkyfrog.com 官方 No.00–16 的 17 位成员，也有社区族谱里越写越长的“亲戚”。图谱把两条谱系并排摆开，不冒充血缘，也不删梗。</p>
+      <p>从奶蛙官网的狂笑原片与星海 BGM，到奶蛋那句“安~迪~”，再到高校奶校徽、奶科生物和十二生肖：家族既有 milkyfrog.com 官方 No.00–16 的 17 位成员，也有社区族谱里越写越长的“亲戚”；官网 76 款奶蛙游戏封面与 6 张实拍也一并拉进了素材库。</p>
       <a class="fam-teaser-btn" href="family.html">进入关系星图 →</a>
     </div>
   </div>
@@ -215,6 +216,10 @@ fetch('family.json').then(r=>r.json()).then(f=>{
   const by=Object.fromEntries(f.nodes.map(n=>[n.id,n]));
   row.innerHTML=picks.map(id=>by[id]?`<a href="family.html" aria-label="${NV.esc(by[id].name)}"><img src="${NV.enc(by[id].avatar)}" alt="${NV.esc(by[id].name)}" loading="lazy"></a>`:'').join('');
 }).catch(()=>{});
+</script>
+<script>
+/* teaser video reduce */
+(function(){ if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ const v=document.querySelector('#family-teaser video'); if(v){ v.removeAttribute('autoplay'); try{ v.pause(); }catch(e){} } } })();
 </script>
 </body>
 </html>

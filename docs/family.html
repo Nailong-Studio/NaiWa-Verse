@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>奶家人关系图谱 · 奶蛙宇宙 NAIWA VERSE</title>
-<meta name="description" content="奶家人关系图谱：奶蛙、奶龙、奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼等 37 位成员的互动关系、官方家族头像与馆藏图片；含可拖拽物理星图与 3D 奶蛙本尊展位。">
+<meta name="description" content="奶家人关系图谱：奶蛙、奶龙、奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼等 37 位成员的互动关系、官方家族头像与馆藏图片；含奶蛙官网狂笑原片循环放映、星海 BGM、可拖拽物理星图与 76 款奶蛙游戏素材墙。">
 <meta name="theme-color" content="#06050a">
 <link rel="canonical" href="https://naiwa-verse.pages.dev/family.html">
 <link rel="manifest" href="manifest.webmanifest">
@@ -20,13 +20,38 @@
 .fam-cta a{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border:1px solid rgba(217,180,91,.45);border-radius:999px;color:#e9d8ae;text-decoration:none;font-size:13px;letter-spacing:.06em;background:rgba(217,180,91,.06);transition:background .25s,border-color .25s}
 .fam-cta a:hover{background:rgba(217,180,91,.14);border-color:rgba(217,180,91,.8)}
 .fam-cta a.ghost{border-color:rgba(239,231,212,.16);color:#c8c0b2;background:transparent}
-.n3d-wrap{position:relative;height:540px;border:1px solid rgba(239,231,212,.12);border-radius:22px;overflow:hidden;background:radial-gradient(circle at 50% 45%,#11122a 0%,#06050d 72%);touch-action:pan-y;user-select:none}
-.n3d-wrap.dragging{cursor:grabbing}
-.n3d-wrap canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
-.n3d-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#070610;padding:12px;box-sizing:border-box}
-.n3d-badge{position:absolute;left:16px;top:14px;z-index:2;font-size:10.5px;letter-spacing:.22em;color:#d9b45b;border:1px solid rgba(217,180,91,.35);border-radius:999px;padding:6px 11px;background:rgba(6,5,12,.65);backdrop-filter:blur(6px)}
-.n3d-hint{position:absolute;right:14px;bottom:12px;z-index:2;font-size:11px;color:#a8a092;background:rgba(6,5,12,.55);border:1px solid rgba(239,231,212,.1);border-radius:999px;padding:5px 10px;letter-spacing:.04em}
-.n3d-cap{position:absolute;left:16px;bottom:12px;z-index:2;font-family:var(--serif);font-size:15px;letter-spacing:.08em;color:#f0e4c7;text-shadow:0 2px 16px #000}
+.laugh-card{position:relative;border:1px solid rgba(217,180,91,.38);border-radius:22px;overflow:hidden;background:#1a1612;box-shadow:0 28px 70px -32px rgba(217,180,91,.45),0 0 0 1px rgba(255,216,61,.08) inset;user-select:none}
+.laugh-stage{position:relative;height:548px;background:#fffcf2;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#1a1612;isolation:isolate}
+.laugh-stage:before{content:"";position:absolute;inset:0;z-index:0;opacity:.55;background-image:radial-gradient(rgba(26,22,18,.11) 1px,transparent 1.2px);background-size:15px 15px;pointer-events:none}
+.laugh-ha{position:absolute;z-index:0;font-family:var(--sans);font-weight:700;font-size:132px;line-height:.8;letter-spacing:-.08em;color:#ffd83d;pointer-events:none;user-select:none;text-shadow:2px 2px 0 #1a1612}
+.laugh-ha.ha1{left:-8px;top:34px;transform:rotate(-11deg)}
+.laugh-ha.ha2{right:-10px;bottom:58px;font-size:94px;color:rgba(26,22,18,.1);text-shadow:none;transform:rotate(9deg)}
+.laugh-video{position:relative;z-index:1;height:100%;width:auto;max-width:100%;object-fit:contain;background:#fffcf2;mix-blend-mode:multiply;display:block}
+.laugh-bubble{position:absolute;z-index:3;font-weight:700;font-size:24px;letter-spacing:-.02em;color:#1a1612;background:#ffd83d;border:1.5px solid #1a1612;border-radius:999px;padding:3px 10px;box-shadow:2px 2px 0 #1a1612;opacity:0;animation:laughBubble 4.2s ease-out infinite;pointer-events:none;white-space:nowrap}
+.laugh-bubble.b1{left:6%;top:31%;animation-delay:.2s;transform:rotate(-9deg)}
+.laugh-bubble.b2{right:5%;top:24%;animation-delay:1.4s;background:#fff;transform:rotate(7deg)}
+.laugh-bubble.b3{left:9%;top:54%;animation-delay:2.4s;background:#fff;font-size:19px;transform:rotate(6deg)}
+.laugh-bubble.b4{right:7%;top:47%;animation-delay:3.1s;font-size:20px;transform:rotate(-7deg)}
+@keyframes laughBubble{0%{opacity:0;translate:0 18px;scale:.86}12%{opacity:1;scale:1}72%{opacity:1}100%{opacity:0;translate:0 -46px;scale:1.04}}
+.laugh-top{position:absolute;left:14px;right:14px;top:12px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;pointer-events:none}
+.laugh-pill{font-size:10.5px;font-weight:700;letter-spacing:.14em;color:#fffcf2;background:#1a1612;border-radius:999px;padding:6px 11px;white-space:nowrap}
+.laugh-meta{font-size:10.5px;color:#1a1612;background:rgba(255,252,242,.86);border:1px solid rgba(26,22,18,.25);border-radius:999px;padding:5px 9px;white-space:nowrap;backdrop-filter:blur(4px)}
+.laugh-bottom{position:absolute;left:16px;right:16px;bottom:14px;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;gap:10px;pointer-events:none}
+.laugh-title b{display:block;font-size:16px;font-weight:700;color:#1a1612;letter-spacing:.01em;line-height:1.25}
+.laugh-title span{display:block;font-size:10.5px;color:#5b5146;margin-top:3px;letter-spacing:.04em}
+.laugh-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end;pointer-events:auto}
+.laugh-btn{font:inherit;font-size:11px;font-weight:500;color:#1a1612;background:rgba(255,252,242,.92);border:1.5px solid #1a1612;border-radius:999px;padding:6px 10px;cursor:pointer;white-space:nowrap;text-decoration:none;line-height:1.2}
+.laugh-btn:hover{background:#ffd83d}
+.laugh-btn[aria-pressed="true"]{background:#ffd83d}
+.laugh-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:6;width:64px;height:64px;border-radius:50%;border:2px solid #1a1612;background:#ffd83d;color:#1a1612;font-size:24px;cursor:pointer;display:grid;place-items:center;box-shadow:3px 3px 0 #1a1612}
+.laugh-play[hidden]{display:none}
+.laugh-ticker{height:38px;overflow:hidden;background:#1a1612;color:#ffd83d;border-top:2px solid #1a1612;display:flex;align-items:center}
+.laugh-ticker-track{display:flex;gap:34px;white-space:nowrap;font-weight:700;font-size:13px;letter-spacing:.12em;animation:laughTicker 24s linear infinite;will-change:transform}
+.laugh-ticker-track span{display:inline-flex;align-items:center;gap:34px}
+.laugh-ticker-track span:after{content:"✦";color:#fff;opacity:.6;font-size:10px}
+@keyframes laughTicker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.laugh-card.paused .laugh-bubble{animation-play-state:paused;opacity:.85}
+.laugh-card.paused .laugh-ticker-track{animation-play-state:paused}
 .fam-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(239,231,212,.14);border-bottom:1px solid rgba(239,231,212,.14);margin:0 64px;padding:18px 0}
 .fam-stats div{padding:2px 18px;border-left:1px solid rgba(239,231,212,.1)}
 .fam-stats div:first-child{border-left:0;padding-left:0}
@@ -86,7 +111,7 @@
  .fam-hero{grid-template-columns:1fr;padding:34px 20px 24px;gap:22px}
  .fam-hero h1{font-size:46px;margin-top:12px}
  .fam-hero .lede{font-size:13px;line-height:1.95}
- .n3d-wrap{height:400px}
+ .laugh-stage{height:440px}
  .fam-stats{margin:0 20px;grid-template-columns:repeat(2,1fr);row-gap:14px}
  .fam-stats div:nth-child(3){border-left:0;padding-left:0}
  .fam-sec{padding:44px 20px 0}
@@ -99,7 +124,94 @@
  .fam-note{margin:34px 20px 0}
  .fp-gallery{grid-template-columns:repeat(4,1fr)}
 }
-@media(prefers-reduced-motion:reduce){.n3d-wrap canvas{display:none}}
+@media(max-width:520px){.laugh-title{display:none}.laugh-bottom{justify-content:flex-end}.laugh-bubble{font-size:16px;padding:2px 7px}.laugh-ha{font-size:88px}.laugh-ha.ha2{font-size:64px}}
+@media(prefers-reduced-motion:reduce){.laugh-bubble,.laugh-ticker-track{animation:none!important}.laugh-bubble{display:none}}
+
+/* ---------- official site band ---------- */
+.official-band{position:relative;margin-top:48px;padding:58px 64px 64px;background:#fffcf2;color:#1a1612;border-top:3px solid #1a1612;border-bottom:3px solid #1a1612;overflow:hidden;isolation:isolate}
+.official-band:before{content:"HA";position:absolute;right:-24px;top:-42px;font-weight:700;font-size:260px;line-height:1;letter-spacing:-.08em;color:#ffd83d;opacity:.45;z-index:-1;transform:rotate(-8deg);font-family:var(--sans);pointer-events:none}
+.official-band:after{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(26,22,18,.12) 1px,transparent 1.2px);background-size:18px 18px;opacity:.4;pointer-events:none}
+.ob-inner{max-width:1312px;margin:0 auto;position:relative}
+.ob-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
+.ob-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 13px 6px 9px;border:1.5px solid #1a1612;border-radius:999px;background:#fff;font-size:12px;font-weight:600;letter-spacing:.03em}
+.ob-eyebrow i{width:8px;height:8px;border-radius:50%;background:#ff4d3d;display:inline-block}
+.ob-title{font-family:var(--sans);font-weight:700;font-size:clamp(54px,6.6vw,96px);line-height:.98;letter-spacing:-.045em;color:#1a1612;margin:22px 0 18px}
+.ob-title .ob-accent{position:relative;display:inline-block;z-index:0}
+.ob-title .ob-accent:before{content:"";position:absolute;left:-4%;right:-5%;top:8%;bottom:2%;background:#ffd83d;border-radius:10px;z-index:-1;transform:rotate(-1.6deg)}
+.ob-sub{font-size:14px;line-height:1.95;color:#4d453b;max-width:540px}
+.ob-sub b{color:#1a1612;font-weight:600}
+.ob-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.ob-btn{display:inline-flex;align-items:center;gap:6px;padding:11px 20px;border:1.5px solid #1a1612;border-radius:999px;background:#fffcf2;color:#1a1612;font-size:13px;font-weight:600;text-decoration:none;transition:transform .2s,background .2s}
+.ob-btn:hover{background:#ffd83d;transform:translateY(-1px)}
+.ob-btn.dark{background:#1a1612;color:#fffcf2}
+.ob-btn.dark:hover{background:#ffd83d;color:#1a1612}
+.ob-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:28px;padding-top:18px;border-top:1.5px dashed rgba(26,22,18,.25)}
+.ob-stats b{display:block;font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.1;color:#1a1612}
+.ob-stats span{display:block;font-size:11px;color:#7a6f62;margin-top:4px;letter-spacing:.04em}
+.ob-shot-wrap{position:relative;justify-self:end;width:min(100%,540px);background:#fff;border:2px solid #1a1612;border-radius:16px;padding:9px;box-shadow:8px 10px 0 #ffd83d,0 24px 50px -28px rgba(26,22,18,.5);transform:rotate(1.1deg)}
+.ob-shot{width:100%;border-radius:8px;border:1px solid rgba(26,22,18,.15);display:block}
+.ob-tape{position:absolute;left:18px;top:-13px;background:#1a1612;color:#ffd83d;font-size:10.5px;font-weight:700;letter-spacing:.14em;padding:4px 10px;border-radius:999px;transform:rotate(-2deg);z-index:2}
+.ob-logo-chip{position:absolute;right:-16px;bottom:-16px;width:64px;height:64px;border-radius:50%;border:2px solid #1a1612;background:#fffcf2;box-shadow:3px 3px 0 #1a1612;display:grid;place-items:center;overflow:hidden;transform:rotate(-5deg)}
+.ob-logo-chip img{width:100%;height:100%;object-fit:cover}
+.ob-block{margin-top:46px}
+.ob-block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:16px;flex-wrap:wrap}
+.ob-block-head h3{font-size:26px;font-weight:700;letter-spacing:-.02em;color:#1a1612}
+.ob-block-head p{font-size:12px;color:#6b6054;line-height:1.75;max-width:620px}
+.ob-block-head .ob-tip{font-size:11px;color:#7a6f62}
+.loop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.loop-card{position:relative;display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;text-align:left;border:2px solid #1a1612;border-radius:14px;background:#fff;padding:10px;cursor:pointer;font:inherit;color:#1a1612;transition:box-shadow .2s,transform .2s,background .2s;min-height:132px}
+.loop-card:hover{transform:translateY(-2px);box-shadow:4px 4px 0 #ffd83d}
+.loop-card.on{background:#fff7d6;box-shadow:4px 4px 0 #1a1612}
+.loop-card img{width:96px;height:112px;object-fit:cover;border-radius:9px;border:1px solid rgba(26,22,18,.2);background:#f6f0df;display:block}
+.loop-card b{display:block;font-size:14px;font-weight:700;line-height:1.35}
+.loop-card span{display:block;font-size:10.5px;color:#6b6054;margin-top:3px;line-height:1.5}
+.loop-card em{display:inline-block;font-style:normal;font-size:9.5px;font-weight:600;letter-spacing:.03em;border:1px solid rgba(26,22,18,.24);border-radius:999px;padding:2px 6px;margin-top:6px;background:rgba(255,252,242,.7)}
+.loop-card .lc-badge{position:absolute;right:9px;top:9px;font-size:9.5px;font-weight:700;background:#1a1612;color:#ffd83d;border-radius:999px;padding:3px 7px;letter-spacing:.06em;display:none;margin:0}
+.loop-card.on .lc-badge{display:block}
+.mat-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.mat-card{border:1.5px solid #1a1612;border-radius:13px;background:#fff;overflow:hidden;display:flex;flex-direction:column;min-height:224px}
+.mat-visual{height:128px;background:#f8f1dc;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1.5px solid #1a1612}
+.mat-visual img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.mat-visual img.mat-cover{width:100%;height:100%;object-fit:cover}
+.mat-visual.mat-collage{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;padding:5px;background:#1a1612}
+.mat-visual.mat-collage img{width:100%;height:100%;object-fit:cover;border-radius:4px;aspect-ratio:1/1}
+.mat-body{padding:10px 11px 11px;flex:1;display:flex;flex-direction:column}
+.mat-body b{font-size:12.5px;font-weight:700;line-height:1.4;color:#1a1612}
+.mat-body span{font-size:10px;color:#6b6054;line-height:1.55;margin-top:3px}
+.mat-body .mat-tag{margin-top:auto;padding-top:6px;font-size:9.5px;color:#1a1612;font-weight:600;letter-spacing:.04em}
+.mat-audio .mat-visual{background:linear-gradient(135deg,#1a1612,#2c251e);color:#ffd83d;font-size:42px;letter-spacing:.1em}
+.mat-btn{margin-top:7px;border:1.5px solid #1a1612;border-radius:999px;background:#fffcf2;color:#1a1612;font:inherit;font-size:10.5px;font-weight:600;padding:5px 8px;cursor:pointer;align-self:flex-start}
+.mat-btn:hover,.mat-btn.on{background:#ffd83d}
+.game-shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.gshot{display:block;border:1.5px solid #1a1612;border-radius:11px;overflow:hidden;background:#1a1612;color:#fffcf2;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.gshot:hover{transform:translateY(-3px);box-shadow:4px 4px 0 #ffd83d}
+.gshot img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-bottom:1.5px solid #1a1612}
+.gshot div{padding:7px 9px 8px}
+.gshot b{display:block;font-size:11.5px;font-weight:700;line-height:1.3}
+.gshot span{display:block;font-size:9.5px;color:#c9c1b3;margin-top:2px}
+.game-covers{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:9px}
+.gcover{position:relative;display:block;border:1.5px solid #1a1612;border-radius:10px;overflow:hidden;background:#fff;aspect-ratio:1/1;text-decoration:none;transition:transform .18s,box-shadow .18s}
+.gcover:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:3px 3px 0 #1a1612;z-index:2}
+.gcover img{width:100%;height:100%;object-fit:cover;display:block}
+.gcover span{position:absolute;left:0;right:0;bottom:0;padding:14px 6px 4px;font-size:9.5px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(26,22,18,.9));white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .18s}
+.gcover:hover span{opacity:1}
+.gcover.dim{display:none}
+.ob-more{display:block;margin:18px auto 0;border:1.5px solid #1a1612;border-radius:999px;background:#1a1612;color:#ffd83d;font:inherit;font-size:12px;font-weight:600;padding:9px 22px;cursor:pointer}
+.ob-more:hover{background:#ffd83d;color:#1a1612}
+.ob-foot{margin-top:26px;font-size:10.5px;color:#7a6f62;line-height:1.8;border-top:1px dashed rgba(26,22,18,.25);padding-top:12px}
+.ob-foot a{color:#1a1612;text-decoration:underline}
+/* ---------- fixed BGM pill ---------- */
+.bgm-pill{position:fixed;right:18px;bottom:18px;z-index:80;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid rgba(217,180,91,.5);background:rgba(8,7,15,.88);color:#f1d28c;font:inherit;font-size:11px;letter-spacing:.08em;cursor:pointer;backdrop-filter:blur(8px);box-shadow:0 10px 30px -12px rgba(0,0,0,.7)}
+.bgm-pill:hover{border-color:rgba(217,180,91,.9)}
+.bgm-pill i{display:inline-flex;gap:2px;align-items:flex-end;height:11px}
+.bgm-pill i b{width:2px;background:#d9b45b;animation:bgmBar .9s ease-in-out infinite alternate}
+.bgm-pill i b:nth-child(1){height:5px;animation-delay:-.2s}
+.bgm-pill i b:nth-child(2){height:10px;animation-delay:-.5s}
+.bgm-pill i b:nth-child(3){height:7px;animation-delay:-.1s}
+@keyframes bgmBar{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.bgm-pill[aria-pressed="false"] i b{animation-play-state:paused;transform:scaleY(.4)}
+@media(max-width:1050px){.game-covers{grid-template-columns:repeat(8,minmax(0,1fr))}.mat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.game-shots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.official-band{padding:34px 20px 42px;margin-top:34px}.ob-grid{grid-template-columns:1fr;gap:26px}.ob-title{font-size:56px;margin:16px 0 12px}.ob-sub{font-size:13px}.ob-shot-wrap{justify-self:start;transform:none;box-shadow:5px 6px 0 #ffd83d}.ob-logo-chip{width:48px;height:48px;right:-6px;bottom:-10px}.ob-block{margin-top:34px}.ob-block-head h3{font-size:21px}.loop-grid{grid-template-columns:1fr}.mat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mat-card{min-height:0}.mat-visual{height:108px}.game-shots{grid-template-columns:repeat(2,minmax(0,1fr))}.game-covers{grid-template-columns:repeat(4,minmax(0,1fr))}.bgm-pill{right:12px;bottom:12px;padding:8px 11px;font-size:10px}.laugh-ticker{height:34px}.laugh-ticker-track{font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -133,15 +245,28 @@
   <div>
     <div class="eyebrow">NAIWA FAMILY · 关系图谱</div>
     <h1>奶家人，<br><em>一张不断长大的族谱</em></h1>
-    <p class="lede">2026 年，网友围着奶蛙造出了一整个“奶家人”：<b>奶龙</b>是它的 AI 原型与视觉母体，<b>奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼</b>是家族常驻成员，还有官方家族里的 17 张脸、十二生肖、奶科生物与高校奶校徽。这里把 <b>37 位成员、39 条关系</b>画成一张可拖拽的物理星图，并把能找到的头像与馆藏图逐件挂回去。</p>
-    <div class="fam-cta"><a href="#graph">进入关系星图 ↓</a><a class="ghost" href="history.html">读奶蛙前世今生 →</a></div>
+    <p class="lede">2026 年，网友围着奶蛙造出了一整个“奶家人”：<b>奶龙</b>是它的 AI 原型与视觉母体，<b>奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼</b>是家族常驻成员，还有官方家族里的 17 张脸、十二生肖、奶科生物与高校奶校徽。这里把 <b>37 位成员、39 条关系</b>画成一张可拖拽的物理星图，把能找到的头像与馆藏图逐件挂回去；右侧首屏循环的，是从<b>奶蛙官网</b>拉回来的狂笑原片。</p>
+    <div class="fam-cta"><a href="#graph">进入关系星图 ↓</a><a class="ghost" href="#official">官网素材与游戏 ↓</a><a class="ghost" href="history.html">读奶蛙前世今生 →</a></div>
   </div>
-  <div class="n3d-wrap" id="n3dWrap" aria-label="奶蛙本尊 3D 展位">
-    <div class="n3d-badge">3D ARCHIVE · 奶蛙本尊</div>
-    <img class="n3d-fallback" src="family/tex/naiwa-3d-fallback.webp" alt="奶蛙本尊 3D 展位">
-    <canvas id="naiwa3d"></canvas>
-    <div class="n3d-cap">奶蛙 · 梨形星体</div>
-    <div class="n3d-hint">拖拽旋转 · 点击笑一下</div>
+  <div class="laugh-card" id="laughCard" aria-label="奶蛙官网狂笑原片循环放映">
+    <div class="laugh-stage">
+      <span class="laugh-ha ha1" aria-hidden="true">HA</span>
+      <span class="laugh-ha ha2" aria-hidden="true">HA</span>
+      <span class="laugh-bubble b1" aria-hidden="true">哈哈哈</span>
+      <span class="laugh-bubble b2" aria-hidden="true">HAHA</span>
+      <span class="laugh-bubble b3" aria-hidden="true">嘎嘎嘎</span>
+      <span class="laugh-bubble b4" aria-hidden="true">啊哈哈</span>
+      <div class="laugh-top"><span class="laugh-pill">OFFICIAL LOOP · 奶蛙狂笑</span><span class="laugh-meta" id="laughMeta">720×1122 · 17.5s</span></div>
+      <video id="heroLaugh" class="laugh-video" autoplay loop muted playsinline webkit-playsinline preload="auto" poster="official/mf-poster.jpg" aria-label="奶蛙狂笑循环动画">
+        <source id="heroLaughSrc" src="official/mf-stream.mp4" type="video/mp4">
+      </video>
+      <button type="button" class="laugh-play" id="laughPlay" hidden aria-label="播放奶蛙狂笑">▶</button>
+      <div class="laugh-bottom">
+        <div class="laugh-title"><b id="laughName">奶蛙狂笑 · 官网原片</b><span id="laughSub">点一下，就狂笑 · Milky Frog</span></div>
+        <div class="laugh-actions"><button type="button" class="laugh-btn" id="laughSound" aria-pressed="false">♪ 原声</button><a class="laugh-btn" href="#official">换一段 / 素材库 ↓</a></div>
+      </div>
+    </div>
+    <div class="laugh-ticker" aria-hidden="true"><div class="laugh-ticker-track"><span>哈哈哈哈哈</span><span>MILKY FROG</span><span>点一下就够了</span><span>HAHAHA</span><span>赛博诵经</span><span>笑到发抖</span><span>哈哈哈哈哈</span><span>MILKY FROG</span><span>点一下就够了</span><span>HAHAHA</span><span>赛博诵经</span><span>笑到发抖</span></div></div>
   </div>
 </section>
 
@@ -151,6 +276,58 @@
   <div><b id="fsGallery">0</b><span>张馆藏关联</span></div>
   <div><b id="fsOfficial">17</b><span>位官方家族成员</span></div>
 </div>
+
+<section class="official-band" id="official">
+  <div class="ob-inner">
+    <div class="ob-grid">
+      <div>
+        <div class="ob-eyebrow"><i></i>奶蛙官网 · milkyfrog.com · 2026.12 实拍</div>
+        <h2 class="ob-title">点一下，<br>就<span class="ob-accent">狂笑</span>。</h2>
+        <p class="ob-sub">奶蛙，英文名 <b>Milky Frog</b>，是一只软萌可爱的招财金蛙，戳一下他就开始狂笑。官网首页的奶油底、巨字标题、手机舞台与「哈哈哈哈哈」滚动条，我们照着搬进了这座深空档案馆；<b>官网狂笑原片、Poster、Logo、17 张奶氏家族头像与 76 款奶蛙小游戏封面</b>也已一并拉回素材库。</p>
+        <div class="ob-btns"><a class="ob-btn dark" href="https://milkyfrog.com/" target="_blank" rel="noopener">访问奶蛙官网 ↗</a><a class="ob-btn" href="#games-wall">看 76 款奶蛙游戏 ↓</a><a class="ob-btn" href="#loop-picker">去选片台换循环 →</a></div>
+        <div class="ob-stats"><div><b>百万</b><span>官网 · 全球用户</span></div><div><b>4.7★</b><span>官网 · 14 万评分</span></div><div><b>76</b><span>已拉取游戏封面</span></div><div><b>17</b><span>官方家族成员</span></div></div>
+      </div>
+      <div class="ob-shot-wrap">
+        <div class="ob-tape">OFFICIAL SITE · 官网实拍</div>
+        <img class="ob-shot" src="official/site-home.webp" alt="奶蛙官网 milkyfrog.com 首页实拍" loading="lazy">
+        <div class="ob-logo-chip"><img src="official/mf-logo.webp" alt="奶蛙官网 Logo" loading="lazy"></div>
+      </div>
+    </div>
+
+    <div class="ob-block" id="loop-picker">
+      <div class="ob-block-head">
+        <h3>选片台 · 首屏循环哪一段？</h3>
+        <p>官方原片、馆藏高清版、社区短片三段都看过了：官方原片最完整（从站立到笑倒在地）、最轻、也是官网正在用的那段，已选为首屏循环。点下面任意一段即可换片，选择会记在本机。</p>
+      </div>
+      <div class="loop-grid" id="loopGrid"></div>
+    </div>
+
+    <div class="ob-block" id="official-assets">
+      <div class="ob-block-head">
+        <h3>从官网拉回来的素材</h3>
+        <p>全部按原地址下载到 <code>docs/official/</code>，不做二次压缩；授权归奶蛙官网与各原作者所有，本站仅非商业展示并注明来源。</p>
+      </div>
+      <div class="mat-grid">
+        <div class="mat-card"><div class="mat-visual"><img class="mat-cover" src="official/mf-poster.jpg" alt="官网狂笑原片封面" loading="lazy"></div><div class="mat-body"><b>奶蛙狂笑 · 官网原片</b><span>720×1122 · 17.5s · 790 KB · H.264 / AAC</span><span class="mat-tag">★ 已选为首屏循环</span></div></div>
+        <div class="mat-card"><div class="mat-visual"><img class="mat-cover" src="official/site-home.webp" alt="官网首页背景" loading="lazy"></div><div class="mat-body"><b>官网首页背景</b><span>奶油底 · 巨字标题 · 手机舞台 · HA 装饰 · 哈哈哈哈滚动条</span><span class="mat-tag">已取回 · 复刻在本节</span></div></div>
+        <div class="mat-card"><div class="mat-visual mat-collage"><img src="family/avatars/naiwa.webp" alt="奶蛙" loading="lazy"><img src="family/avatars/xiao-naiwa.webp" alt="小奶蛙" loading="lazy"><img src="family/avatars/naidan.webp" alt="奶蛋" loading="lazy"><img src="family/avatars/naishu.webp" alt="奶鼠" loading="lazy"></div><div class="mat-body"><b>奶氏家族 17 张官方头像</b><span>milkyfrog.com「奶氏家族」No.00–16 官方原图</span><span class="mat-tag">已归档到 family/avatars</span></div></div>
+        <div class="mat-card mat-audio"><div class="mat-visual">♪ ♫</div><div class="mat-body"><b>背景音乐《星海狂笑》</b><span>150s 无缝循环 · m4a AAC 128k · 2.4 MB · 本站原创 AI 生成</span><button type="button" class="mat-btn" id="bgmInline">▶ 试听 BGM</button><span class="mat-tag">本页 BGM · 右下角可开关</span></div></div>
+        <div class="mat-card"><div class="mat-visual mat-collage"><img src="official/games/covers/farm.webp" alt="奶蛙农场" loading="lazy"><img src="official/games/covers/miner.webp" alt="奶蛙矿工" loading="lazy"><img src="official/games/covers/shenpao.webp" alt="奶蛙神跑" loading="lazy"><img src="official/games/covers/bignaiwa.webp" alt="合成大奶蛙" loading="lazy"></div><div class="mat-body"><b>奶蛙游戏 76 款封面</b><span>从官网游戏收录页拉取 · 全部可点去玩 · 含实际游玩实拍 6 张</span><span class="mat-tag"><a href="#games-wall" style="color:#1a1612">去游戏素材墙 ↓</a></span></div></div>
+      </div>
+    </div>
+
+    <div class="ob-block" id="games-wall">
+      <div class="ob-block-head">
+        <h3>奶蛙游戏素材墙 <span id="gameCount" style="font-size:12px;font-weight:500;color:#7a6f62"></span></h3>
+        <p>上面 6 张是实际打开各款网页游戏截下的画面（奶蛙农场 / 奶蛙矿工 / 合成大奶蛙 / 奶蛙神跑 / 奶蛙放屁 / 奶娃 Jump）；下面是官网收录的 76 张游戏封面，点封面可跳去玩。游戏与本体的版权归各作者所有，本站只收录封面与截图、不搬运游戏代码。</p>
+      </div>
+      <div class="game-shots" id="gameShots"></div>
+      <div class="game-covers" id="gameCovers"></div>
+      <button type="button" class="ob-more" id="gameMore">展开全部 76 款 ↓</button>
+    </div>
+    <div class="ob-foot">素材来源：<a href="https://milkyfrog.com/" target="_blank" rel="noopener">奶蛙官网 milkyfrog.com</a>（首页狂笑原片、Poster、Logo、奶氏家族头像、76 款游戏封面与游戏列表）· 游戏实拍由本站 2026-12-27 打开对应网页截取 · 背景音乐为本页原创生成、不含第三方采样 · 如官网或作者有异议可提 Issue 下架。</div>
+  </div>
+</section>
 
 <section class="fam-sec" id="graph">
   <div class="fam-head">
@@ -204,6 +381,7 @@
 
 <div class="fam-note">
   <b>关系口径</b>　① 奶龙是第七印象文化传媒（深圳）有限公司 2020 年推出的原创动画角色，也是奶蛙的视觉母体/原型；奶龙创作者谢承恩被媒体称为“奶龙之父/奶爸”，与“狼爸”无关——站内不做“狼爸”虚构条目，若你指的是别的“奶爸/狼爸”欢迎 Issue 指路。② 奶蛙最早可追溯到 2024 年 10 月网友“纲手【百豪】”在星野 App 生成奶龙头像时的 AI 偏差（网友考证，无官方确认）。③ 官方家族 17 位（No.00–16）来自 milkyfrog.com；奶兔、奶茶、奶瓶、奶霸、奶校徽、奶科生物与十二生肖来自社区族谱/二创，不属于官方家族设定。④ 官方家族头像仅作角色识别，版权归原作者；头像来自奶蛙官网，其余角色图来自 lin-alg/NaiLoong 社区投稿（@Musemantic），如权利人异议可下架。<br><br>
+  <b>官网素材与 BGM</b>　首屏循环动画取自 <a href="https://milkyfrog.com/" target="_blank" rel="noopener">milkyfrog.com</a> 官网狂笑原片；官方 Poster / Logo / 游戏封面存于 <code>official/</code>；背景音乐《星海狂笑》为本站原创生成（150s 无缝循环，右下角开关）。<br><br>
   <b>数据文件</b>　<a href="family.json">family.json</a> · 新入库 63 件角色图已写入 <a href="assets.json">assets.json</a>（分类自动归位，编号 NW-3 / NW-7）。历史上文见 <a href="history.html">前世今生</a>，站外视频与手工 UP 主见 <a href="links.html">外链总账</a>。
 </div>
 
@@ -214,11 +392,142 @@
 </footer>
 </div>
 </div>
+<audio id="bgmAudio" src="official/bgm-cosmic-giggle.m4a" loop preload="metadata"></audio>
+<button type="button" class="bgm-pill" id="bgmPill" aria-pressed="false" aria-label="开关背景音乐 星海狂笑"><i aria-hidden="true"><b></b><b></b><b></b></i><span id="bgmLabel">♪ 开启星海 BGM</span></button>
 <script src="stars.js"></script>
 <script src="nv.js"></script>
+<script>
+(function(){
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const video = document.getElementById('heroLaugh');
+  const srcEl = document.getElementById('heroLaughSrc');
+  const card = document.getElementById('laughCard');
+  const playBtn = document.getElementById('laughPlay');
+  const soundBtn = document.getElementById('laughSound');
+  const metaEl = document.getElementById('laughMeta');
+  const nameEl = document.getElementById('laughName');
+  const subEl = document.getElementById('laughSub');
+  const loopGrid = document.getElementById('loopGrid');
+  const bgm = document.getElementById('bgmAudio');
+  const pill = document.getElementById('bgmPill');
+  const bgmLabel = document.getElementById('bgmLabel');
+  const bgmInline = document.getElementById('bgmInline');
+  let media = null, selected = 'official', bgmOn = true, bgmStarted = false;
+  try { bgmOn = localStorage.getItem('nv_bgm') !== 'off'; } catch(e){}
+  function store(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+  function loadStored(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+
+  function updatePlay(){
+    const paused = video.paused || video.ended;
+    if (playBtn) playBtn.hidden = !paused;
+    if (card) card.classList.toggle('paused', paused);
+  }
+  function startVideo(){
+    video.muted = true;
+    try { const p = video.play(); if (p && p.catch) p.catch(()=>{}); } catch(e){}
+  }
+  if (reduce) { video.removeAttribute('autoplay'); try{ video.pause(); }catch(e){} }
+  else { startVideo(); }
+  updatePlay();
+  video.addEventListener('play', updatePlay);
+  video.addEventListener('pause', updatePlay);
+  video.addEventListener('ended', updatePlay);
+  if (playBtn) playBtn.addEventListener('click', ()=>{ video.muted = true; try{ const p = video.play(); if(p&&p.catch) p.catch(()=>{}); }catch(e){} });
+  if (soundBtn) soundBtn.addEventListener('click', ()=>{
+    video.muted = !video.muted;
+    if (!video.muted) { video.volume = 0.85; if (bgm && !bgm.paused) bgm.volume = 0.12; }
+    else if (bgm && !bgm.paused) { bgm.volume = 0.42; }
+    soundBtn.setAttribute('aria-pressed', String(!video.muted));
+    soundBtn.textContent = video.muted ? '♪ 原声' : '🔊 原声 · 开';
+  });
+
+  function setBgmUI(){
+    const playing = bgm && !bgm.paused && !bgm.ended && bgmStarted;
+    if (pill) pill.setAttribute('aria-pressed', String(!!playing));
+    if (bgmLabel) bgmLabel.textContent = playing ? '♪ 星海狂笑 BGM' : (bgmOn ? '♪ 开启星海 BGM' : '♪ BGM 已关');
+    if (bgmInline) { bgmInline.textContent = playing ? '❚❚ 暂停试听' : '▶ 试听 BGM'; bgmInline.classList.toggle('on', !!playing); }
+  }
+  async function tryBgm(){
+    if (!bgmOn || reduce || bgmStarted || !bgm) return;
+    try { bgm.volume = video.muted ? 0.42 : 0.12; await bgm.play(); bgmStarted = true; setBgmUI(); } catch(e){ setBgmUI(); }
+  }
+  function toggleBgm(){
+    if (!bgm) return;
+    if (!bgm.paused) { bgm.pause(); bgmOn = false; store('nv_bgm','off'); }
+    else {
+      bgmOn = true; store('nv_bgm','on'); bgmStarted = true;
+      video.muted = true; if (soundBtn) { soundBtn.setAttribute('aria-pressed','false'); soundBtn.textContent = '♪ 原声'; }
+      bgm.volume = 0.42; try { const p = bgm.play(); if(p&&p.catch) p.catch(()=>{ bgmStarted=false; setBgmUI(); }); } catch(e){}
+    }
+    setBgmUI();
+  }
+  if (pill) pill.addEventListener('click', toggleBgm);
+  if (bgmInline) bgmInline.addEventListener('click', toggleBgm);
+  if (bgm) { bgm.addEventListener('play', ()=>{ bgmStarted = true; setBgmUI(); }); bgm.addEventListener('pause', setBgmUI); bgm.addEventListener('ended', setBgmUI); }
+  window.addEventListener('pointerdown', (e)=>{
+    if (e.target && e.target.closest && e.target.closest('#bgmPill, #bgmInline')) return;
+    tryBgm();
+  }, {passive:true});
+  setBgmUI();
+
+  function applyCandidate(c, save){
+    if (!c) return;
+    selected = c.id;
+    if (srcEl) srcEl.src = c.file; else video.src = c.file;
+    video.poster = c.poster;
+    video.muted = true; video.volume = 1;
+    if (soundBtn) { soundBtn.setAttribute('aria-pressed','false'); soundBtn.textContent = '♪ 原声'; }
+    if (bgm && !bgm.paused) bgm.volume = 0.42;
+    if (metaEl) metaEl.textContent = c.meta;
+    if (nameEl) nameEl.textContent = c.name;
+    if (subEl) subEl.textContent = c.sub;
+    if (loopGrid) loopGrid.querySelectorAll('.loop-card').forEach(b=>b.classList.toggle('on', b.dataset.id === c.id));
+    try { video.load(); } catch(e){}
+    if (reduce) { try{ video.pause(); }catch(e){} } else { startVideo(); }
+    updatePlay();
+    if (save) store('nv_loop_clip', c.id);
+  }
+  function renderPicker(){
+    if (!loopGrid || !media) return;
+    loopGrid.innerHTML = media.candidates.map(c=>`<button type="button" class="loop-card${c.id===selected?' on':''}" data-id="${c.id}"><span class="lc-badge">首屏循环中</span><img src="${c.poster}" alt="${c.name}" loading="lazy"><span><b>${c.name}</b><span>${c.sub}</span><em>${c.detail||c.meta}</em><span>${c.source}</span></span></button>`).join('');
+    loopGrid.querySelectorAll('.loop-card').forEach(btn=>btn.addEventListener('click', ()=>{
+      const c = media.candidates.find(x=>x.id===btn.dataset.id);
+      applyCandidate(c, true);
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    }));
+  }
+  fetch('official/media.json').then(r=>r.json()).then(d=>{
+    media = d;
+    const saved = loadStored('nv_loop_clip');
+    selected = d.candidates.some(c=>c.id===saved) ? saved : (d.selected || 'official');
+    renderPicker();
+    const c = d.candidates.find(x=>x.id===selected);
+    if (c) applyCandidate(c, false);
+  }).catch(e=>console.warn('official media', e));
+
+  fetch('official/games.json').then(r=>r.json()).then(g=>{
+    const shots = document.getElementById('gameShots');
+    if (shots) shots.innerHTML = g.featured.map(x=>`<a class="gshot" href="${x.url}" target="_blank" rel="noopener"><img src="${x.shot}" alt="${x.name} 游戏实拍" loading="lazy"><div><b>${x.name}</b><span>${x.author} · 实拍</span></div></a>`).join('');
+    const covers = document.getElementById('gameCovers');
+    const more = document.getElementById('gameMore');
+    const count = document.getElementById('gameCount');
+    if (count) count.textContent = `· 官网 ${g.total} 款 · 已拉取 ${g.games.filter(x=>x.cover).length} 张封面 · 6 张实拍`;
+    if (covers) {
+      covers.innerHTML = g.games.map((x,i)=>`<a class="gcover${i>=18?' dim':''}" href="${x.url}" target="_blank" rel="noopener" title="${x.name} · ${x.author}"><img src="${x.cover}" alt="${x.name}" loading="lazy"><span>${x.name}</span></a>`).join('');
+      let expanded = false;
+      if (more) {
+        more.textContent = `展开全部 ${g.total} 款 ↓`;
+        more.addEventListener('click', ()=>{
+          expanded = !expanded;
+          covers.querySelectorAll('.gcover').forEach((el,i)=>el.classList.toggle('dim', !expanded && i>=18));
+          more.textContent = expanded ? '收起，只看前 18 款 ↑' : `展开全部 ${g.total} 款 ↓`;
+        });
+      }
+    }
+  }).catch(e=>console.warn('official games', e));
+})();
+</script>
 <script type="module">
-import { mountNaiwa3D } from './family-3d.js';
-try { mountNaiwa3D(document.getElementById('naiwa3d'), document.getElementById('n3dWrap')); } catch (e) { console.warn('3D init failed', e); }
 const esc = window.NV.esc;
 const f = await (await fetch('family.json')).json();
 const m = await (await fetch('assets.json')).json();

@@ -1,5 +1,15 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.5.0（2026-12-27）· 官网狂笑原片循环 + 官网/游戏素材库 + 原创星海 BGM
+
+- **3D 展位 → 官网原片循环**：移除自建 3D 奶蛙与 PBR 贴图（`family-3d.js`、本地 three.js、`family/tex/`），首屏换成奶蛙官网 `mf-stream.mp4`（720×1122 / 17.5s / 790 KB / H.264+AAC）`autoplay loop muted playsinline` 自动循环；保留静音/原声切换、点击播放回退与 `prefers-reduced-motion` 静态 Poster 支持。
+- **官网背景内容**：`family.html` 新增奶油底 `#FFFCF2` 官网展厅（`#official`）——复刻官网的墨黑巨字「点一下，就狂笑。」、黄色高亮、HA 装饰、点阵纹理、手机舞台与「哈哈哈哈哈 / MILKY FROG / 笑到发抖」滚动 ticker；拉回官网首页实拍 `site-home.webp`、Poster、Logo 与 17 张官方家族头像展示。首页奶家人 teaser 同步换成官网原片自动循环（页面内共 2 个自动循环视频）。
+- **选片台**：拉来 3 段候选视频——官网原片（默认）、馆藏高清版（NW-12-005 转 H.264 720×982 / 15.4s）、社区短片（NW-13-003，480×600 / 14.2s）；可在 `#loop-picker` 一键换首屏循环片段，选择写入 localStorage，并自动滚回首屏。
+- **奶蛙游戏素材墙**：从 milkyfrog.com/games 拉取 76 款游戏封面（官网雪碧图裁切为 256×256 WebP，`official/games/covers/`）与元数据 `official/games.json`；实际打开 6 款网页游戏截取 960×600 实拍（奶蛙农场、奶蛙矿工、合成大奶蛙、奶蛙神跑、奶蛙放屁、奶娃 Jump），封面可点去玩，默认展示 18 款 + 展开全部 76 款。
+- **原创背景音乐**：《星海狂笑 / Cosmic Giggle》——text_to_music 生成并做 150s 无缝循环（`official/bgm-cosmic-giggle.m4a`，AAC 128k / 2.44 MB，不含第三方采样）；右下角固定 BGM 开关，首次点击/触摸页面后自动响起（音量 0.42），可开关并记忆；视频原声开启时 BGM 降到 0.12；reduced-motion 不自动播放。
+- **文档/门禁**：VERSION v1.5.0、assets.json version 1.5.0（馆藏仍 2189）、manifest 同步；README / README.zh-CN / SOURCES（第十五批）/ DUPLICATES / history.html 馆志更新；新增 `docs/official/README.md` 逐项来源表；`check_site.py --offline` 通过。
+- **验收**：本地 + 线上视频 `paused=false / muted=true / loop=true` 自动循环、BGM 首次点击后播放并随开关记忆、选片台切换 hd 后 `currentSrc` 与时长更新、游戏墙 76 封面 + 6 实拍、移动端 360/390 与平板 768 无横向溢出、reduced-motion 显示 Poster + 播放按钮且无气泡动画。
+
 ## v1.4.0（2026-12-27）· 奶家人关系图谱 + 63 件角色图 + 3D 展位 + 历史扩充
 
 - **藏品规模**：2126 → **2189 件**（+63）：`emotes` 589 → **650**、`art` 1084。新件来自 lin-alg/NaiLoong（@Musemantic 投稿）的奶蛋 8、高校奶校徽 22、奶家人/奶科生物/十二生肖 33；逐件补写准确描述、配缩略图与登记卡，分类计数与编号连续。

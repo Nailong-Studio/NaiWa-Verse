@@ -109,3 +109,11 @@ python3 scripts/duplicates.py        # 输出近似重复候选组与统计
 - 候选池：lin-alg/NaiLoong 的 `naidan` 8、`nai-emblem` 22、`others` 116（共 146）；与 v1.3.1 馆藏 2126 件按标题/字节/SHA-256 比对，剔除重复与低清/无关候选后入库 63 件（naidan 8、nai-emblem 22、others 33）。
 - 入库 63 件之间无字节级重复；新件与旧馆藏无同名冲突；文件统一转存 WebP/GIF 并生成缩略图与登记卡。
 - 角色头像 37 张与馆藏原图分开存放（`docs/family/avatars/`），不计入 assets.json 总数；其中 17 张来自 milkyfrog.com 官方家族头像。
+
+
+## v1.5.0（2026-12-27）· 官网/游戏素材说明
+
+- `docs/official/mf-stream.mp4`（官网狂笑原片，17.5s）与馆藏 `NW-12-005 奶蛙-大笑`（15.4s）为同一套狂笑动画的不同剪辑/编码版本；官网原片作为展示素材放在 `official/`，不重复计入 `assets.json` 的 2189 件编号馆藏。
+- `official/cand-laugh-hd.mp4` 由馆藏 NW-12-005 转码（H.264 720×982），`official/cand-fan.jpg` 等为选片台封面帧，均不与馆藏原图重复计数。
+- 官网游戏封面 76 张（从官网雪碧图裁切）与 6 张游戏实拍只作「官网与游戏素材墙」展示，不进入馆藏编号；无字节级重复检查范围限于 `assets.json` 2189 件。
+- 已移除 v1.4.0 的 `family-3d.js`、`vendor/three.module.min.js` 与 `family/tex/` PBR 贴图。

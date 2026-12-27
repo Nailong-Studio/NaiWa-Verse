@@ -1,0 +1,48 @@
+{
+ "selected": "official",
+ "bgm": {
+  "title": "星海狂笑 · Cosmic Giggle",
+  "file": "official/bgm-cosmic-giggle.m4a",
+  "duration": 150,
+  "size": 2440798,
+  "credit": "本站原创 · text_to_music 生成 · 2s 交叉淡化无缝循环 · AAC 128k"
+ },
+ "candidates": [
+  {
+   "id": "official",
+   "name": "奶蛙狂笑 · 官网原片",
+   "sub": "点一下，就狂笑 · Milky Frog 官网首页",
+   "file": "official/mf-stream.mp4",
+   "poster": "official/mf-poster.jpg",
+   "meta": "720×1122 · 17.5s",
+   "source": "奶蛙官网 milkyfrog.com",
+   "credit": "原始地址 static.milkyfrog.com/assets/mf-stream-90303387e2.mp4",
+   "selected": true,
+   "detail": "720×1122 · 17.5s · 790 KB · H.264 / AAC"
+  },
+  {
+   "id": "hd",
+   "name": "奶蛙大笑 · 高清版",
+   "sub": "奶蛙艺术圣殿 · 馆藏 NW-12-005",
+   "file": "official/cand-laugh-hd.mp4",
+   "poster": "official/cand-laugh-hd.jpg",
+   "meta": "720×982 · 15.4s",
+   "source": "奶蛙艺术圣殿 / 馆藏 NW-12-005",
+   "credit": "由 docs/videos/奶蛙-大笑.mp4（HEVC 1080×1474）转为浏览器通用的 H.264",
+   "selected": false,
+   "detail": "720×982 · 15.4s · 1.1 MB · H.264 / AAC"
+  },
+  {
+   "id": "fan",
+   "name": "奶蛙爆笑短片",
+   "sub": "社区二创 · WencueCryforme/NaiWa-Universe",
+   "file": "fan-videos/奶蛙-爆笑短片.mp4",
+   "poster": "official/cand-fan.jpg",
+   "meta": "480×600 · 14.2s",
+   "source": "WencueCryforme/NaiWa-Universe（MIT）",
+   "credit": "馆藏 NW-13-003",
+   "selected": false,
+   "detail": "480×600 · 14.2s · 845 KB · H.264 / AAC"
+  }
+ ]
+}

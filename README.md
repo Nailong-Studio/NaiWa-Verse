@@ -26,7 +26,7 @@ Seven pages ship in `docs/`:
 | Home · Gate | `docs/index.html` | Primary star *The Starry Night*, search, constellation index, timeline preview, recent intake |
 | Star Atlas | `docs/atlas.html` | Interactive 15-constellation sky map, orbital showcase, index cards, grid view and full search |
 | Celestial Record | `docs/work.html?id=NW-1-037` | Large image / video / audio, number, source, licence, provenance card, same-constellation picks |
-| Naiwa Family | `docs/family.html` | 37 family members and 39 relations: draggable force-directed star graph, character dossiers with gallery images, a PBR-textured 3D Naiwa exhibit, and a member directory |
+| Naiwa Family | `docs/family.html` | 37 family members and 39 relations: draggable force-directed star graph, character dossiers with gallery images, an autoplaying official Milky Frog laugh loop (switchable), a recreation of the official site backdrop, original BGM, and a 76-game cover + 6-screenshot asset wall |
 | Origin & Afterlife | `docs/history.html` | Eleven milestones from the 2020 Nailong prehistory and the 2024-10-02 Xingye AI misread to the 2026-12 rights statement, with evidence grades and references |
 | Open Collection | `docs/collect.html` | Source ledger: every external source, author, licence and count, plus external stars |
 | External Link Ledger | `docs/links.html` | 63 off-site links: Bilibili films, fan animation, clay/craft UP creators, Douyin / Xiaohongshu shares, GIF & meme archives — links only |

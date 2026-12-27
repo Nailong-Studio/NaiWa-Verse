@@ -1,0 +1,659 @@
+{
+ "source": "https://milkyfrog.com/games",
+ "pulled": "2026-12-27",
+ "total": 76,
+ "games": [
+  {
+   "slug": "farm",
+   "name": "奶蛙农场",
+   "author": "萝卜",
+   "url": "https://nwdnc.pages.dev/",
+   "cover": "official/games/covers/farm.webp",
+   "note": "233乐园搜：88奶蛙农场"
+  },
+  {
+   "slug": "miner",
+   "name": "奶蛙矿工",
+   "author": "一个小鸡萍",
+   "url": "https://milkyfrog.com/kuanggong",
+   "cover": "official/games/covers/miner.webp",
+   "note": "微信小游戏 · 在微信里点一下就能玩"
+  },
+  {
+   "slug": "skiwx",
+   "name": "奶蛙滑雪",
+   "author": "一个小鸡萍",
+   "url": "https://milkyfrog.com/huaxue2",
+   "cover": "official/games/covers/skiwx.webp",
+   "note": "微信小游戏 · 在微信里点一下就能玩"
+  },
+  {
+   "slug": "mergewx",
+   "name": "奶蛙大合成",
+   "author": "一个小鸡萍",
+   "url": "https://milkyfrog.com/dahecheng",
+   "cover": "official/games/covers/mergewx.webp",
+   "note": "微信小游戏 · 在微信里点一下就能玩"
+  },
+  {
+   "slug": "bignaiwa",
+   "name": "合成大奶蛙",
+   "author": "十二月的狼头",
+   "url": "https://yhsome.github.io/BigNaiWa/v1/",
+   "cover": "official/games/covers/bignaiwa.webp",
+   "note": ""
+  },
+  {
+   "slug": "shenpao",
+   "name": "奶蛙神跑",
+   "author": "网友作品",
+   "url": "https://naiwa.me",
+   "cover": "official/games/covers/shenpao.webp",
+   "note": ""
+  },
+  {
+   "slug": "badminton",
+   "name": "奶蛙羽毛球",
+   "author": "网友作品",
+   "url": "https://www.bilibili.com/toy/naiwa-badminton/index.html",
+   "cover": "official/games/covers/badminton.webp",
+   "note": ""
+  },
+  {
+   "slug": "njump",
+   "name": "奶蛙jump",
+   "author": "网友作品",
+   "url": "https://naiwai-jump.github.io/",
+   "cover": "official/games/covers/njump.webp",
+   "note": ""
+  },
+  {
+   "slug": "xiaowu",
+   "name": "奶蛙的小窝",
+   "author": "萝卜",
+   "url": "https://naiwaxiaowu.pages.dev/",
+   "cover": "official/games/covers/xiaowu.webp",
+   "note": ""
+  },
+  {
+   "slug": "shenlong",
+   "name": "召唤神龙",
+   "author": "鱼戏荷",
+   "url": "https://naiwa.games/",
+   "cover": "official/games/covers/shenlong.webp",
+   "note": ""
+  },
+  {
+   "slug": "fart",
+   "name": "奶蛙放屁",
+   "author": "二奶",
+   "url": "https://naiwa-fart.pages.dev/",
+   "cover": "official/games/covers/fart.webp",
+   "note": ""
+  },
+  {
+   "slug": "adventure",
+   "name": "奶蛙冒险队",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/naiwaadventure/index.html",
+   "cover": "official/games/covers/adventure.webp",
+   "note": ""
+  },
+  {
+   "slug": "tennis",
+   "name": "奶蛙网球",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/AECc2IuFKREHd62h/index.html",
+   "cover": "official/games/covers/tennis.webp",
+   "note": ""
+  },
+  {
+   "slug": "history",
+   "name": "奶蛙讲历史",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/history/index.html",
+   "cover": "official/games/covers/history.webp",
+   "note": ""
+  },
+  {
+   "slug": "jijile",
+   "name": "奶蛙挤挤乐",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/jijile/index.html",
+   "cover": "official/games/covers/jijile.webp",
+   "note": ""
+  },
+  {
+   "slug": "survivor2",
+   "name": "奶蛙幸存者",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/suivivor/index.html",
+   "cover": "official/games/covers/survivor2.webp",
+   "note": ""
+  },
+  {
+   "slug": "naiwapai2",
+   "name": "奶蛙牌 2：凑大钱",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/naiwapai2/index.html",
+   "cover": "official/games/covers/naiwapai2.webp",
+   "note": ""
+  },
+  {
+   "slug": "hub",
+   "name": "奶蛙游戏厅",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/hub/index.html",
+   "cover": "official/games/covers/hub.webp",
+   "note": ""
+  },
+  {
+   "slug": "legend",
+   "name": "奶蛙传奇",
+   "author": "辰皓",
+   "url": "https://www.taptap.cn/app/1155264",
+   "cover": "official/games/covers/legend.webp",
+   "note": "TapTap 安卓试玩 · 下载后玩"
+  },
+  {
+   "slug": "fastski",
+   "name": "奶蛙极速滑雪",
+   "author": "想谈恋爱了",
+   "url": "https://milkyfrog.vip/milk-frog-ski",
+   "cover": "official/games/covers/fastski.webp",
+   "note": "微信小游戏 · 扫码就能玩"
+  },
+  {
+   "slug": "cardshop",
+   "name": "奶蛙卡牌铺 TCG",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/card-shop/index.html",
+   "cover": "official/games/covers/cardshop.webp",
+   "note": ""
+  },
+  {
+   "slug": "apartment",
+   "name": "奶蛙小区",
+   "author": "奶king干脆面",
+   "url": "https://milk-frog-apartment.pages.dev/",
+   "cover": "official/games/covers/apartment.webp",
+   "note": ""
+  },
+  {
+   "slug": "naiwarun",
+   "name": "奶蛙逃亡",
+   "author": "6976A477",
+   "url": "https://naiwarun.kawaiii.moe/",
+   "cover": "official/games/covers/naiwarun.webp",
+   "note": "先过安全检查，稍等几秒"
+  },
+  {
+   "slug": "paoku",
+   "name": "奶蛙跑酷",
+   "author": "Js_08",
+   "url": "http://js08.asia/",
+   "cover": "official/games/covers/paoku.webp",
+   "note": ""
+  },
+  {
+   "slug": "pusher",
+   "name": "奶蛙推币机",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/naiwa_pusher/index.html",
+   "cover": "official/games/covers/pusher.webp",
+   "note": ""
+  },
+  {
+   "slug": "hopjump",
+   "name": "奶蛙跳跳跳",
+   "author": "想谈恋爱了",
+   "url": "https://milkyfrog.vip/milk-frog-jump",
+   "cover": "official/games/covers/hopjump.webp",
+   "note": "微信小游戏 · 扫码就能玩"
+  },
+  {
+   "slug": "door",
+   "name": "奶蛙数字门",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/naiwa_door/index.html",
+   "cover": "official/games/covers/door.webp",
+   "note": ""
+  },
+  {
+   "slug": "naiworld",
+   "name": "奶之世界",
+   "author": "奶界话事人",
+   "url": "https://nai-world.pages.dev/",
+   "cover": "official/games/covers/naiworld.webp",
+   "note": ""
+  },
+  {
+   "slug": "naiwapai",
+   "name": "奶蛙牌",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/nai-wa-pai/",
+   "cover": "official/games/covers/naiwapai.webp",
+   "note": ""
+  },
+  {
+   "slug": "squeeze",
+   "name": "奶蛙捏捏",
+   "author": "萝卜",
+   "url": "https://nwnn.pages.dev/",
+   "cover": "official/games/covers/squeeze.webp",
+   "note": ""
+  },
+  {
+   "slug": "story",
+   "name": "奶蛙的故事",
+   "author": "◟(˶> ᎑",
+   "url": "https://milkyfrog.com/gushi",
+   "cover": "official/games/covers/story.webp",
+   "note": "安卓安装版 · 百度网盘下载"
+  },
+  {
+   "slug": "kunkun",
+   "name": "奶蛙坤坤大战外星人",
+   "author": "86岁按时吃饭",
+   "url": "https://store.steampowered.com/app/5432290/?utm_source=milkyfrog",
+   "cover": "official/games/covers/kunkun.webp",
+   "note": "Steam 游戏 · Windows"
+  },
+  {
+   "slug": "muyu",
+   "name": "奶蛙木鱼",
+   "author": "一个小鸡萍",
+   "url": "https://milkyfrog.com/muyu",
+   "cover": "official/games/covers/muyu.webp",
+   "note": "微信小程序 · 在微信里点一下就能玩"
+  },
+  {
+   "slug": "rogue",
+   "name": "奶蛙哈哈突围",
+   "author": "Elio",
+   "url": "https://naiwa.bocchi.website/rogue/",
+   "cover": "official/games/covers/rogue.webp",
+   "note": ""
+  },
+  {
+   "slug": "uno",
+   "name": "奶蛙牌桌",
+   "author": "神格奶蛙",
+   "url": "https://www.bilibili.com/toy/milk-uno/index.html",
+   "cover": "official/games/covers/uno.webp",
+   "note": ""
+  },
+  {
+   "slug": "slice",
+   "name": "切奶蛙",
+   "author": "给我三个喃酿",
+   "url": "https://www.bilibili.com/toy/RXHFzRi579LJp4Gz/index.html",
+   "cover": "official/games/covers/slice.webp",
+   "note": ""
+  },
+  {
+   "slug": "naigua",
+   "name": "奶呱快跑",
+   "author": "王无恙",
+   "url": "https://milkyfrog.com/naigua",
+   "cover": "official/games/covers/naigua.webp",
+   "note": "微信小游戏 · 复制链接到微信里打开"
+  },
+  {
+   "slug": "kart",
+   "name": "奶蛙飞车",
+   "author": "雀石不诗人",
+   "url": "https://e.233ly.com/sq1PgG",
+   "cover": "official/games/covers/kart.webp",
+   "note": "建议下载 233乐园 App 搜：奶蛙8484"
+  },
+  {
+   "slug": "biexiao",
+   "name": "奶蛙憋笑",
+   "author": "雀石不诗人",
+   "url": "https://e.233ly.com/JOSWB4",
+   "cover": "official/games/covers/biexiao.webp",
+   "note": "建议下载 233乐园 App 搜：奶蛙5454"
+  },
+  {
+   "slug": "crossing",
+   "name": "奶蛙过马路",
+   "author": "雀石不诗人",
+   "url": "https://e.233ly.com/ll2UUs",
+   "cover": "official/games/covers/crossing.webp",
+   "note": "建议下载 233乐园 App 搜：奶蛙3636"
+  },
+  {
+   "slug": "tanshe",
+   "name": "奶蛙弹射上天",
+   "author": "雀石不诗人",
+   "url": "https://e.233ly.com/xn4ne0",
+   "cover": "official/games/covers/tanshe.webp",
+   "note": "建议下载 233乐园 App 搜：奶蛙985211"
+  },
+  {
+   "slug": "snake",
+   "name": "奶蛙贪吃蛙",
+   "author": "想谈恋爱了",
+   "url": "https://milkyfrogs.toolsbox.vip/",
+   "cover": "official/games/covers/snake.webp",
+   "note": ""
+  },
+  {
+   "slug": "naicha",
+   "name": "奶蛙奶茶铺",
+   "author": "网友作品",
+   "url": "https://naiwanaichadian.pages.dev/",
+   "cover": "official/games/covers/naicha.webp",
+   "note": ""
+  },
+  {
+   "slug": "naoyang",
+   "name": "奶蛙挠痒",
+   "author": "Elio",
+   "url": "https://naiwa.bocchi.website/",
+   "cover": "official/games/covers/naoyang.webp",
+   "note": ""
+  },
+  {
+   "slug": "nai2048",
+   "name": "奶蛙2048",
+   "author": "十二月的狼头",
+   "url": "https://yhsome.github.io/Nai2048/",
+   "cover": "official/games/covers/nai2048.webp",
+   "note": ""
+  },
+  {
+   "slug": "smallnaiwa",
+   "name": "合成小奶蛙",
+   "author": "十二月的狼头",
+   "url": "https://yhsome.github.io/SmallNaiWa/",
+   "cover": "official/games/covers/smallnaiwa.webp",
+   "note": ""
+  },
+  {
+   "slug": "bath",
+   "name": "奶蛙爱洗澡",
+   "author": "kingtrain",
+   "url": "https://milkfrog-bath.pages.dev/",
+   "cover": "official/games/covers/bath.webp",
+   "note": ""
+  },
+  {
+   "slug": "tiguan",
+   "name": "奶蛙踢馆",
+   "author": "胆子肥嘟嘟",
+   "url": "https://night-market-rumble-54328.app.workbuddy.host/",
+   "cover": "official/games/covers/tiguan.webp",
+   "note": ""
+  },
+  {
+   "slug": "naidan",
+   "name": "奶蛙推奶块",
+   "author": "EIAAN",
+   "url": "https://sparkly-macaron-5c86c7.netlify.app/",
+   "cover": "official/games/covers/naidan.webp",
+   "note": ""
+  },
+  {
+   "slug": "naikuai",
+   "name": "俄罗斯奶块",
+   "author": "EIAAN",
+   "url": "https://milkcubebycyanchan1eiann.netlify.app/",
+   "cover": "official/games/covers/naikuai.webp",
+   "note": ""
+  },
+  {
+   "slug": "milkrain",
+   "name": "奶蛙的奶块雨",
+   "author": "光影集",
+   "url": "https://naiwa-milk-rain.pages.dev/",
+   "cover": "official/games/covers/milkrain.webp",
+   "note": ""
+  },
+  {
+   "slug": "breakout",
+   "name": "奶蛙打砖块",
+   "author": "nnn",
+   "url": "https://niuniu513-ask.github.io/milky-breakout/?v=1deb2eb",
+   "cover": "official/games/covers/breakout.webp",
+   "note": ""
+  },
+  {
+   "slug": "zhua",
+   "name": "抓奶蛙",
+   "author": "龙井茉莉",
+   "url": "https://www.bilibili.com/toy/zhua-nai-wa/index.html",
+   "cover": "official/games/covers/zhua.webp",
+   "note": "建议点击右上角在B站打开"
+  },
+  {
+   "slug": "yongzhe",
+   "name": "勇者奶蛙传",
+   "author": "雀石不诗人",
+   "url": "https://e.233ly.com/yDkGpm",
+   "cover": "official/games/covers/yongzhe.webp",
+   "note": "建议下载 233乐园 App 搜：奶蛙6767"
+  },
+  {
+   "slug": "naiguo",
+   "name": "奶国物语",
+   "author": "雀石不诗人",
+   "url": "https://e.233ly.com/bn1yRe",
+   "cover": "official/games/covers/naiguo.webp",
+   "note": "建议下载 233乐园 App 搜：奶蛙9191"
+  },
+  {
+   "slug": "leiting",
+   "name": "奶蛙雷霆小队",
+   "author": "雀石不诗人",
+   "url": "https://e.233ly.com/v65Ihd",
+   "cover": "official/games/covers/leiting.webp",
+   "note": "建议下载 233乐园 App 搜：奶蛙6161"
+  },
+  {
+   "slug": "naiwafly",
+   "name": "奶蛙飞机大战",
+   "author": "丶基控Q",
+   "url": "https://naiwafly.dpdns.org/",
+   "cover": "official/games/covers/naiwafly.webp",
+   "note": ""
+  },
+  {
+   "slug": "nailegewa2",
+   "name": "奶了个蛙2",
+   "author": "河南农大表白墙",
+   "url": "https://nai-le-ge-wa-wemcta8qgu2.qoder.zone/",
+   "cover": "official/games/covers/nailegewa2.webp",
+   "note": ""
+  },
+  {
+   "slug": "naipaidui",
+   "name": "奶蛙派对",
+   "author": "研透小蚁",
+   "url": "https://eevionlab.com/lab/experiment-8",
+   "cover": "official/games/covers/naipaidui.webp",
+   "note": ""
+  },
+  {
+   "slug": "bubble",
+   "name": "泡泡奶蛙",
+   "author": "诗涯",
+   "url": "https://milky-frog-puzzle-bobble.netlify.app",
+   "cover": "official/games/covers/bubble.webp",
+   "note": ""
+  },
+  {
+   "slug": "ski",
+   "name": "奶蛙滑雪",
+   "author": "用脚开发的阿辉",
+   "url": "https://www.xiaohongshu.com/s/poster?bgimg=https%3A%2F%2Fsns-redskillhub-s1.xhscdn.com%2Fred_app_image%2F1040g4m83271kbbosn8005q2eccu790blbsqc1b8%3Fsign%3D9b486f50bbe03996ecbad2f109b169c8%26t%3D6cc89090&deeplink=xhsdiscover%3A%2F%2FminiTool%2F6ae4c5fb65992e00152a5531%3Fsource%3Dh5%26page_key%3D28%26xhsMpScreenMode%3Dfull",
+   "cover": "official/games/covers/ski.webp",
+   "note": "小红书小游戏，需在小红书 App 里打开"
+  },
+  {
+   "slug": "peach",
+   "name": "奶蛙黄桃罐头店",
+   "author": "石余",
+   "url": "https://www.bilibili.com/toy/naiwa-peach-shop/index.html",
+   "cover": "official/games/covers/peach.webp",
+   "note": "需要登录 B 站账号才能玩"
+  },
+  {
+   "slug": "burger",
+   "name": "奶蛙疯狂汉堡店",
+   "author": "萝卜",
+   "url": "https://naiwachanting.pages.dev/",
+   "cover": "official/games/covers/burger.webp",
+   "note": ""
+  },
+  {
+   "slug": "survivor",
+   "name": "奶蛙幸存者",
+   "author": "神格奶蛙",
+   "url": "https://www.bilibili.com/toy/milk-frog/index.html",
+   "cover": "official/games/covers/survivor.webp",
+   "note": ""
+  },
+  {
+   "slug": "tower",
+   "name": "奶蛙之塔",
+   "author": "龙井茉莉",
+   "url": "https://www.233leyuan.com/h5/2732673",
+   "cover": "official/games/covers/tower.webp",
+   "note": "233乐园搜：66奶蛙之塔"
+  },
+  {
+   "slug": "naizhi",
+   "name": "奶植大战奶僵",
+   "author": "雀石不诗人",
+   "url": "https://e.233ly.com/KyPrnx",
+   "cover": "official/games/covers/naizhi.webp",
+   "note": "建议下载 233乐园 App 搜：奶蛙1234"
+  },
+  {
+   "slug": "n2048",
+   "name": "奶蛙2048超级版",
+   "author": "网友作品",
+   "url": "https://game.0z.hk/game/2048/",
+   "cover": "official/games/covers/n2048.webp",
+   "note": ""
+  },
+  {
+   "slug": "wuziqi",
+   "name": "奶蛙五子棋",
+   "author": "网友作品",
+   "url": "https://wudibaolongzhanshi1234.github.io/1335689.giyhub.io/",
+   "cover": "official/games/covers/wuziqi.webp",
+   "note": ""
+  },
+  {
+   "slug": "nailegewa",
+   "name": "奶了个蛙",
+   "author": "网友作品",
+   "url": "https://junjunya2020.github.io/nailegewa",
+   "cover": "official/games/covers/nailegewa.webp",
+   "note": ""
+  },
+  {
+   "slug": "jump",
+   "name": "奶蛙一跳",
+   "author": "Sn",
+   "url": "https://naiwa-jump.pages.dev/",
+   "cover": "official/games/covers/jump.webp",
+   "note": ""
+  },
+  {
+   "slug": "colors",
+   "name": "奶蛙颜色大挑战",
+   "author": "想谈恋爱了",
+   "url": "https://milkyfrog.toolsbox.vip/",
+   "cover": "official/games/covers/colors.webp",
+   "note": ""
+  },
+  {
+   "slug": "travel",
+   "name": "旅行奶蛙",
+   "author": "网友作品",
+   "url": "https://www.bilibili.com/toy/TravelMilkyFrog/index.html",
+   "cover": "official/games/covers/travel.webp",
+   "note": ""
+  },
+  {
+   "slug": "kuaipao",
+   "name": "奶蛙快跑",
+   "author": "网友作品",
+   "url": "https://e.233ly.com/1ABrH3",
+   "cover": "official/games/covers/kuaipao.webp",
+   "note": ""
+  },
+  {
+   "slug": "factory",
+   "name": "奶蛙工厂",
+   "author": "网友作品",
+   "url": "https://66970010-boop.github.io/frog-miner",
+   "cover": "official/games/covers/factory.webp",
+   "note": ""
+  },
+  {
+   "slug": "dance",
+   "name": "奶蛙街舞",
+   "author": "念因",
+   "url": "https://nailong-dance.pages.dev",
+   "cover": "official/games/covers/dance.webp",
+   "note": ""
+  },
+  {
+   "slug": "xxl",
+   "name": "奶蛙消消乐",
+   "author": "网友作品",
+   "url": "https://chenckx0614.github.io/naiwaxxl/",
+   "cover": "official/games/covers/xxl.webp",
+   "note": ""
+  }
+ ],
+ "featured": [
+  {
+   "slug": "nongchang",
+   "name": "奶蛙农场",
+   "author": "萝卜",
+   "url": "https://nwdnc.pages.dev/",
+   "shot": "official/games/shots/nongchang.webp"
+  },
+  {
+   "slug": "kuanggong",
+   "name": "奶蛙矿工",
+   "author": "一个小鸡萍",
+   "url": "https://milkyfrog.com/kuanggong",
+   "shot": "official/games/shots/kuanggong.webp"
+  },
+  {
+   "slug": "bignaiwa",
+   "name": "合成大奶蛙",
+   "author": "十二月的狼头",
+   "url": "https://yhsome.github.io/BigNaiWa/v1/",
+   "shot": "official/games/shots/bignaiwa.webp"
+  },
+  {
+   "slug": "shenpao",
+   "name": "奶蛙神跑",
+   "author": "网友作品",
+   "url": "https://naiwa.me",
+   "shot": "official/games/shots/shenpao.webp"
+  },
+  {
+   "slug": "fangpi",
+   "name": "奶蛙放屁",
+   "author": "二奶",
+   "url": "https://naiwa-fart.pages.dev/",
+   "shot": "official/games/shots/fangpi.webp"
+  },
+  {
+   "slug": "jump",
+   "name": "奶娃 Jump",
+   "author": "网友作品",
+   "url": "https://naiwai-jump.github.io/",
+   "shot": "official/games/shots/jump.webp"
+  }
+ ]
+}
