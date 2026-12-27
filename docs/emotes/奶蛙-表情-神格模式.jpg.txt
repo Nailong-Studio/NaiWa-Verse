@@ -1,0 +1,13 @@
+奶蛙 · 表情 · 神格模式
+
+「神格模式」：通体淡紫、双眼发光的奶蛙，像刚踏入神阶。
+
+分辨率：1001×1001
+格式：JPG
+文件大小：138768 字节
+来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙生活千姿百态/奶蛙-神格模式.jpg
+作者 / 投稿：@WencueCryforme
+许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+原始路径：dist/meme/奶蛙生活千姿百态/奶蛙-神格模式.jpg
+原始文件：JPG · 138768 字节 · SHA-256 97eece72020bf104fb44fabd5b0c42879d85bd73ea26856f1cebf97fb4f781db
+入库：NW-3-1739 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

@@ -1,0 +1,13 @@
+奶蛙 · 小奶蛙的奶思
+
+小奶蛙一脸认真地念叨「奶思」，像在琢磨什么歪主意。
+
+分辨率：630×564
+格式：JPG
+文件大小：15224 字节
+来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/小奶蛙的日常生活/小奶蛙的奶思.jpg
+作者 / 投稿：@WencueCryforme
+许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+原始路径：dist/meme/小奶蛙的日常生活/小奶蛙的奶思.jpg
+原始文件：JPG · 15224 字节 · SHA-256 b8301a9b189ae30d5e3cc203bdb9538aac11a9e2a5d38ba8816f85f3a3a0aec1
+入库：NW-3-1750 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

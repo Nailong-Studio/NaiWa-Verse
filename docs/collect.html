@@ -42,13 +42,13 @@
     <div class="eyebrow">OPEN COLLECTION · 全网搜集</div>
     <h1>全网搜来的每一张，<br><em>都登记在册</em></h1>
   </div>
-  <div class="side">贴吧、QQ 群、B 站、GitHub 仓库、海内外社交平台——这不是一座只收自己作品的馆。外部素材逐件登记来源、作者、授权与原始链接；作者不明，也照实写「佚名」。</div>
+  <div class="side">贴吧、QQ 群、B 站、GitHub 仓库、海内外社交平台——这不是一座只收自己作品的馆。2026.12 新增的 1666 件社区表情库投稿来自 <a href="https://github.com/lin-alg/NaiLoong" target="_blank" rel="noopener">lin-alg/NaiLoong</a>；外部素材逐件登记来源、作者、授权与原始链接。</div>
 </section>
 
 <div class="c-stats" id="cstats">
-  <div class="c-stat"><b id="cs-total">408</b><span>在册星体</span></div>
-  <div class="c-stat"><b id="cs-ext">79</b><span>外部搜集</span></div>
-  <div class="c-stat"><b id="cs-src">34</b><span>来源登记</span></div>
+  <div class="c-stat"><b id="cs-total">2112</b><span>在册星体</span></div>
+  <div class="c-stat"><b id="cs-ext">1783</b><span>外部搜集</span></div>
+  <div class="c-stat"><b id="cs-src">14</b><span>来源登记</span></div>
   <div class="c-stat"><b id="cs-cat">15</b><span>星座分类</span></div>
 </div>
 
@@ -62,7 +62,7 @@
   </div>
   <div class="ledger" id="ledger"></div>
   <div class="c-note">
-    <b>入库原则</b>　① 先写画面，再写来源：同名登记卡（.txt）记录标题、叙事、来源链接、版权与许可；② 外部素材必须标明作者与授权，MIT / CC BY 等许可逐条写清；③ 一图一档、像素级去重，重复投稿只留最早或质量最好的一件；④ 不收录令牌、密钥、个人隐私与无关图片；⑤ 官方角色权利归原权利人，本站只做民间二创记录。
+    <b>入库原则</b>　① 先写画面，再写来源：同名登记卡（.txt）记录标题、叙事、来源链接、版权与许可；② 外部素材必须标明作者与授权，MIT / CC BY 4.0 / 社区共有逐条写清；③ 一图一档、像素级去重，重复投稿只留最早或质量最好的一件；④ 不收录令牌、密钥、个人隐私与无关图片；⑤ 官方角色权利归原权利人，本站只做非商业民间二创记录，如权利人异议可联系下架。
   </div>
 </section>
 
@@ -95,6 +95,7 @@
   const isDerived=it=>String(it.source||'').startsWith('本仓库由');
   NV.load().then(m=>{
     const ext=m.items.filter(it=>!isSelf(it)&&!isDerived(it));
+    ext.sort((a,b)=>((b.source||"").indexOf("lin-alg/NaiLoong")>=0)-((a.source||"").indexOf("lin-alg/NaiLoong")>=0));
     const sources=[...new Set(ext.map(it=>it.source))];
     $('cs-total').textContent=m.total;
     $('cs-ext').textContent=ext.length;
@@ -120,7 +121,7 @@
     $('ledger').innerHTML=rows.join('');
 
     $('extNote').innerHTML=`共 <b style="color:var(--gold2);font-weight:400">${ext.length}</b> 件来自 ${sources.length} 个外部来源：${esc(sources.slice(0,4).map(s=>s.replace(/（.*?）/g,'')).join('、'))} 等。<br>全部逐件登记来源与授权，点开可看登记卡。`;
-    let extLimit=16;
+    let extLimit=24;
     function renderExt(){
       $('extGrid').innerHTML=ext.slice(0,extLimit).map(it=>{
         const kind=it.type==='image'?'':`<span class="kind">${NV.KIND[it.type]||''}</span>`;
@@ -129,7 +130,7 @@
       $('extMore').classList.toggle('hidden', ext.length<=extLimit);
       $('extMore').textContent=`展开全部外部星体 · 已显示 ${Math.min(extLimit,ext.length)} / ${ext.length}`;
     }
-    $('extMore').addEventListener('click',()=>{ extLimit+=32; renderExt(); if(NV.observeReveal) NV.observeReveal(document.getElementById('extGrid')); if(NV.drawStars) NV.drawStars(); });
+    $('extMore').addEventListener('click',()=>{ extLimit+=120; renderExt(); if(NV.observeReveal) NV.observeReveal(document.getElementById('extGrid')); if(NV.drawStars) NV.drawStars(); });
     renderExt();
     if(NV.observeReveal){ NV.observeReveal(document.getElementById('cstats')); NV.observeReveal(document.getElementById('ledger')); NV.observeReveal(document.getElementById('extGrid')); }
     if(NV.drawStars) NV.drawStars();

@@ -1,0 +1,13 @@
+奶蛙 · 奶蛙爆笑短片
+
+奶蛙爆笑合集短片：一连串大笑、捧腹与翻滚的动作剪成一支短片。
+
+分辨率：480×600
+格式：MP4
+文件大小：845065 字节
+来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/video/奶蛙爆笑合集/奶蛙爆笑.mp4
+作者 / 投稿：@WencueCryforme
+许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+原始路径：dist/video/奶蛙爆笑合集/奶蛙爆笑.mp4
+原始文件：MP4 · 845065 字节 · SHA-256 16da121cfe57edd040cb55931d76bf670caa95f25ab3414995d0d4b091e47135
+入库：NW-13-003 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

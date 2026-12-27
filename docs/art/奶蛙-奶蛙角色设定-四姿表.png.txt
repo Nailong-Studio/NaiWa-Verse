@@ -1,0 +1,13 @@
+奶蛙 · 奶蛙角色设定 · 四姿表
+
+四格角色参考：正面站立、托腮思考、侧望与捧腹大笑。
+
+分辨率：1024×1024
+格式：PNG
+文件大小：414674 字节
+来源：https://github.com/nit5607/naiwa-art-style/blob/main/resources/naiwa_character_sheet.png
+作者 / 投稿：@nit5607
+许可：MIT（仓库 LICENSE）。
+原始路径：resources/naiwa_character_sheet.png
+原始文件：PNG · 414674 字节 · SHA-256 4b2cb7c4224642753753093b52930ec0f2a9a711367bf244f97e968ec25e4787
+入库：NW-7-049 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

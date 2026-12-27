@@ -1,5 +1,29 @@
 # 素材来源与许可
 
+## 第七批 · 全网表情库（2026-12-27，1704 件）
+
+本轮按「全网奶蛙图片与表情包收集完整」扫描了 1772 件候选（lin-alg/NaiLoong 1684、WencueCryforme/NaiWa-Universe 60、nit5607/naiwa-art-style 28），最终新增 **1704 件**（1666 + 34 + 4）。全部外部素材逐件写入同名 `.txt` 登记卡，记录来源 URL、原始路径、原文件大小与 SHA-256、投稿人与许可。
+
+| 来源 | 许可 / 依据 | 收录数量 | 说明 |
+|---|---|---:|---|
+| [lin-alg/NaiLoong](https://github.com/lin-alg/NaiLoong)（[Musemantic](https://github.com/Musemantic/NaiLoong) 1657、[bwz2026](https://github.com/bwz2026/NaiLoong) 6、[linki2k](https://github.com/linki2k/NaiLoong) 3） | **社区共有**（见下方原文） | **1666**（1534 静态 + 132 GIF） | 该仓库 `data/naiwa/` 人工筛选表情库：1550 张静态 + 134 张动图经去重、去风险后收录 |
+| [WencueCryforme/NaiWa-Universe](https://github.com/WencueCryforme/NaiWa-Universe) | **MIT** | **34**（33 图/GIF + 1 短片） | 补录生活模式、双枪射手、川大拼好饭、奶蛋、对称生活等；短片 `奶蛙爆笑.mp4` 归入 `fan-videos/` |
+| [nit5607/naiwa-art-style](https://github.com/nit5607/naiwa-art-style) | **MIT** | **4** | 角色四姿设定表、正面 / 捧腹参考图、卢浮宫 24 名画拼贴海报，归入 `art/` |
+
+- **许可原文（lin-alg/NaiLoong README）**：「本仓库所引用的所有图片为社区共有，如需在商业项目中使用，需征得原作者的同意。本仓库自带的图片可随意使用，仅需注明来源。」入库条目逐件标注 `lin-alg/NaiLoong（@投稿人 投稿）`，本站为非商业民间档案馆。
+- **去重与淘汰**：字节级重复 37 件（lin 3、Wencue 10、nit 24）；画面近似重复 28 件（lin 与既有 dHash ≤4 的 13 件、Wencue 与既有近似 7 件、Wencue 与 lin 同帧/同图 8 件）；站标 favicon 2 件；含自缢 / 绳套暗示的图 2 件（不收录）。淘汰合计 69 件。
+- **格式与体积**：lin 批次 1534 张静态原片统一由 JPEG / PNG 转存为 **WebP（长边 ≤1600，质量 85）** 以控制仓库体积；132 张 GIF 保留原始字节。Wencue 33 件与 nit 4 件保留原始字节（2 件按文件真实格式修正扩展名）。原图可从登记卡里的 GitHub 链接回查。
+- **特殊说明**：Wencue 两段既有同人短片的原声可能包含第三方音乐/音效，权利未单独核实；新增短片 `奶蛙爆笑.mp4` 同样按原仓库 MIT 收录，如有权利人异议可下架。
+
+### 公开网页核对（未搬入）
+
+- [naiwa.meme](https://naiwa.meme/stickers/)：204 张表情的公开站。站方《授权说明》写明站内 381 件素材中仅 86 件为 MIT / CC BY 4.0，其余 295 件为自制或用户投稿（投稿仅授权本站展示，不构成开源许可）。因此只作为线索核对，未复制其站内自制 / 投稿图。
+- [memebako.com/nailong/naiwa](https://memebako.com/nailong/naiwa)：219 件聚合页，页面注明名画二创源自开源项目；作为核对参考，未另行批量复制。
+- AcFun 专栏「新版奶蛙表情包大全 137 张 GIF」与 App Store「奶蛙表情包」应用：前者为网盘分发、后者为专有应用，均未提供可再分发许可，不收录。
+- **权利声明**：2026-12-16 奶龙权利方通过律师声明表示，维权针对未经授权的商业化使用与推广，非网友个人娱乐性质的二创不在其列。本站为非商业民间档案馆，不主张任何第三方角色形象权利；如权利人认为内容不宜收录，可通过 Issue 联系下架。
+
+---
+
 ## 四号场馆彩绘雕像
 
 NaiwaPixel 为[像素奶蛙数字博物馆](https://naiwapixel.github.io/)的「四号场馆巡检」制作了这对 AI 生成的透明立绘，由项目方直接投稿。两张图均署名 NaiwaPixel，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 分发。

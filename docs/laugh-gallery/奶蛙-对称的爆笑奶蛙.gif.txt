@@ -1,0 +1,13 @@
+奶蛙 · 对称的爆笑奶蛙
+
+对称生活系列：两只镜像奶蛙一起捧腹大笑的循环动图。
+
+分辨率：240×240
+格式：GIF 动图（保留原始文件字节）
+文件大小：894286 字节
+来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙的对称生活/对称的爆笑奶蛙.jpg
+作者 / 投稿：@WencueCryforme
+许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+原始路径：dist/meme/奶蛙的对称生活/对称的爆笑奶蛙.jpg
+原始文件：GIF · 894286 字节 · SHA-256 3958c04892ac802dd2ffa82ad23815027017baae772dfaea1e692f697480e2f3
+入库：NW-2-026 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

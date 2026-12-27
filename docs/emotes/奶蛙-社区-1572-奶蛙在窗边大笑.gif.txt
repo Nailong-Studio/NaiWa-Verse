@@ -1,0 +1,13 @@
+奶蛙 · 奶蛙在窗边大笑
+
+社区表情库收录的「奶蛙在窗边大笑」：大笑 · 老少咸宜 · 日常。由 @Musemantic 投稿。
+
+分辨率：366×300
+格式：GIF 动图（保留原始文件字节）
+文件大小：1709075 字节
+来源：https://github.com/musemantic/NaiLoong/blob/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0024.gif
+作者 / 投稿：@Musemantic
+许可：lin-alg/NaiLoong 图片说明——本仓库所引用的所有图片为社区共有，如需在商业项目中使用，需征得原作者的同意；本仓库自带的图片可随意使用，仅需注明来源。本站为非商业民间档案馆，逐件署名；如权利人异议可下架。
+原始路径：assets/memes/naiwa_0024.gif
+原始文件：GIF · 1709075 字节 · SHA-256 21eaacb9f258e08dfb5c40a96ef030bad156d49ecd42fa328ab561e0b3c84e95
+入库：NW-3-1629 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

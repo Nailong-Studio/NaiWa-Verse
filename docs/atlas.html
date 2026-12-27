@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>星图 · 奶蛙宇宙 NAIWA VERSE</title>
-<meta name="description" content="奶蛙宇宙星图：十五个星座、408 件藏品。按星座浏览，或检索编号、标题、作者与出处。">
+<meta name="description" content="奶蛙宇宙星图：十五个星座、2112 件藏品。按星座浏览，或检索编号、标题、作者与出处。">
 <meta name="theme-color" content="#06050a">
 <link rel="canonical" href="https://naiwa-verse.pages.dev/atlas.html">
 <link rel="manifest" href="manifest.webmanifest">
@@ -40,7 +40,7 @@
 <div class="atlas-head">
   <div>
     <div class="eyebrow">STAR ATLAS · 星图</div>
-    <h1>十五个星座，<em>四百零八颗星</em></h1>
+    <h1>十五个星座，<em>2112 颗星</em></h1>
   </div>
   <div class="side">这是奶蛙宇宙的索引层：每一颗星是一份登记在册的素材。按星座浏览，或直接检索编号、标题、作者与出处。</div>
 </div>
@@ -50,7 +50,7 @@
   <div class="filters-r">
     <label class="atlas-search">
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg>
-      <input id="q" type="search" placeholder="搜索 408 颗星体：编号 / 标题 / 出处…" aria-label="搜索星体" autocomplete="off">
+      <input id="q" type="search" placeholder="搜索 2112 颗星体：编号 / 标题 / 出处…" aria-label="搜索星体" autocomplete="off">
     </label>
     <div class="viewtog" id="viewtog"><span data-view="orbit" class="on">星图视图</span><span data-view="grid">方格视图</span></div>
   </div>
@@ -59,7 +59,7 @@
 <div id="orbitView">
   <div class="skymap-wrap">
     <div class="map-tag">FIG. 01 · <b>全星图</b> / 15 CONSTELLATIONS</div>
-    <div class="map-corner">RA 00h — 24h<br><b>408 颗星体 · 2026.12 编目</b></div>
+    <div class="map-corner">RA 00h — 24h<br><b>2112 颗星体 · 2026.12 编目</b></div>
     <svg id="skymap" viewBox="0 0 1312 560" preserveAspectRatio="xMidYMid meet" role="img" aria-label="十五个星座的全星图"></svg>
   </div>
   <div class="map-hint">← 左右滑动查看全星图 →</div>
@@ -104,7 +104,7 @@
 
 <footer class="footer">
   <div class="f-brand">奶蛙宇宙<span>NAIWA VERSE</span></div>
-  <div class="f-note">星图视图 · 15 个星座 / 408 颗星体 · 编目持续更新，来源与授权逐条登记</div>
+  <div class="f-note">星图视图 · 15 个星座 / 2112 颗星体 · 编目持续更新，来源与授权逐条登记</div>
   <div class="f-links"><a href="atlas.html">星图</a><a href="history.html">前世今生</a><a href="collect.html">全网搜集</a><a href="atlas.html#search">检索</a><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a></div>
 </footer>
 
@@ -187,6 +187,7 @@
   ];
   function pickFive(n){
     if(n<=5) return Array.from({length:n},(_,i)=>i);
+    if(n>100) return [0,1,2,3,4];
     const idx=[0, Math.round((n-1)*.24), Math.round((n-1)*.5), Math.round((n-1)*.76), n-1];
     return [...new Set(idx)];
   }

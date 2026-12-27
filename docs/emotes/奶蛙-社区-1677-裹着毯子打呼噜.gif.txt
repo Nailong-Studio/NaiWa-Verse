@@ -1,0 +1,13 @@
+奶蛙 · 裹着毯子打呼噜
+
+社区表情库收录的「裹着毯子打呼噜」：轻松绷住 · 老少咸宜 · 日常。由 @Musemantic 投稿。
+
+分辨率：240×240
+格式：GIF 动图（保留原始文件字节）
+文件大小：291421 字节
+来源：https://github.com/musemantic/NaiLoong/blob/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1606.gif
+作者 / 投稿：@Musemantic
+许可：lin-alg/NaiLoong 图片说明——本仓库所引用的所有图片为社区共有，如需在商业项目中使用，需征得原作者的同意；本仓库自带的图片可随意使用，仅需注明来源。本站为非商业民间档案馆，逐件署名；如权利人异议可下架。
+原始路径：assets/memes/naiwa_1606.gif
+原始文件：GIF · 291421 字节 · SHA-256 bad62ce93c1cf65dd45fc759fec3b60aa44809b49cd9d652155830e5c9f25de3
+入库：NW-3-1731 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

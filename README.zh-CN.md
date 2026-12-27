@@ -1,6 +1,6 @@
 # 奶蛙宇宙 · NAIWA VERSE
 
-**从一次 AI 误读开始的非官方档案馆：408 件藏品、15 个星座、前世今生与全网搜集素材。**
+**从一次 AI 误读开始的非官方档案馆：2112 件藏品、15 个星座、前世今生与全网搜集素材。**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
 [![Mirror](https://img.shields.io/badge/mirror-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nailong-studio.github.io/NaiWa-Verse/)
@@ -33,7 +33,7 @@
 
 ## 素材总清单
 
-- **唯一事实源**：`docs/assets.json`（408 件 · 15 个星座 · 每件含编号、标题、叙事、文件、缩略图、预览图、来源、授权、同名登记卡）
+- **唯一事实源**：`docs/assets.json`（2112 件 · 15 个星座 · 每件含编号、标题、叙事、文件、缩略图、预览图、来源、授权、同名登记卡）
 - **原图**：`docs/<星座目录>/`（与同名 `.txt` 登记卡一起）
 - **缩略图**：`docs/thumbs/`（最大 480px）
 - **预览图**：`docs/preview/`（最大 1600px，WebP）
@@ -48,7 +48,7 @@
 ├── docs/                 ← 直接发布的静态站（Cloudflare Pages / GitHub Pages 都指向这里）
 │   ├── index.html  atlas.html  work.html  history.html  collect.html  404.html
 │   ├── nv.css  nv.js  stars.js
-│   ├── assets.json       ← 408 件总清单（唯一事实源）
+│   ├── assets.json       ← 2112 件总清单（唯一事实源）
 │   ├── preview/ thumbs/  ← 网页预览图与缩略图
 │   ├── classic/ art/ emotes/ poses/ poses-wall/ pet/ hd/ 4k/ mobile/
 │   ├── frames/ videos/ fan-videos/ audio/ assets/ laugh-gallery/   ← 原图 + 同名 .txt 登记卡
@@ -63,7 +63,7 @@
 
 ```bash
 python3 scripts/check_site.py
-# → 清单 408 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
+# → 清单 2112 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
 # 本地预览
 python3 -m http.server 8765 --directory docs
 ```

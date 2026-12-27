@@ -1,0 +1,13 @@
+奶蛙 · 我和蛙友的默契程度belike
+
+社区表情库收录的「我和蛙友的默契程度belike」：轻松绷住 · 朋友整活 · 下里巴人。由 @Musemantic 投稿。
+
+分辨率：240×317
+格式：GIF 动图（保留原始文件字节）
+文件大小：2224160 字节
+来源：https://github.com/musemantic/NaiLoong/blob/a7b1122cbccbb16e5f47e3f49742cad3d59bd161/assets/memes/naiwa_0192.gif
+作者 / 投稿：@Musemantic
+许可：lin-alg/NaiLoong 图片说明——本仓库所引用的所有图片为社区共有，如需在商业项目中使用，需征得原作者的同意；本仓库自带的图片可随意使用，仅需注明来源。本站为非商业民间档案馆，逐件署名；如权利人异议可下架。
+原始路径：assets/memes/naiwa_0192.gif
+原始文件：GIF · 2224160 字节 · SHA-256 3900d4ebb7778a1b89ddba97d5dfdb4310c60e3ea92ead3200677b0a0a1985b2
+入库：NW-3-1671 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次

@@ -1,0 +1,13 @@
+奶蛙 · 奶拉斯兄弟宣誓
+
+社区表情库收录的「奶拉斯兄弟宣誓」：大笑 · 老少咸宜 · 阳春白雪。由 @Musemantic 投稿。
+
+分辨率：1163×912
+格式：WEBP（由 JPG 原片转存，长边≤1600，质量 85，以控制仓库体积）
+文件大小：102566 字节
+来源：https://github.com/musemantic/NaiLoong/blob/7f4b87fbb04b7cb8494b626f51a0808754dcf38e/assets/memes/naiwa_0093.jpg
+作者 / 投稿：@Musemantic
+许可：lin-alg/NaiLoong 图片说明——本仓库所引用的所有图片为社区共有，如需在商业项目中使用，需征得原作者的同意；本仓库自带的图片可随意使用，仅需注明来源。本站为非商业民间档案馆，逐件署名；如权利人异议可下架。
+原始路径：assets/memes/naiwa_0093.jpg
+原始文件：JPG · 150633 字节 · SHA-256 543fd1afb5b6ce24faed7309e9cab4e5b46cbd95c0b1dbacc6708ed2b02aa10e
+入库：NW-3-110 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
