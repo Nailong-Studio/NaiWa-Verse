@@ -379,6 +379,7 @@
     <button type="button" class="fam-gbtn" data-group="zodiac">十二生肖 <b id="cnt-zodiac">6</b></button>
     <button type="button" class="fam-gbtn" data-group="fan">高校 / 社群 <b id="cnt-fan">2</b></button>
     <button type="button" class="fam-gbtn fam-reset" id="famReset">重置布局 ↺</button>
+    <button type="button" class="fam-gbtn fam-reset" id="famRandom">随机看一位 ✦</button>
   </div>
   <div class="graph-layout">
     <div class="graph-box" id="graphBox">
@@ -808,6 +809,8 @@ const searchEl = document.getElementById('famSearch');
 searchEl.addEventListener('input', () => { query = searchEl.value.trim(); renderCards(); if (!motionOn()) drawGraph(); });
 document.querySelectorAll('.fam-gbtn[data-group]').forEach(b => b.addEventListener('click', () => { filterGroup = b.dataset.group; document.querySelectorAll('.fam-gbtn[data-group]').forEach(x => x.classList.toggle('on', x === b)); renderCards(); if (!motionOn()) drawGraph(); }));
 document.getElementById('famReset').addEventListener('click', () => { initLayout(); for (let i = 0; i < 240; i++) stepPhysics(1 / 60); if (!motionOn()) drawGraph(); });
+const famRandom = document.getElementById('famRandom');
+if(famRandom) famRandom.addEventListener('click', () => { const list = nodes.filter(isVisible).filter(isMatch); if(!list.length) return; const pick = list[Math.floor(Math.random() * list.length)]; selectNode(pick.id, { scroll: false }); });
 function renderCards() {
   const grid = document.getElementById('memberGrid');
   const list = nodes.filter(isVisible).filter(isMatch);
@@ -817,7 +820,15 @@ function renderCards() {
 }
 // init after layout
 renderCards(); renderPanel(byId.get('naiwa'));
-requestAnimationFrame(() => { resizeGraph(); if (!nodes[0].x) initLayout(); for (let i = 0; i < 260; i++) stepPhysics(1 / 60); drawGraph(); renderCards(); renderPanel(byId.get('naiwa')); if (motionOn()) startGraph(); });
+const initChar = (NV.qs().get('char') || '').trim();
+requestAnimationFrame(() => {
+  resizeGraph(); if (!nodes[0].x) initLayout(); for (let i = 0; i < 260; i++) stepPhysics(1 / 60); drawGraph(); renderCards(); renderPanel(byId.get('naiwa'));
+  if (motionOn()) startGraph();
+  if (initChar && byId.has(initChar)) {
+    selectNode(initChar, { scroll: false });
+    setTimeout(() => { const g = document.getElementById('graph'); if (g) g.scrollIntoView({ behavior: 'auto', block: 'start' }); }, 140);
+  }
+});
 </script>
 </body>
 </html>

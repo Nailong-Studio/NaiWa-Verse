@@ -59,6 +59,17 @@
   </div>
 </div>
 
+<div class="atlas-hot" id="atlasHot">
+  <span class="ah-label">热门检索</span>
+  <button type="button" data-q="大笑">奶蛙大笑</button>
+  <button type="button" data-q="奶蛋">奶蛋</button>
+  <button type="button" data-q="4K">4K 大图</button>
+  <button type="button" data-type="gif">动态图</button>
+  <button type="button" data-q="奶校徽">奶校徽</button>
+  <button type="button" data-q="圣诞">圣诞</button>
+  <button type="button" class="ah-random" id="randomStar">随机看一颗 ✦</button>
+</div>
+
 <div id="orbitView">
   <div class="skymap-wrap">
     <div class="map-tag">FIG. 01 · <b>全星图</b> / 15 CONSTELLATIONS</div>
@@ -120,11 +131,13 @@
   const esc=NV.esc, enc=NV.enc;
   const $=id=>document.getElementById(id);
   const qs=NV.qs();
+  const initQ=(qs.get('q')||'').trim();
+  const initType=(['all','image','gif','video','audio'].indexOf(qs.get('type')||'')>=0 ? qs.get('type') : 'all');
   const state={
     zone: qs.get('zone') || 'classic',
-    type: 'all',
-    q: (qs.get('q')||'').trim(),
-    view: (qs.get('q')||'').trim() ? 'grid' : 'orbit',
+    type: initType,
+    q: initQ,
+    view: (initQ || initType!=='all') ? 'grid' : 'orbit',
     recordLimit: 12,
     gridLimit: 24
   };
@@ -243,7 +256,7 @@
     return M.items.filter(it=>{
       if(state.type!=='all' && it.type!==state.type) return false;
       if(!q) return true;
-      return [it.no,it.title,it.character,it.categoryName,it.narrative,it.source,it.license,it.categoryEn].some(s=>String(s||'').toLowerCase().includes(q));
+      return [it.no,it.title,it.character,it.categoryName,it.narrative,it.source,it.license,it.categoryEn,KIND[it.type]||it.type].some(s=>String(s||'').toLowerCase().includes(q));
     });
   }
   function renderGrid(){
@@ -266,8 +279,13 @@
   }
   function pushUrl(){
     const p=new URLSearchParams();
-    if(state.view==='grid' && state.q) p.set('q',state.q);
-    else if(state.view==='orbit') p.set('zone',state.zone);
+    if(state.view==='grid' && (state.q || state.type!=='all')){
+      if(state.q) p.set('q',state.q);
+      if(state.type!=='all') p.set('type',state.type);
+    } else if(state.view==='orbit'){
+      p.set('zone',state.zone);
+      if(state.type!=='all') p.set('type',state.type);
+    }
     const u=location.pathname + (p.toString()? '?'+p.toString():'') + (location.hash==='#search'?'#search':'');
     history.replaceState(null,'',u);
   }
@@ -304,8 +322,24 @@
       .map(([t,n,c])=>`<button class="chip${t==='all'?' on':''}" data-type="${t}">${n} <b>${c}</b></button>`).join('');
     document.querySelectorAll('#chips .chip').forEach(ch=>ch.addEventListener('click',()=>{
       state.type=ch.dataset.type; state.recordLimit=12; state.gridLimit=24;
-      if(state.view==='orbit' && state.type!=='all') renderRecords(); else render();
+      if(state.view==='orbit' && state.type!=='all'){ renderRecords(); pushUrl(); } else { render(); pushUrl(); }
     }));
+    // 热门检索 & 随机一颗
+    const hot=document.getElementById('atlasHot');
+    if(hot){
+      hot.querySelectorAll('button[data-q]').forEach(b=>b.addEventListener('click',()=>{
+        state.q=b.dataset.q; state.type='all'; state.view='grid'; state.gridLimit=24; $('q').value=state.q;
+        render(); pushUrl();
+        const gv=document.getElementById('gridView'); if(gv) gv.scrollIntoView({behavior:NV.motion?'smooth':'auto', block:'start'});
+      }));
+      hot.querySelectorAll('button[data-type]').forEach(b=>b.addEventListener('click',()=>{
+        state.type=b.dataset.type; state.q=''; state.view='grid'; state.gridLimit=24; $('q').value='';
+        render(); pushUrl();
+        const gv=document.getElementById('gridView'); if(gv) gv.scrollIntoView({behavior:NV.motion?'smooth':'auto', block:'start'});
+      }));
+      const rb=document.getElementById('randomStar');
+      if(rb) rb.addEventListener('click',()=>{ const pool=M.items.filter(it=>state.type==='all'||it.type===state.type); if(pool.length){ location.href=NV.workUrl(pool[Math.floor(Math.random()*pool.length)]); } });
+    }
     // view toggle
     document.querySelectorAll('#viewtog span').forEach(sp=>sp.addEventListener('click',()=>{
       state.view=sp.dataset.view; state.gridLimit=24; state.recordLimit=12;

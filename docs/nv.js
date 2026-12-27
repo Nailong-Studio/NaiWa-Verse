@@ -167,6 +167,151 @@
       });
     }
   }
+  /* ---------- v1.9 全站快速搜索面板（⌘K / Ctrl+K / 顶栏与手机搜索按钮） ---------- */
+  const PAL_PAGES = [
+    {g:'首', t:'奶蛙首页', s:'星门 · 狂笑原片 · 奶氏家族跑马灯', u:'index.html', k:'首页 星门 奶蛙狂笑 官网原片 搜索'},
+    {g:'图', t:'星图 · 2189 颗星', s:'十五星座全星图与全站检索', u:'atlas.html', k:'星图 星座 素材 检索 2189 全部'},
+    {g:'家', t:'奶家人 · 37 位', s:'关系图谱 · 官网展厅 · 原创 BGM', u:'family.html', k:'奶家人 家族 图谱 关系 角色 官网 展厅 BGM'},
+    {g:'游', t:'奶蛙游戏 76 款', s:'官网小游戏封面墙 + 3D 封面环 + 6 张实拍', u:'family.html#games-wall', k:'游戏 小游戏 农场 矿工 滑雪 合成 神跑 76 3D 环'},
+    {g:'史', t:'前世今生', s:'2020 奶龙前史 → 2024.10 误读 → 2026 奶家人', u:'history.html', k:'历史 前世今生 奶龙 时间线 编年 律师声明'},
+    {g:'索', t:'全网搜集', s:'来源账本 · 每一件外部素材的出处', u:'collect.html', k:'搜集 来源 账本 收录 投稿 外部'},
+    {g:'链', t:'外链总账', s:'63 条站外链接 · B 站 / 抖音 / 图库 / 手工', u:'links.html', k:'外链 链接 B站 抖音 小红书 手工 动画 图库'},
+    {g:'官', t:'奶蛙官网 ↗', s:'milkyfrog.com', u:'https://milkyfrog.com/', ext:true, k:'官网 官方 milkyfrog 奶蛙 原片'}
+  ];
+  const PAL_HOT = ['大笑','奶蛋','4K','圣诞','奶校徽','手工'];
+  let palData = null, palPromise = null, palOpen = false, palQuery = '', palActive = 0, palItems = [];
+  function palLoadData(){
+    if(palData) return Promise.resolve(palData);
+    if(palPromise) return palPromise;
+    palPromise = Promise.all([
+      fetch('assets.json').then(function(r){ return r.json(); }).catch(function(){ return null; }),
+      fetch('family.json').then(function(r){ return r.json(); }).catch(function(){ return null; }),
+      fetch('links.json').then(function(r){ return r.json(); }).catch(function(){ return null; })
+    ]).then(function(a){ palData={assets:a[0], family:a[1], links:a[2]}; return palData; }).catch(function(){ palPromise=null; return null; });
+    return palPromise;
+  }
+  function palDom(){
+    let el=document.getElementById('nvPal');
+    if(el) return el;
+    el=document.createElement('div'); el.id='nvPal'; el.className='nv-pal'; el.hidden=true;
+    el.innerHTML='<div class="nv-pal-bg" data-pal-close></div><div class="nv-pal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="nv-pal-in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="nvPalInput" type="search" inputmode="search" placeholder="搜 2189 件星体、37 位奶家人、63 条外链…" autocomplete="off" spellcheck="false" aria-label="全站搜索"><kbd>Esc</kbd></div><div class="nv-pal-res" id="nvPalRes"></div><div class="nv-pal-foot"><span class="nv-pal-brand"><img src="official/mf-logo.webp" alt="">奶蛙宇宙 · 全站快速搜索</span><span>↑↓ 选择 · ↵ 打开 · Esc 关闭</span></div></div>';
+    document.body.appendChild(el);
+    const input=el.querySelector('#nvPalInput');
+    input.addEventListener('input', function(){ palQuery=input.value.trim(); palActive=0; palRender(); });
+    el.addEventListener('click', function(e){ if(e.target.closest('[data-pal-close]')) NV.closePalette(); });
+    el.addEventListener('keydown', function(e){
+      if(e.isComposing) return;
+      if(e.key==='ArrowDown' || e.key==='ArrowUp'){
+        e.preventDefault();
+        if(!palItems.length) return;
+        palActive=(palActive + (e.key==='ArrowDown' ? 1 : -1) + palItems.length) % palItems.length;
+        palHighlight(true);
+      } else if(e.key==='Enter'){
+        if(palItems[palActive]){ e.preventDefault(); palItems[palActive].click(); }
+      } else if(e.key==='Escape'){ e.preventDefault(); NV.closePalette(); }
+    });
+    return el;
+  }
+  function palHighlight(scroll){
+    const items=[...document.querySelectorAll('#nvPal .nv-pal-item')];
+    items.forEach(function(it,i){ it.classList.toggle('on', i===palActive); });
+    if(scroll && items[palActive]) items[palActive].scrollIntoView({block:'nearest'});
+  }
+  function palBind(){
+    const el=document.getElementById('nvPal'); if(!el) return;
+    palItems=[...el.querySelectorAll('.nv-pal-item')]; palActive=0;
+    palItems.forEach(function(it,i){
+      it.addEventListener('mousemove', function(){ if(palActive!==i){ palActive=i; palHighlight(false); } });
+      it.addEventListener('click', function(){ setTimeout(function(){ NV.closePalette(); }, 40); });
+    });
+    el.querySelectorAll('.nv-pal-hot button').forEach(function(b){
+      b.addEventListener('click', function(){ const inp=el.querySelector('#nvPalInput'); inp.value=b.dataset.hot; palQuery=b.dataset.hot; palActive=0; palRender(); inp.focus(); });
+    });
+    palHighlight(false);
+  }
+  function palRender(){
+    const el=document.getElementById('nvPal'); if(!el) return;
+    const res=el.querySelector('#nvPalRes');
+    const q=palQuery, ql=q.toLowerCase(), tokens=ql.split(/\s+/).filter(Boolean);
+    let html='';
+    if(!tokens.length){
+      html+='<div class="nv-pal-sec"><span>快速跳转</span><span>QUICK JUMP</span></div>';
+      html+=PAL_PAGES.map(function(p){ return '<a class="nv-pal-item" href="'+p.u+'"'+(p.ext?' target="_blank" rel="noopener"':'')+'><span class="nv-pal-ico">'+p.g+'</span><span class="nv-pal-tx"><b>'+NV.esc(p.t)+'</b><small>'+NV.esc(p.s)+'</small></span><span class="nv-pal-arr">'+(p.ext?'↗':'↵')+'</span></a>'; }).join('');
+      html+='<div class="nv-pal-sec" style="margin-top:6px"><span>试试搜</span><span>POPULAR</span></div><div class="nv-pal-hot">'+PAL_HOT.map(function(h){ return '<button type="button" data-hot="'+NV.esc(h)+'">'+NV.esc(h)+'</button>'; }).join('')+'</div>';
+      res.innerHTML=html; palBind(); return;
+    }
+    if(!palData){
+      res.innerHTML='<div class="nv-pal-loading">正在翻星图，马上就好…</div>';
+      palLoadData().then(function(){ if(palOpen && palQuery===q) palRender(); });
+      return;
+    }
+    const pages=PAL_PAGES.filter(function(p){ const hay=(p.t+' '+p.s+' '+p.k).toLowerCase(); return tokens.every(function(t){ return hay.indexOf(t)>=0; }); });
+    if(pages.length){
+      html+='<div class="nv-pal-sec"><span>页面</span><span>PAGES</span></div>'+pages.map(function(p){ return '<a class="nv-pal-item" href="'+p.u+'"'+(p.ext?' target="_blank" rel="noopener"':'')+'><span class="nv-pal-ico">'+p.g+'</span><span class="nv-pal-tx"><b>'+NV.esc(p.t)+'</b><small>'+NV.esc(p.s)+'</small></span><span class="nv-pal-arr">'+(p.ext?'↗':'↵')+'</span></a>'; }).join('');
+    }
+    if(palData.family && palData.family.nodes){
+      const fam=palData.family.nodes.filter(function(n){
+        const hay=(n.name+' '+n.en+' '+(n.aliases||[]).join(' ')+' '+n.tagline+' '+n.desc+' '+(n.traits||[]).join(' ')).toLowerCase();
+        return tokens.every(function(t){ return hay.indexOf(t)>=0; });
+      }).slice(0,4);
+      if(fam.length){
+        html+='<div class="nv-pal-sec" style="margin-top:6px"><span>奶家人</span><span>NAIWA FAMILY</span></div>'+fam.map(function(n){ return '<a class="nv-pal-item" href="family.html?char='+encodeURIComponent(n.id)+'#graph"><img src="'+NV.enc(n.avatar)+'" alt="" loading="lazy"><span class="nv-pal-tx"><b>'+NV.esc(n.name)+'</b><small>'+NV.esc(n.tagline)+(n.en?' · '+NV.esc(n.en):'')+'</small></span><span class="nv-pal-arr">↵</span></a>'; }).join('');
+      }
+    }
+    if(palData.assets && palData.assets.items){
+      const stars=[];
+      palData.assets.items.forEach(function(it){
+        const kind=KIND[it.type]||it.type||'';
+        const hay=(it.no+' '+it.title+' '+it.character+' '+it.categoryName+' '+it.categoryEn+' '+it.narrative+' '+it.source+' '+it.license+' '+kind).toLowerCase();
+        if(!tokens.every(function(t){ return hay.indexOf(t)>=0; })) return;
+        let sc=0;
+        tokens.forEach(function(t){
+          const tt=String(it.title).toLowerCase(), ch=String(it.character).toLowerCase(), ct=String(it.categoryName).toLowerCase();
+          if(tt===t) sc+=90; else if(tt.indexOf(t)===0) sc+=30;
+          if(tt.indexOf(t)>=0) sc+=40;
+          if(String(it.no).toLowerCase().indexOf(t)>=0) sc+=30;
+          if(ch===t) sc+=46; else if(ch.indexOf(t)>=0) sc+=18;
+          if(ct===t) sc+=34; else if(ct.indexOf(t)>=0) sc+=14;
+          if(String(it.narrative).toLowerCase().indexOf(t)>=0) sc+=6;
+        });
+        stars.push({it:it, sc:sc});
+      });
+      stars.sort(function(a,b){ return b.sc-a.sc || String(a.it.no).localeCompare(String(b.it.no)); });
+      if(stars.length){
+        html+='<div class="nv-pal-sec"><span>星体</span><span><b>'+stars.length+'</b> 颗匹配</span></div>';
+        html+=stars.slice(0,8).map(function(x){ const it=x.it; return '<a class="nv-pal-item" href="'+NV.workUrl(it)+'"><img src="'+NV.thumbOf(it)+'" alt="" loading="lazy"><span class="nv-pal-tx"><b>'+NV.esc(it.title)+'</b><small>'+NV.esc(it.no)+' · '+NV.esc(it.categoryName)+' · '+NV.esc(KIND[it.type]||it.type)+'</small></span><span class="nv-pal-arr">↵</span></a>'; }).join('');
+        if(stars.length>8) html+='<a class="nv-pal-more" href="atlas.html?q='+encodeURIComponent(q)+'">在星图查看全部 '+stars.length+' 颗 →</a>';
+      }
+    }
+    if(palData.links && palData.links.sections){
+      const rows=[];
+      palData.links.sections.forEach(function(sec){ (sec.items||[]).forEach(function(it){
+        const hay=(it.title+' '+(it.author||'')+' '+(it.platform||'')+' '+(it.note||'')+' '+(it.date||'')+' '+sec.name).toLowerCase();
+        if(tokens.every(function(t){ return hay.indexOf(t)>=0; })) rows.push(it);
+      }); });
+      if(rows.length){
+        html+='<div class="nv-pal-sec" style="margin-top:6px"><span>站外链接</span><span>EXTERNAL LINKS</span></div>'+rows.slice(0,5).map(function(it){ return '<a class="nv-pal-item" href="'+NV.esc(it.url)+'" target="_blank" rel="noopener"><span class="nv-pal-ico">'+NV.esc(String(it.platform||'链').slice(0,1))+'</span><span class="nv-pal-tx"><b>'+NV.esc(it.title)+'</b><small>'+NV.esc(it.platform||'')+(it.author?' · '+NV.esc(it.author):'')+(it.date?' · '+NV.esc(it.date):'')+'</small></span><span class="nv-pal-arr">↗</span></a>'; }).join('');
+      }
+    }
+    if(!html){
+      html='<div class="nv-pal-empty">没找到「'+NV.esc(q)+'」相关的星体、奶家人或外链。<br>换个词试试，或者把整页检索交给星图 → <a href="atlas.html?q='+encodeURIComponent(q)+'">在星图搜索「'+NV.esc(q)+'」</a></div><div class="nv-pal-hot" style="justify-content:center">'+PAL_HOT.map(function(h){ return '<button type="button" data-hot="'+NV.esc(h)+'">'+NV.esc(h)+'</button>'; }).join('')+'</div>';
+    }
+    res.innerHTML=html; palBind();
+  }
+  NV.openPalette=function(){
+    const el=palDom();
+    palOpen=true; el.hidden=false; document.documentElement.classList.add('nv-pal-open');
+    palQuery=''; palActive=0;
+    const inp=el.querySelector('#nvPalInput'); inp.value='';
+    palRender();
+    setTimeout(function(){ try{ inp.focus(); }catch(e){} }, 30);
+    palLoadData().then(function(){ if(palOpen && palQuery) palRender(); });
+  };
+  NV.closePalette=function(){
+    const el=document.getElementById('nvPal'); if(!el) return;
+    el.hidden=true; palOpen=false; document.documentElement.classList.remove('nv-pal-open');
+  };
+
   document.addEventListener('DOMContentLoaded', function(){
     document.documentElement.classList.add('rv');
     injectChrome();
@@ -179,17 +324,41 @@
     }
     NV.observeReveal(document);
     initParallax();
-    // ⌘K / Ctrl+K 聚焦搜索；Esc 失焦
+    // ⌘K / Ctrl+K 全站快速搜索面板；Esc 关闭
     document.addEventListener('keydown', function(e){
-      if((e.metaKey || e.ctrlKey) && String(e.key).toLowerCase() === 'k'){
-        const inp = document.querySelector('input[type="search"]');
-        if(inp){ e.preventDefault(); inp.scrollIntoView({block:'center', behavior:NV.motion ? 'smooth' : 'auto'}); inp.focus(); inp.select(); }
-      } else if(e.key === 'Escape'){
-        const a = document.activeElement;
-        if(a && a.matches && a.matches('input[type="search"]')) a.blur();
-      }
+      const k=String(e.key).toLowerCase();
+      if((e.metaKey || e.ctrlKey) && k === 'k'){ e.preventDefault(); if(palOpen) NV.closePalette(); else NV.openPalette(); return; }
+      if(palOpen && e.key === 'Escape'){ e.preventDefault(); NV.closePalette(); }
     });
-    document.querySelectorAll('.searchbar kbd').forEach(function(k){ k.style.cursor='pointer'; k.title='按 ⌘K / Ctrl+K 聚焦搜索'; k.addEventListener('click', function(){ const inp=this.closest('.searchbar') && this.closest('.searchbar').querySelector('input[type="search"]'); if(inp){ inp.focus(); inp.select(); } }); });
+    document.addEventListener('click', function(e){
+      const a=e.target.closest && e.target.closest('.top-search');
+      if(a && !a.classList.contains('nv-top-link')){ e.preventDefault(); NV.openPalette(); }
+    });
+    document.querySelectorAll('.searchbar kbd').forEach(function(k){ k.style.cursor='pointer'; k.title='打开全站快速搜索（⌘K / Ctrl+K）'; k.addEventListener('click', function(e){ e.preventDefault(); NV.openPalette(); }); });
+    // 移动端顶栏搜索按钮（所有页面，≤860px 显示）
+    document.querySelectorAll('.top-right').forEach(function(r){
+      if(r.querySelector('.nv-mob-search')) return;
+      const b=document.createElement('button'); b.type='button'; b.className='nv-mob-search'; b.setAttribute('aria-label','全站搜索'); b.title='全站搜索';
+      b.innerHTML='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg>';
+      b.addEventListener('click', function(){ NV.openPalette(); });
+      const menu=r.querySelector('.nv-menu, #nvMenu, .menu-btn, button');
+      if(menu) r.insertBefore(b, menu); else r.appendChild(b);
+    });
+    // 全站阅读进度条
+    if(!document.getElementById('nvProgress')){
+      const pr=document.createElement('div'); pr.id='nvProgress'; pr.className='nv-progress'; pr.setAttribute('aria-hidden','true'); document.body.appendChild(pr);
+      let rafP=0;
+      const upd=function(){
+        rafP=0;
+        const de=document.documentElement, max=de.scrollHeight-window.innerHeight;
+        if(max<160){ pr.classList.remove('on'); return; }
+        const y=window.scrollY || de.scrollTop || 0;
+        pr.classList.add('on'); pr.style.width=Math.max(0,Math.min(100, y/max*100)).toFixed(2)+'%';
+      };
+      window.addEventListener('scroll', function(){ if(!rafP) rafP=requestAnimationFrame(upd); }, {passive:true});
+      window.addEventListener('resize', upd, {passive:true});
+      upd();
+    }
   });
   window.addEventListener('load', function(){
     setTimeout(function(){

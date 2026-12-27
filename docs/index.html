@@ -100,7 +100,7 @@
 .fs-side a{color:#ffd83d}
 .fs-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
 .fs-track{display:flex;width:max-content;animation:fsMarquee 38s linear infinite;will-change:transform}
-.fs-marquee:hover .fs-track{animation-play-state:paused}
+.fs-marquee:hover .fs-track,.fs-marquee:focus-within .fs-track{animation-play-state:paused}
 @keyframes fsMarquee{to{transform:translateX(-50%)}}
 .fs-half{display:flex;gap:16px;padding-right:16px;flex:none}
 .fs-item{display:flex;flex-direction:column;align-items:center;gap:6px;width:78px;text-decoration:none;flex:none}
@@ -269,7 +269,7 @@
       <div class="eyebrow">NAIWA FAMILY · 奶家人关系图谱</div>
       <h2 style="margin-top:16px">37 位奶家人，<br>围成一张会动的星图</h2>
     </div>
-    <div class="side">奶龙、奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼、十二生肖与奶科生物——39 条关系用弹簧与斥力实时计算，可拖拽、可点击；右侧循环的是奶蛙官网的狂笑原片，还能换片、开 BGM、看 76 款奶蛙游戏。<br><a class="more" style="display:inline-block;margin-top:12px" href="family.html">打开奶家人图谱 <span>→</span></a></div>
+    <div class="side">奶龙、奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼、十二生肖与奶科生物——39 条关系用弹簧与斥力实时计算，可拖拽、可点击；首屏和奶家人页循环的是奶蛙官网狂笑原片，还能换片、开原创星海 BGM、看 76 款奶蛙游戏。点下面任意头像，直接去图谱里找到那位奶家人。<br><a class="more" style="display:inline-block;margin-top:12px" href="family.html">打开奶家人图谱 <span>→</span></a></div>
   </div>
   <div class="fam-teaser">
     <a class="fam-teaser-visual" href="family.html" aria-label="奶氏家族与奶蛙游戏">
@@ -360,7 +360,7 @@ fetch('family.json').then(r=>r.json()).then(f=>{
   const row=document.getElementById('famTeaserAvatars'); if(!row) return;
   const picks=['naiwa','nailong','naidan','naishu','naigou','naiji','naimao','naiyu'];
   const by=Object.fromEntries(f.nodes.map(n=>[n.id,n]));
-  row.innerHTML=picks.map(id=>by[id]?`<a href="family.html" aria-label="${NV.esc(by[id].name)}"><img src="${NV.enc(by[id].avatar)}" alt="${NV.esc(by[id].name)}" loading="lazy"></a>`:'').join('');
+  row.innerHTML=picks.map(id=>by[id]?`<a href="family.html?char=${id}#graph" aria-label="${NV.esc(by[id].name)}"><img src="${NV.enc(by[id].avatar)}" alt="${NV.esc(by[id].name)}" loading="lazy"></a>`:'').join('');
 }).catch(()=>{});
 </script>
 <script>
@@ -370,7 +370,7 @@ fetch('family.json').then(r=>r.json()).then(f=>{
   fetch('family.json').then(r=>r.json()).then(f=>{
     const track=document.getElementById('fsTrack'); if(!track) return;
     const by=Object.fromEntries(f.nodes.map(n=>[n.id,n]));
-    const half=O.filter(id=>by[id]).map(id=>`<a class="fs-item" href="family.html" aria-label="${NV.esc(by[id].name)}"><img src="${NV.enc(by[id].avatar)}" alt="${NV.esc(by[id].name)}" loading="lazy"><b>${NV.esc(by[id].name)}</b></a>`).join('');
+    const half=O.filter(id=>by[id]).map(id=>`<a class="fs-item" href="family.html?char=${id}#graph" aria-label="${NV.esc(by[id].name)}"><img src="${NV.enc(by[id].avatar)}" alt="${NV.esc(by[id].name)}" loading="lazy"><b>${NV.esc(by[id].name)}</b></a>`).join('');
     track.innerHTML=`<div class="fs-half">${half}</div><div class="fs-half" aria-hidden="true">${half}</div>`;
   }).catch(()=>{});
 })();

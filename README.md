@@ -31,7 +31,7 @@ Seven pages ship in `docs/`:
 | Open Collection | `docs/collect.html` | Source ledger: every external source, author, licence and count, plus external stars |
 | External Link Ledger | `docs/links.html` | 63 off-site links: Bilibili films, fan animation, clay/craft UP creators, Douyin / Xiaohongshu shares, GIF & meme archives — links only |
 
-Fully static, zero build step, zero external CDN dependencies; self-hosted woff2 font subsets. Site-wide 3D perspective starfield, pointer-driven 3D card tilt and scroll reveals; the homepage hero loops the official Milky Frog laugh video, highlights “奶蛙” in frog yellow, every page header and favicon/PWA icon uses the official Milky Frog face, and the homepage adds a 12-game cover wall plus ⌘K/Ctrl+K search; a visible “✦ 动效” switch (bottom-right) controls motion instead of silently following OS reduced-motion. The GitHub Pages URL is a lightweight redirect (` .github/pages-mirror/ `) to the Cloudflare Pages primary.
+Fully static, zero build step, zero external CDN dependencies; self-hosted woff2 font subsets. Site-wide 3D perspective starfield, pointer-driven 3D card tilt and scroll reveals; the homepage hero loops the official Milky Frog laugh video, highlights “奶蛙” in frog yellow, every page header and favicon/PWA icon uses the official Milky Frog face, and the homepage adds a 12-game cover wall, and every page has a ⌘K/Ctrl+K quick-search palette (stars, family, links, pages) plus a mobile search button; a visible “✦ 动效” switch (bottom-right) controls motion instead of silently following OS reduced-motion. The GitHub Pages URL is a lightweight redirect (` .github/pages-mirror/ `) to the Cloudflare Pages primary.
 
 ## Single source of truth
 

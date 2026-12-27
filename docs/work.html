@@ -83,6 +83,7 @@
   const KIND=NV.KIND;
   const detail=document.getElementById('detail');
   const notfound=document.getElementById('notfound');
+  let prevHref='', nextHref='';
   function extOf(f){ const m=/\.([a-z0-9]+)$/i.exec(f||''); return m?m[1].toUpperCase():''; }
   function srcText(s){
     if(!s) return '—';
@@ -97,6 +98,7 @@
     const pos=siblings.findIndex(x=>x.no===it.no);
     const prev=siblings[(pos-1+siblings.length)%siblings.length];
     const next=siblings[(pos+1)%siblings.length];
+    prevHref=NV.workUrl(prev); nextHref=NV.workUrl(next);
     document.title=`${it.title} · 星体档案 · 奶蛙宇宙`;
     const md=document.querySelector('meta[name="description"]');
     if(md) md.setAttribute('content', `${it.no} · ${it.title} · ${it.categoryName} · ${it.narrative}`);
@@ -151,12 +153,21 @@
       <div class="cta">
         <a class="btn-gold" href="${NV.rawOf(it)}" download>取走原图 ↓</a>
         <a class="btn-ghost" href="${NV.rawOf(it)}" target="_blank" rel="noopener">打开原图 ↗</a>
+        <button class="btn-ghost" type="button" id="copyLink">复制档案链接</button>
         ${origUrl ? `<a class="link-gold" href="${origUrl}" target="_blank" rel="noopener">查看原始出处 ↗</a>` : `<a class="link-gold" href="collect.html">查看来源账本 →</a>`}
       </div>
+      <div class="key-hint">按 <kbd>←</kbd> / <kbd>→</kbd> 切换本星座上一个 / 下一个星体</div>
       <div class="same">
         <div class="lb">SAME CONSTELLATION · 同一星座</div>
         <div class="row">${sameHtml}</div>
       </div>`;
+    const cp=document.getElementById('copyLink');
+    if(cp) cp.addEventListener('click', function(){
+      const url=location.href;
+      const done=function(){ cp.textContent='已复制 ✓'; setTimeout(function(){ cp.textContent='复制档案链接'; }, 1800); };
+      try { if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); }); } else { fallback(); } } catch(e){ fallback(); }
+      function fallback(){ try{ const ta=document.createElement('textarea'); ta.value=url; ta.style.cssText='position:fixed;left:-9999px;top:0'; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); done(); }catch(err){} }
+    });
     if(NV.observeReveal){ NV.observeReveal(document.getElementById('detail')); }
     if(NV.drawStars) NV.drawStars();
   }).catch(e=>{
@@ -164,6 +175,14 @@
     detail.classList.add('hidden'); notfound.classList.remove('hidden');
     notfound.querySelector('h1').textContent='素材清单加载失败';
     notfound.querySelector('p').textContent=e.message;
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey) return;
+    if(document.documentElement.classList.contains('nv-pal-open')) return;
+    const ae=document.activeElement;
+    if(ae && /^(INPUT|TEXTAREA|SELECT|VIDEO|AUDIO)$/.test(ae.tagName)) return;
+    if(e.key==='ArrowLeft' && prevHref){ location.href=prevHref; }
+    else if(e.key==='ArrowRight' && nextHref){ location.href=nextHref; }
   });
 })();
 </script>

@@ -275,5 +275,39 @@
 </div>
 <script src="stars.js"></script>
 <script src="nv.js"></script>
+<script>
+/* 前世今生 · 时间线章节跳转与当前里程碑高亮 */
+(function(){
+  const tl=document.querySelector('.timeline'); if(!tl) return;
+  const nodes=[...tl.querySelectorAll('.tnode')]; if(nodes.length<4) return;
+  const bar=document.createElement('div'); bar.className='tl-jumpbar'; bar.setAttribute('aria-label','时间线章节导航');
+  bar.innerHTML='<span class="label">章节</span><div class="tl-jump" id="tlJump"></div>';
+  tl.parentNode.insertBefore(bar, tl);
+  const box=bar.querySelector('#tlJump'); const links=[];
+  nodes.forEach(function(n,i){
+    const id='era-'+(i+1); n.id=id;
+    const k=n.querySelector('.tcard .k span:last-child');
+    let txt=k ? k.textContent.replace(/^N°\s*/,'').trim() : ('0'+(i+1));
+    if(txt.length>14) txt=txt.slice(0,14);
+    const a=document.createElement('a'); a.href='#'+id; a.textContent=txt;
+    const h=n.querySelector('h3'); if(h) a.title=h.textContent.trim();
+    a.addEventListener('click', function(e){ e.preventDefault(); n.scrollIntoView({behavior: (window.NV && NV.motion) ? 'smooth' : 'auto', block:'start'}); history.replaceState(null,'','#'+id); links.forEach(function(l,j){ l.classList.toggle('on', j===i); }); });
+    box.appendChild(a); links.push(a);
+  });
+  links[0].classList.add('on');
+  let jraf=0;
+  function jupdate(){
+    jraf=0;
+    const y=window.scrollY + 150;
+    let cur=0;
+    nodes.forEach(function(n,i){ if(n.getBoundingClientRect().top + window.scrollY <= y) cur=i; });
+    links.forEach(function(l,j){ l.classList.toggle('on', j===cur); });
+    const on=links[cur]; if(on && box.scrollWidth>box.clientWidth){ const left=on.offsetLeft - box.clientWidth/2 + on.offsetWidth/2; box.scrollTo({left:left, behavior:'auto'}); }
+  }
+  window.addEventListener('scroll', function(){ if(!jraf) jraf=requestAnimationFrame(jupdate); }, {passive:true});
+  window.addEventListener('resize', jupdate, {passive:true});
+  jupdate();
+})();
+</script>
 </body>
 </html>
