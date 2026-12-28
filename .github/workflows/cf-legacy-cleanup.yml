@@ -38,7 +38,7 @@ jobs:
                       return r.status, (json.loads(raw) if raw else {})
               except urllib.error.HTTPError as e:
                   return e.code, e.read().decode('utf-8', 'ignore')[:500]
-          st, d = cf('GET', '/pages/projects?per_page=100')
+          st, d = cf('GET', '/pages/projects')
           projects = [p.get('name') for p in (d.get('result', []) if isinstance(d, dict) else [])]
           print('HTTP', st, 'PROJECTS', projects)
           if st != 200:
