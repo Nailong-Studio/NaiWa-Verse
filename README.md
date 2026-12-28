@@ -62,7 +62,7 @@ CI runs the same script on every push/PR; pushes to `main` under `docs/**` deplo
 
 ## Sister repository
 
-[NaiWa-Wallpaper](https://github.com/Nailong-Studio/NaiWa-Wallpaper) is the **wallpaper software repo** — Windows/Linux desktop client plus the browser new-tab extension (formerly NaiWa-NewTab, now in `extension/`). NaiWa-Verse is the single home for all assets.
+[NaiWa-Wallpaper](https://github.com/Nailong-Studio/NaiWa-Wallpaper) is the **wallpaper software repo** — Windows/Linux desktop client plus the browser new-tab extension (`extension/`). NaiWa-Verse is the single home for all assets.
 
 ## Licence & boundaries
 

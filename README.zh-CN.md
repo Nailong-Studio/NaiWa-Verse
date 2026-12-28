@@ -91,7 +91,7 @@ CI 在每次 push / PR 时运行同一脚本；`main` 分支的 `docs/**` 变更
 
 | 仓库 | 职责 |
 | --- | --- |
-| [NaiWa-Wallpaper](https://github.com/Nailong-Studio/NaiWa-Wallpaper) | **奶蛙壁纸软件仓**：Windows / Linux 桌面客户端 + 浏览器新标签扩展（原 NaiWa-NewTab 已并入 `extension/`） |
+| [NaiWa-Wallpaper](https://github.com/Nailong-Studio/NaiWa-Wallpaper) | **奶蛙壁纸软件仓**：Windows / Linux 桌面客户端 + 浏览器新标签扩展（`extension/`） |
 | NaiWa-Verse（本仓） | 全部素材、前世今生、全网搜集与星体档案的唯一来源 |
 
 ## 授权与边界
