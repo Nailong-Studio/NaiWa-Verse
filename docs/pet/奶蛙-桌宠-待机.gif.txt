@@ -1,8 +1,14 @@
-奶蛙-桌宠-待机 · 奶蛙艺术圣殿 · 桌宠动作
+桌宠 · 待机
 
 原地换重心，头左右转。
 
+角色：奶蛙（主体角色）
+分类：桌宠动作（pet）
+分辨率：180×180
+格式：GIF
+文件大小：119484 字节
 来源：liaosongjie/Codex-Voice-Input（MIT）· https://github.com/liaosongjie/Codex-Voice-Input
-版权：liaosongjie；`assets/pet/ASSET-NOTICE.md` 明确声明奶蛙动画帧与 laugh.wav 由作者原创并以 MIT 分发。
-许可：MIT；奶蛙为民间二创形象，如权利人认为不宜收录，请开 Issue，我们会下架。
-原始帧：https://github.com/liaosongjie/Codex-Voice-Input/blob/main/assets/pet/idle/
+许可：MIT
+原始路径：—
+原始文件：—
+入库：NW-6-026 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

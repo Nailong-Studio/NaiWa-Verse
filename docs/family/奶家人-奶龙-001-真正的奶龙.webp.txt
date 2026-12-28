@@ -1,0 +1,14 @@
+真正的奶龙
+
+真正的奶龙：金黄色小龙张开蝠翼、长尾盘地，仰头眯眼大笑，纯白背景。
+
+角色：奶龙（原型角色）
+分类：奶家人（family）
+分辨率：850×519
+格式：WEBP
+文件大小：19324 字节
+来源：lin-alg/NaiLoong（musemantic/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0041.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0041.jpg
+原始文件：JPG · SHA-256 f219386c3d137d4013944b2c1954b74944b94b9e29b70644f3f7a6e87156da47
+入库：NW-16-030 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

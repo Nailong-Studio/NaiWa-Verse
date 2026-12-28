@@ -1,0 +1,14 @@
+浴室里的对称奶蛙（动图）
+
+浴室里，奶蛙背对镜头站在洗手池前，左右镜像构成对称构图，画面看不到正脸；循环动图。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：240×240
+格式：GIF
+文件大小：894286 字节
+来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙的对称生活/对称的爆笑奶蛙.jpg
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
+原始路径：dist/meme/奶蛙的对称生活/对称的爆笑奶蛙.jpg
+原始文件：GIF · 894286 字节 · SHA-256 3958c04892ac802dd2ffa82ad23815027017baae772dfaea1e692f697480e2f3
+入库：NW-3-004 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+奶汽平台
+
+奶汽平台：蒸汽平台标志被改成浅黄色圆盘，中央连着摇臂，末端圆环里嵌着奶蛙的绿圈笑脸。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：2048×2048
+格式：WEBP
+文件大小：68562 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0265.png）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0265.png
+原始文件：PNG · SHA-256 da15405ee9bb9dcdfff74095ff33ff7060d7855f6e3bac8fd05aa7178de9f4cb
+入库：NW-3-608 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

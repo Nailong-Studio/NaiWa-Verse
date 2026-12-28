@@ -1,0 +1,14 @@
+奶驼
+
+奶驼：黄色单峰骆驼站在白底上，长脖子配奶蛙的绿圈大眼，脚下是棕色「CAMEL」字样。
+
+角色：奶驼（奶科生物）
+分类：奶家人（family）
+分辨率：896×890
+格式：WEBP
+文件大小：21130 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0252.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0252.jpg
+原始文件：JPG · SHA-256 2ab3d412000e28b39cd29374ab10c1a72f022ebf376f0c625bce85ed05bf3435
+入库：NW-16-065 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

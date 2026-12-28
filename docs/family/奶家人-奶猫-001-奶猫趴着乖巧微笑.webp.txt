@@ -1,0 +1,14 @@
+奶猫趴着乖巧微笑
+
+奶猫趴着乖巧微笑：黄色奶猫趴在白底上，竖着小耳朵，两只前爪收在身前，乖巧微笑。
+
+角色：奶猫（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：620×880
+格式：WEBP
+文件大小：8876 字节
+来源：lin-alg/NaiLoong（musemantic/a7b1122cbccbb16e5f47e3f49742cad3d59bd161/assets/memes/naiwa_0141.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a7b1122cbccbb16e5f47e3f49742cad3d59bd161/assets/memes/naiwa_0141.jpg
+原始文件：JPG · SHA-256 c30bae79b787c63647fa9d1e2459783160d443bf9dfcca19a11de57ece7b6053
+入库：NW-16-031 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

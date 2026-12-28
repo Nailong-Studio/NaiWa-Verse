@@ -1,0 +1,14 @@
+奶狗大笑
+
+奶狗大笑：黄色奶狗四脚站在深色木纹地板上，仰头张嘴咧嘴大笑，尾巴翘起。
+
+角色：奶狗（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：512×512
+格式：WEBP
+文件大小：29516 字节
+来源：lin-alg/NaiLoong（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0261.png）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0261.png
+原始文件：PNG · SHA-256 25aa6c3a9eff6ca1176ecde302f88414deef47080f311324747277ca0e9aaac2
+入库：NW-16-034 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

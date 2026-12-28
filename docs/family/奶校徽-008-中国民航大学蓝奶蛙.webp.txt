@@ -1,0 +1,14 @@
+中国民航大学蓝奶蛙
+
+浅蓝色3D奶蛙直立微笑，双手托着肚子上的白色圆徽，徽内是中国民航大学校徽图案（蓝色飞鸟与圆环）；纯白背景。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：1228×1600
+格式：WEBP
+文件大小：56032 字节
+来源：lin-alg/NaiLoong（musemantic/a7b1122cbccbb16e5f47e3f49742cad3d59bd161/assets/memes/naiwa_0127.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a7b1122cbccbb16e5f47e3f49742cad3d59bd161/assets/memes/naiwa_0127.jpg
+原始文件：JPG · SHA-256 47d658f373fa8bdcd1cf16d3245df7c647963f8ae9cd8c5d8d1290cb929cfd71
+入库：NW-16-015 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

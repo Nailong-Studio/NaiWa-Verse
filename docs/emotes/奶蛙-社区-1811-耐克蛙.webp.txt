@@ -1,0 +1,14 @@
+耐克蛙
+
+耐克蛙：奶蛙身体弯成耐克 Swoosh 钩形，黄色身躯带绿圈眼睛，纯白背景无文字。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：1066×1030
+格式：WEBP
+文件大小：14308 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0256.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0256.jpg
+原始文件：JPG · SHA-256 807b8ebb8d086df9946949d12da9cb505a5f049271159801e65ce7c95441c8bc
+入库：NW-3-604 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

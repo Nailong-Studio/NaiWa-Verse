@@ -1,9 +1,14 @@
-奶蛙-宿舍熄灯后 · 奶蛙艺术圣殿 · 同人短片
+宿舍熄灯后
 
 熄灯后的宿舍，几只奶蛙在黑暗里活动。
 
+角色：奶蛙（主体角色）
+分类：同人短片（fan-videos）
+分辨率：1024×576
+格式：MP4
+文件大小：2954140 字节
 来源：WencueCryforme/NaiWa-Universe（MIT）· https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/video/奶蛙的校园生活/奶蛙宿舍熄灯后.mp4
-版权：WencueCryforme/NaiWa-Universe（MIT）；COPYRIGHT 声明奶蛙为粉丝二创形象。
-许可：MIT；奶蛙为民间二创形象，如权利人认为不宜收录，请开 Issue，我们会下架。
-
-备注：视频原声中的第三方音乐/音效权利未单独核实；如权利人异议，请开 Issue 下架。
+许可：MIT
+原始路径：—
+原始文件：—
+入库：NW-13-001 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

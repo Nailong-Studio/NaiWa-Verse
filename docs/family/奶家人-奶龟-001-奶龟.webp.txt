@@ -1,0 +1,14 @@
+奶龟
+
+奶龟：奶龟四脚站在白底上，背着棕色龟壳，黄色脑袋向前探出，神情温和。
+
+角色：奶龟（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：27518 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0269.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0269.jpg
+原始文件：JPG · SHA-256 7c13cd962a216b443b357147186df0cfe14f9b7a38d1226021f21e86ed8d1fc0
+入库：NW-16-036 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

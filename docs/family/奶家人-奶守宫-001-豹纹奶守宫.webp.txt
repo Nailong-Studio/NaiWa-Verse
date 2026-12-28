@@ -1,0 +1,14 @@
+豹纹奶守宫
+
+豹纹奶守宫：黄色豹纹守宫四脚站立，身上布满深色斑点，圆头配奶蛙的绿圈大眼，尾巴粗壮。
+
+角色：奶守宫（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：25838 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0268.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0268.jpg
+原始文件：JPG · SHA-256 afc123e9537ec5f4700fe1f17ef01ceb0659f591fa01cb277765701b28ac6b21
+入库：NW-16-066 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

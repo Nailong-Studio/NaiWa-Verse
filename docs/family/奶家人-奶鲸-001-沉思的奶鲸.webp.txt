@@ -1,0 +1,14 @@
+沉思的奶鲸
+
+沉思的奶鲸：蓝色鲸鱼造型的奶鲸浮在白色背景前，侧身托腮作沉思状，身上带有「Nailong Seek」字样。
+
+角色：奶鲸（奶科生物）
+分类：奶家人（family）
+分辨率：1500×1500
+格式：WEBP
+文件大小：71896 字节
+来源：lin-alg/NaiLoong（musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0226.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0226.jpg
+原始文件：JPG · SHA-256 f13406ae8972bfeafae81926ba209f97b76fa10bd33d36dc57f95ba4fded11dd
+入库：NW-16-032 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

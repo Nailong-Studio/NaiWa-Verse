@@ -1,0 +1,14 @@
+马耳朵去哪了
+
+马耳朵去哪了（生肖马）：黄色马形奶科生物四脚站在白底上，长脸、短鬃毛，侧身回望。
+
+角色：奶马（奶家人 · 生肖）
+分类：奶家人（family）
+分辨率：720×720
+格式：WEBP
+文件大小：14498 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1756.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1756.jpg
+原始文件：JPG · SHA-256 4bc24956343c7d6bb4ee5a0c50ff16152cec9bd9074f4fd9636fe4cbde854a6d
+入库：NW-16-048 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

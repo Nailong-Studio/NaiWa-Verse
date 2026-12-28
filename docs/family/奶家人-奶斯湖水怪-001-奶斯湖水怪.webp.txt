@@ -1,0 +1,14 @@
+奶斯湖水怪
+
+奶斯湖水怪：黄色长颈水怪从蓝色湖面探出身子，背上带鳍、尾巴卷起，远处是水面波纹。
+
+角色：奶斯湖水怪（奶科生物）
+分类：奶家人（family）
+分辨率：864×1152
+格式：WEBP
+文件大小：62504 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0291.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0291.jpg
+原始文件：JPG · SHA-256 f1b2ccb22c7e2f1cb59b9ec2f2b0729509da5c7a5194f7e044d5b7bdba165d9c
+入库：NW-16-076 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

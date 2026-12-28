@@ -1,0 +1,14 @@
+奶企鹅
+
+奶企鹅：圆滚滚的黄色奶企鹅站在白底上，头顶翘起一撮毛，张开短翅膀，仰头微笑。
+
+角色：奶企鹅（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：18486 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0326.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0326.jpg
+原始文件：JPG · SHA-256 b6d07d016bfbcfb7fc6fae3a45eafb625268e290ea6dce2c642b1df3c06aac9c
+入库：NW-16-039 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

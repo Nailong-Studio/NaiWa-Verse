@@ -1,10 +1,14 @@
-奶蛙-果冻桌宠立绘 · 奶蛙艺术圣殿 · 艺术场景
+果冻桌宠立绘
 
 单脚点地，双臂张开。
 
-1024×1536 透明立绘：奶蛙单脚点地、双臂张开，像刚学会站立的果冻。
-来自 BongoCat 风格奶蛙桌宠的项目图标，适合做头像、贴纸与桌宠皮肤。
-
+角色：奶蛙（主体角色）
+分类：艺术场景（art）
+分辨率：1024×1536
+格式：PNG
+文件大小：2188627 字节
 来源：woainiunai/milk-frog-desktoppet（MIT）· https://github.com/woainiunai/milk-frog-desktoppet/blob/main/assets/icon.png
-版权：woainiunai；仓库以 MIT 许可发布，未对 assets/ 作额外限制。
-许可：MIT；奶蛙为民间二创形象，如权利人认为不宜收录，请开 Issue，我们会下架。
+许可：MIT
+原始路径：—
+原始文件：—
+入库：NW-7-009 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

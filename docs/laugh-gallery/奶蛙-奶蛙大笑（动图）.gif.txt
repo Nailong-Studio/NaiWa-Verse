@@ -1,13 +1,14 @@
-奶蛙 · 奶蛙大笑（动图）
+奶蛙大笑（动图）
 
-奶蛙仰头捧腹、笑到停不下来的循环动图。
+奶蛙先侧眼瞄向镜头，随后仰头张大嘴哈哈大笑的循环动图。
 
+角色：奶蛙（主体角色）
+分类：大笑藏馆（laugh-gallery）
 分辨率：240×240
-格式：GIF 动图（保留原始文件字节）
+格式：GIF
 文件大小：435998 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙爆笑合集/奶蛙大笑.gif
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙爆笑合集/奶蛙大笑.gif
 原始文件：GIF · 435998 字节 · SHA-256 20dbf61ee696eb02a1d8849ffe7b2b780c4f68c126ce2eae95d0616620266498
-入库：NW-2-023 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-2-020 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

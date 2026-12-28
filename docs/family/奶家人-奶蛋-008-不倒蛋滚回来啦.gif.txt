@@ -1,0 +1,14 @@
+不倒蛋滚回来啦
+
+不倒蛋滚回来啦：奶蛋在浅色室内地面上滚倒后又弹回站立，圆滚滚地左右晃动。
+
+角色：奶蛋（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：270×384
+格式：GIF
+文件大小：2649385 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1577.gif）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1577.gif
+原始文件：GIF · SHA-256 3207d901510691e64ef9c148c7921c5b8faa478d3562f74a9ad292d71d90beb1
+入库：NW-16-007 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

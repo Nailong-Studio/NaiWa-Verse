@@ -1,0 +1,14 @@
+奶乌贼
+
+奶乌贼：黄色乌贼戴着墨镜，椭圆外套膜上布满黑色条纹，触腕向四周卷曲。
+
+角色：奶乌贼（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：39204 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0312.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0312.jpg
+原始文件：JPG · SHA-256 a30b01a0ed07052f3c20ffe6af5465f9bf47a4a6c36d00b96fcd57d58db35fed
+入库：NW-16-078 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+围巾奶企鹅
+
+围巾奶企鹅：奶企鹅围着一条红色长围巾，圆滚滚地正面站着，张开短翅膀微笑。
+
+角色：奶企鹅（奶科生物）
+分类：奶家人（family）
+分辨率：1254×1254
+格式：WEBP
+文件大小：46782 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0482.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0482.jpg
+原始文件：JPG · SHA-256 64284796d821c24638e5eb59860068592b52d6b924d761e3314bdca8e880f1b0
+入库：NW-16-046 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

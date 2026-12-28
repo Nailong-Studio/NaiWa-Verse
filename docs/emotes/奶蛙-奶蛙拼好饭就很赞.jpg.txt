@@ -1,13 +1,14 @@
-奶蛙 · 奶蛙拼好饭就很赞
+奶蛙拼好饭就很赞
 
 奶蛙趴在地上竖起大拇指，配文「就很赞」。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：1280×1102
 格式：JPG
 文件大小：88861 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙与川大的羁绊/奶蛙拼好饭就很赞.jpg
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙与川大的羁绊/奶蛙拼好饭就很赞.jpg
 原始文件：JPG · 88861 字节 · SHA-256 2747195530f3491026394790e74ef2fcdd5ffec79423d7773b53461cfed9f2f3
-入库：NW-3-092 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-100 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

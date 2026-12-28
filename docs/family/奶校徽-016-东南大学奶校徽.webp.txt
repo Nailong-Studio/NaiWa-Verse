@@ -1,0 +1,14 @@
+东南大学奶校徽
+
+黄黑圆形校徽：外圈「SOUTHEAST UNIVERSITY」，中央黄色三角内是绿色东大校徽图案，前方站着一只黄色奶蛙，底部为「东南大学」字样。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：1280×1299
+格式：WEBP
+文件大小：87996 字节
+来源：lin-alg/NaiLoong（musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0224.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0224.jpg
+原始文件：JPG · SHA-256 739d0114360cd1f70520cfa4fa46c85c4c924bf964bfdb44ab9bccc56b9ee9b6
+入库：NW-16-023 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

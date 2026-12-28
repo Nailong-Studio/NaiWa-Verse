@@ -1,0 +1,14 @@
+牛哇
+
+牛哇（生肖牛）：头顶一对弯角的黄色牛形奶科生物正面站着，一只前爪抬起，神情憨厚。
+
+角色：奶牛（奶家人 · 生肖）
+分类：奶家人（family）
+分辨率：720×720
+格式：WEBP
+文件大小：10738 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1757.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1757.jpg
+原始文件：JPG · SHA-256 ee3970fc028ae8da46c6fd79475bfd1690ff897742d6f087c938a33815ddbd91
+入库：NW-16-049 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

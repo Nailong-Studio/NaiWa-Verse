@@ -1,0 +1,14 @@
+同济大学蓝白奶蛙开怀大笑
+
+蓝白配色3D奶蛙张大嘴仰头笑、双手捧腹，肚皮上嵌着圆形同济大学校徽，纯白背景。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：1280×1475
+格式：WEBP
+文件大小：69234 字节
+来源：lin-alg/NaiLoong（musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0222.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0222.jpg
+原始文件：JPG · SHA-256 000388a8fd61ac87c827b43020fcb2fa590fca76c2cc1825ed4f6978a190d28f
+入库：NW-16-022 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

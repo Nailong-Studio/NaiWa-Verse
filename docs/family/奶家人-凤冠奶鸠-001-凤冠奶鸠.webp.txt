@@ -1,0 +1,14 @@
+凤冠奶鸠
+
+凤冠奶鸠：黄色鸠鸟头顶展开蓝色扇形冠羽，翅膀带紫红色羽斑。
+
+角色：凤冠奶鸠（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：39386 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0392.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0392.jpg
+原始文件：JPG · SHA-256 7b1b2bb806b64c65d86b4fddf609066a4029b2a9e3eaa2cb7e8d16fe5a7a9e95
+入库：NW-16-109 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

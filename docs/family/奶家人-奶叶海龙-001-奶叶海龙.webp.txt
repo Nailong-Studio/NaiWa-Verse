@@ -1,0 +1,14 @@
+奶叶海龙
+
+奶叶海龙：黄色叶海龙侧身悬浮，身体长出叶片状附肢，长吻向前嘟起。
+
+角色：奶叶海龙（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：27344 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0374.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0374.jpg
+原始文件：JPG · SHA-256 fd2656b048b700752ab6cf69e0cbbe716b02c064a2a707d9f231d634c8e36fb5
+入库：NW-16-104 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

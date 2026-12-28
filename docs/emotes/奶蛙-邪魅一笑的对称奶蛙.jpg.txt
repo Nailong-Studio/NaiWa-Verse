@@ -1,13 +1,14 @@
-奶蛙 · 邪魅一笑的对称奶蛙
+邪魅一笑的对称奶蛙
 
 对称生活系列：奶蛙侧身回头，邪魅一笑。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：406×380
 格式：JPG
 文件大小：37617 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙的对称生活/邪魅一笑的对称奶蛙.jpg
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙的对称生活/邪魅一笑的对称奶蛙.jpg
 原始文件：JPG · 37617 字节 · SHA-256 dedc43f58a517079cfe687459a6f0dc3a0db2a3f74b5905fa88bc2a30ae9ad97
-入库：NW-3-098 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-106 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

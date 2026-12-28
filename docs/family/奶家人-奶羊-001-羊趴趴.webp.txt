@@ -1,0 +1,14 @@
+羊趴趴
+
+羊趴趴（生肖羊）：黄色小羊趴在地上，头顶一对弯角，前腿向前摊开，抬眼望镜头。
+
+角色：奶羊（奶家人 · 生肖）
+分类：奶家人（family）
+分辨率：720×720
+格式：WEBP
+文件大小：15194 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1767.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1767.jpg
+原始文件：JPG · SHA-256 7f6f9a7bfead725c86d96bce4db332875e1ca1f02dee650a428ba5378671831a
+入库：NW-16-058 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

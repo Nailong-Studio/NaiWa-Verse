@@ -1,7 +1,14 @@
-奶蛙-托腮思考像素 · 奶蛙艺术圣殿 · 表情收藏
+托腮思考像素
 
 像素版，一只手托腮，眼睛眯着。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：192×208
+格式：GIF
+文件大小：42569 字节
 来源：sandytruant/codex-pet-naiwa（MIT）· https://github.com/sandytruant/codex-pet-naiwa/blob/main/previews/thinking.gif
-版权：sandytruant/codex-pet-naiwa（MIT）。
-许可：MIT；奶蛙为民间二创形象，如权利人认为不宜收录，请开 Issue，我们会下架。
+许可：MIT
+原始路径：—
+原始文件：—
+入库：NW-3-029 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

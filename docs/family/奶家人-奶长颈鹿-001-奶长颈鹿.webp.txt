@@ -1,0 +1,14 @@
+奶长颈鹿
+
+奶长颈鹿：黄色长颈鹿伸长脖子直立，头顶一对小角，身上有橙棕色斑块。
+
+角色：奶长颈鹿（奶科生物）
+分类：奶家人（family）
+分辨率：1088×1448
+格式：WEBP
+文件大小：20936 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0471.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0471.jpg
+原始文件：JPG · SHA-256 d3ba7e899790be4a685a25706bfa1c86d141246be7f65e7a144b8959e04f4acd
+入库：NW-16-117 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

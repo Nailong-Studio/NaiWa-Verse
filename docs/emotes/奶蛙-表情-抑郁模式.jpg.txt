@@ -1,13 +1,14 @@
-奶蛙 · 表情 · 抑郁模式
+表情 · 抑郁模式
 
 「抑郁模式」：灰蓝肤色、垂头坐在暗处的奶蛙，把低落写在脸上。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：1881×1881
 格式：JPG
 文件大小：389588 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙生活千姿百态/奶蛙-抑郁模式.jpg
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙生活千姿百态/奶蛙-抑郁模式.jpg
 原始文件：JPG · 389588 字节 · SHA-256 7cf6345a0b80a90067874413822807b71eb3064229965feac5bde9edba734d11
-入库：NW-3-072 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-080 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

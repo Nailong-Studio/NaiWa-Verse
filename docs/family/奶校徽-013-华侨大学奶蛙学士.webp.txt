@@ -1,0 +1,14 @@
+华侨大学奶蛙学士
+
+黄色3D奶蛙穿酒红色学士服、戴学士帽，背着双肩包，胸口印有「HQU」，双手垂在身侧站在纯白背景上。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：1139×1600
+格式：WEBP
+文件大小：147410 字节
+来源：lin-alg/NaiLoong（musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0219.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0219.jpg
+原始文件：JPG · SHA-256 2490f947544899cde16ca3b0ee5eeabd1d3f0f53b8abc5e13193707952b129b2
+入库：NW-16-020 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

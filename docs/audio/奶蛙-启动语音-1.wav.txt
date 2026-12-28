@@ -1,15 +1,14 @@
-奶蛙 · 启动语音 · Initializing Naiwa
+启动语音 · Initializing Naiwa
 
 约 1 秒的机械合成语音：「Initializing Naiwa」；edge-tts 合成 TTS，用于赛博开机动画（第 1 句）。
 
+角色：奶蛙（主体角色）
 分类：音效语音（audio）
-时长：约 1.34 秒
+分辨率：—
+格式：WAV
 文件大小：64508 字节
 来源：https://github.com/alaricchanchs-crypto/dsh-naiwa-studio/blob/main/assets/startup/vo-1.wav
-作者 / 投稿：alaricchanchs-crypto
 许可：CC BY-NC 4.0（素材；代码 MIT）
 原始路径：vo-1.wav
 原始文件：WAV · 64508 字节 · SHA-256 84460c05a87ef7004ccd022dd73fe56a28492aa05919581cfad2a7982c8e86b6
-入库：NW-14-008 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
-
-署名：alaricchanchs-crypto/dsh-naiwa-studio（素材 CC BY-NC 4.0）；启动视频由 Minimax H3 生成，机械语音由 edge-tts 合成，音效由该项目脚本合成，详见仓库 CREDITS.md；禁止商业使用。
+入库：NW-14-008 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

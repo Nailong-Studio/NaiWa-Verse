@@ -1,0 +1,14 @@
+deepmilk蓝字版
+
+deepmilk蓝字版：黄色鲸鱼造型的奶蛙标志，圆脸带绿圈大眼，下方印着蓝色「deepmilk」。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：1254×1254
+格式：WEBP
+文件大小：27450 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0484.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0484.jpg
+原始文件：JPG · SHA-256 8b668addc77501d8f6f49e1c44a32d8547fc904a68e585bd142a95891b220257
+入库：NW-3-611 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

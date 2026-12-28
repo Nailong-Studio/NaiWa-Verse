@@ -1,0 +1,14 @@
+奶斗鱼
+
+奶斗鱼：黄色斗鱼侧身悬浮，鳍片像薄纱般层层展开，身体带浅橙斑纹，绿圈大眼。
+
+角色：奶斗鱼（奶科生物）
+分类：奶家人（family）
+分辨率：1254×1254
+格式：WEBP
+文件大小：55302 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1438.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1438.jpg
+原始文件：JPG · SHA-256 1a176fcfeda170a8dcbe47980e7ce975cfabde085229a81dc051ac3c98a19262
+入库：NW-16-120 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

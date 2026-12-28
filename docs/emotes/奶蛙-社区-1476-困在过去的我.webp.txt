@@ -1,14 +1,14 @@
-奶蛙 · 困在过去的我
+困在过去的我
 
 小奶蛙站在大奶蛙头顶，另一只奶蛙侧倒，旁有“更侧重被过往困住、放不下心结。”和英文“I trapped myself in the past.”。
 
+角色：奶蛙（主体角色）
 分类：表情收藏（emotes）
 分辨率：800×480
-格式：WEBP（由 JPG 原片转存，长边≤1600，质量 85，以控制仓库体积）
+格式：WEBP
 文件大小：29188 字节
 来源：https://github.com/musemantic/NaiLoong/blob/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1734.jpg
-作者 / 投稿：@Musemantic
-许可：lin-alg/NaiLoong 图片说明——本仓库所引用的所有图片为社区共有，如需在商业项目中使用，需征得原作者的同意；本仓库自带的图片可随意使用，仅需注明来源。本站为非商业民间档案馆，逐件署名；如权利人异议可下架。
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
 原始路径：assets/memes/naiwa_1734.jpg
 原始文件：JPG · 119650 字节 · SHA-256 f3c3c047038e2441b52ece79e4b6b4be0bfc40d5f67b4bb40ac03dc00fd5d7b5
-入库：NW-3-504 · 2026-12-27 · 奶蛙宇宙 v1.3.0 分类重编批次
+入库：NW-3-510 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

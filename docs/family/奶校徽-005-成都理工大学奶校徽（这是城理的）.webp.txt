@@ -1,0 +1,14 @@
+成都理工大学奶校徽（这是城理的）
+
+蓝白圆形校徽：外圈「成都理工大学」「CHENGDU UNIVERSITY OF TECHNOLOGY」，奶蛙戴深色帽子在中央仰头张嘴笑，底部叠着红色描边字「这是城理的」。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：1600×1510
+格式：WEBP
+文件大小：118288 字节
+来源：lin-alg/NaiLoong（musemantic/76c07e04a8b217117b39a3b647751618c55bff0c/assets/memes/naiwa_0072.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/76c07e04a8b217117b39a3b647751618c55bff0c/assets/memes/naiwa_0072.jpg
+原始文件：JPG · SHA-256 f1fd042db941572271e6b06a0914ca0f41279253727b4acef1cdb5fadd470535
+入库：NW-16-012 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

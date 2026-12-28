@@ -1,0 +1,14 @@
+奶蜂鸟
+
+奶蜂鸟：黄色蜂鸟悬停空中，长喙尖细，双翅展开露出蓝绿羽色。
+
+角色：奶蜂鸟（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：23660 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0393.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0393.jpg
+原始文件：JPG · SHA-256 4bb5de4425c3b69296ae8ca4aeab1e332259a34518d79d0c011d51db298d36f2
+入库：NW-16-110 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

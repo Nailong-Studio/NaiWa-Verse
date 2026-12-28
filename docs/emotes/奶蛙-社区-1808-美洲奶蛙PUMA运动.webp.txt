@@ -1,0 +1,14 @@
+美洲奶蛙PUMA运动
+
+美洲奶蛙PUMA运动：奶蛙向前扑跃，身体拉成彪马美洲狮剪影，下方印着黑色「PUMA」。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：1080×1080
+格式：WEBP
+文件大小：17470 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0251.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0251.jpg
+原始文件：JPG · SHA-256 e3f1f1c001ea78ffb542698a8cf3de9a9b89affaf97e34bbc7dd08c7c1dd426c
+入库：NW-3-602 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

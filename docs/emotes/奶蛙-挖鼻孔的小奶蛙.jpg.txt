@@ -1,7 +1,14 @@
-奶蛙-挖鼻孔的小奶蛙 · 奶蛙艺术圣殿 · 表情收藏
+挖鼻孔的小奶蛙
 
 一根手指点在鼻尖，另一只手垂着。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：1248×1132
+格式：JPG
+文件大小：55048 字节
 来源：WencueCryforme/NaiWa-Universe（MIT）· https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/小奶蛙的日常生活/小奶蛙挖鼻孔.jpg
-版权：WencueCryforme/NaiWa-Universe（MIT）；COPYRIGHT 声明奶蛙为粉丝二创形象。
-许可：MIT；奶蛙为民间二创形象，如权利人认为不宜收录，请开 Issue，我们会下架。
+许可：MIT
+原始路径：—
+原始文件：—
+入库：NW-3-030 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

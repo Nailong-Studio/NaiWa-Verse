@@ -1,0 +1,14 @@
+小丑竟是鱼
+
+小丑竟是鱼：橙黄色小丑鱼摆在白底中央，身上有白色环带和深色描边，圆脸带绿圈大眼。
+
+角色：奶小丑鱼（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：25196 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0316.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0316.jpg
+原始文件：JPG · SHA-256 498d0d29228f6082de36e332cd34f172b554bf575ccb046487e72cbef61132bb
+入库：NW-16-082 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

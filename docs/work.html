@@ -132,9 +132,11 @@
     const srcUrl=NV.srcRepo(it.source);
     const origUrl=it.source && it.source.indexOf('/')>0 ? srcUrl : null;
     const lic = esc(it.license||'—');
+    const groupLabel={naiwa:'主体角色',core:'奶家人 · 核心',variant:'奶家人 · 衍生',bio:'奶科生物',zodiac:'奶家人 · 生肖',fan:'奶家人 · 社群',emblem:'高校奶校徽二创',nailong:'原型角色'};
     const metaRows=[
       ['馆藏编号', it.no],
       ['所属星座', `${esc(cat.name)} · ${cat.count} 件`],
+      ['角色归属', `${esc(it.character||'奶蛙')} · ${esc(groupLabel[it.characterGroup]||it.characterGroup||'奶蛙')}`],
       ['形态', `${KIND[it.type]||it.type}${extOf(it.file)?' · '+extOf(it.file):''}`],
       ['尺寸', `${NV.sizeText(it)||'—'}${it.bytes?' · '+NV.bytes(it.bytes):''}`],
       ['来源', srcText(it.source)],

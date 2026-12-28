@@ -1,0 +1,14 @@
+暨南大学绿色奶蛙
+
+绿色3D奶蛙穿墨绿色球衣，右手抬起擦额头，胸前印「暨南大学」、左胸有暨南大学校徽，左手夹着写有「JNU」的篮球。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：602×568
+格式：WEBP
+文件大小：21810 字节
+来源：lin-alg/NaiLoong（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0241.png）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0241.png
+原始文件：PNG · SHA-256 114c3652d58d86b0c3b634fca674783de6d9622c0904f2d3b16c06655b0176ea
+入库：NW-16-026 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

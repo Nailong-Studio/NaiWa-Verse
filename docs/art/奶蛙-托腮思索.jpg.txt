@@ -1,7 +1,14 @@
-奶蛙-托腮思索 · 奶蛙艺术圣殿 · 艺术场景
+托腮思索
 
 一只手托腮，眼睛看向画面外。
 
+角色：奶蛙（主体角色）
+分类：艺术场景（art）
+分辨率：692×715
+格式：JPG
+文件大小：27312 字节
 来源：WencueCryforme/NaiWa-Universe（MIT）· https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙的日常生活/奶蛙的思索.jpg
-版权：WencueCryforme/NaiWa-Universe（MIT）；COPYRIGHT 声明奶蛙为粉丝二创形象。
-许可：MIT；奶蛙为民间二创形象，如权利人认为不宜收录，请开 Issue，我们会下架。
+许可：MIT
+原始路径：—
+原始文件：—
+入库：NW-7-007 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

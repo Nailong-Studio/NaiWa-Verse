@@ -1,0 +1,14 @@
+奶象
+
+奶象：黄色大象正面站立，大耳朵向两侧展开，长鼻子垂到胸前，两只前爪搭在肚皮上。
+
+角色：奶象（奶科生物）
+分类：奶家人（family）
+分辨率：1086×1448
+格式：WEBP
+文件大小：76664 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0461.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0461.jpg
+原始文件：JPG · SHA-256 67de5df1a53b2b37bd1b664d9dee16315e6e9ac5b493309ea3538004a50cbc86
+入库：NW-16-116 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

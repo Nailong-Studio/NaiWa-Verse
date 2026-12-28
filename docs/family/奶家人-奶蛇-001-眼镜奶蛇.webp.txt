@@ -1,0 +1,14 @@
+眼镜奶蛇
+
+眼镜奶蛇：黄色奶蛇盘起下半身，戴着一副圆框眼镜，抬起头吐着信子，像在认真打量前方。
+
+角色：奶蛇（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：24118 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0272.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0272.jpg
+原始文件：JPG · SHA-256 aacfa4c13337d2d20020cfe85313472df77e1deefe99cbb19ebc9927edc502d5
+入库：NW-16-037 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,9 +1,14 @@
-奶蛙 · 蕉绿模式
+表情 · 蕉绿模式
 
 通体蕉绿，坐在地上，浅米色肚皮摊开。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：2047×2047
 格式：WEBP
+文件大小：167578 字节
 来源：WencueCryforme/NaiWa-Universe（GitHub）
 许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
-用途：奶蛙艺术圣殿素材（Nailong-Studio/NaiWa-Verse）
+原始路径：—
+原始文件：—
+入库：NW-3-074 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

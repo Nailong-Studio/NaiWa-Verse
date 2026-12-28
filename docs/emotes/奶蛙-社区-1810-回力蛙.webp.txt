@@ -1,0 +1,14 @@
+回力蛙
+
+回力蛙：奶蛙身体向右上方拉长成回力商标的弧形钩，右下角印着红色「回力」。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：1080×1080
+格式：WEBP
+文件大小：19536 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0255.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0255.jpg
+原始文件：JPG · SHA-256 40b9432fb1805e69ad3b23321ce1a405b423b1db5e6d5f833b3f18f2b6544794
+入库：NW-3-603 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

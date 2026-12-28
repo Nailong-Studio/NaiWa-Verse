@@ -1,0 +1,14 @@
+叶尾奶蜥
+
+叶尾奶蜥：黄色壁虎四脚贴地，宽扁尾巴像一片枯叶，眼眶带睫毛状突起。
+
+角色：叶尾奶蜥（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：19336 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0354.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0354.jpg
+原始文件：JPG · SHA-256 1c2aac740f450186094e325a9908c5f7055068d76c67c6e6b58d2d16150790b1
+入库：NW-16-098 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

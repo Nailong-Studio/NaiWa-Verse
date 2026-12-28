@@ -1,15 +1,14 @@
-奶蛙 · 嘟噗
+嘟噗
 
 约 1.3 秒的奶蛙轻哼，短短一声「嘟噗」。
 
+角色：奶蛙（主体角色）
 分类：音效语音（audio）
-时长：约 1.25 秒
+分辨率：—
+格式：MP3
 文件大小：10596 字节
 来源：https://github.com/lin-alg/NaiLoong/blob/main/assets/audio/dupu.mp3
-作者 / 投稿：lin-alg/NaiLoong 语音库
 许可：社区共有（lin-alg/NaiLoong；非商业署名收录）
 原始路径：dupu.mp3
 原始文件：MP3 · 10596 字节 · SHA-256 38d353ef56b7ad8b9b38c1ade0ffb51d298fd34b622c77fe8c14eaaa7eef4dab
-入库：NW-14-007 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
-
-说明：lin-alg/NaiLoong 的 README 仅对图片作社区共有说明，未单列音频许可；本站按非商业民间档案逐件署名，如权利人异议可联系下架。
+入库：NW-14-007 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

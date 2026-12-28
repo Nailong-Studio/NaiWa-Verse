@@ -170,7 +170,7 @@
   /* ---------- v1.9 全站快速搜索面板（⌘K / Ctrl+K / 顶栏与手机搜索按钮） ---------- */
   const PAL_PAGES = [
     {g:'首', t:'奶蛙首页', s:'星门 · 狂笑原片 · 奶氏家族跑马灯', u:'index.html', k:'首页 星门 奶蛙狂笑 官网原片 搜索'},
-    {g:'图', t:'星图 · 2189 颗星', s:'十五星座全星图与全站检索', u:'atlas.html', k:'星图 星座 素材 检索 2189 全部'},
+    {g:'图', t:'星图 · 2262 颗星', s:'十六星座全星图与全站检索', u:'atlas.html', k:'星图 星座 素材 检索 2262 全部'},
     {g:'家', t:'奶家人 · 37 位', s:'关系图谱 · 官网展厅 · 原创 BGM', u:'family.html', k:'奶家人 家族 图谱 关系 角色 官网 展厅 BGM'},
     {g:'游', t:'奶蛙游戏 76 款', s:'官网小游戏封面墙 + 3D 封面环 + 6 张实拍', u:'family.html#games-wall', k:'游戏 小游戏 农场 矿工 滑雪 合成 神跑 76 3D 环'},
     {g:'史', t:'前世今生', s:'2020 奶龙前史 → 2024.10 误读 → 2026 奶家人', u:'history.html', k:'历史 前世今生 奶龙 时间线 编年 律师声明'},
@@ -194,7 +194,7 @@
     let el=document.getElementById('nvPal');
     if(el) return el;
     el=document.createElement('div'); el.id='nvPal'; el.className='nv-pal'; el.hidden=true;
-    el.innerHTML='<div class="nv-pal-bg" data-pal-close></div><div class="nv-pal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="nv-pal-in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="nvPalInput" type="search" inputmode="search" placeholder="搜 2189 件星体、37 位奶家人、63 条外链…" autocomplete="off" spellcheck="false" aria-label="全站搜索"><kbd>Esc</kbd></div><div class="nv-pal-res" id="nvPalRes"></div><div class="nv-pal-foot"><span class="nv-pal-brand"><img src="official/mf-logo.webp" alt="">奶蛙宇宙 · 全站快速搜索</span><span>↑↓ 选择 · ↵ 打开 · Esc 关闭</span></div></div>';
+    el.innerHTML='<div class="nv-pal-bg" data-pal-close></div><div class="nv-pal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="nv-pal-in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="nvPalInput" type="search" inputmode="search" placeholder="搜 2262 件星体、37 位奶家人、63 条外链…" autocomplete="off" spellcheck="false" aria-label="全站搜索"><kbd>Esc</kbd></div><div class="nv-pal-res" id="nvPalRes"></div><div class="nv-pal-foot"><span class="nv-pal-brand"><img src="official/mf-logo.webp" alt="">奶蛙宇宙 · 全站快速搜索</span><span>↑↓ 选择 · ↵ 打开 · Esc 关闭</span></div></div>';
     document.body.appendChild(el);
     const input=el.querySelector('#nvPalInput');
     input.addEventListener('input', function(){ palQuery=input.value.trim(); palActive=0; palRender(); });

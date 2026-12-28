@@ -1,7 +1,14 @@
-奶蛙-好奇的小奶蛙 · 奶蛙艺术圣殿 · 表情收藏
+好奇的小奶蛙
 
 歪着头，眼睛睁圆。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：536×438
+格式：JPG
+文件大小：14711 字节
 来源：WencueCryforme/NaiWa-Universe（MIT）· https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/小奶蛙的日常生活/小奶蛙的好奇思考.jpg
-版权：WencueCryforme/NaiWa-Universe（MIT）；COPYRIGHT 声明奶蛙为粉丝二创形象。
-许可：MIT；奶蛙为民间二创形象，如权利人认为不宜收录，请开 Issue，我们会下架。
+许可：MIT
+原始路径：—
+原始文件：—
+入库：NW-3-016 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

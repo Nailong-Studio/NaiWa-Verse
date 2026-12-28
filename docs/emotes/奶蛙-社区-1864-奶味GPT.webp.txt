@@ -1,0 +1,14 @@
+奶味GPT
+
+奶味GPT：奶蛙身体盘成六瓣纽结，形似 OpenAI 标志，结心嵌着绿圈大眼与微笑。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：880×908
+格式：WEBP
+文件大小：19184 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0407.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0407.jpg
+原始文件：JPG · SHA-256 a6c1386f93eaf1bb82873bf3c7a44c6796abc0baa2a68022dbd54c585f6bb4a3
+入库：NW-3-609 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+同济大学奶校徽
+
+蓝白圆形校徽：外圈写「同济大学 1907」「TONGJI UNIVERSITY」，中央三只黄色奶蛙并排站在蓝色水波前。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：1260×1452
+格式：WEBP
+文件大小：123360 字节
+来源：lin-alg/NaiLoong（musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0221.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0221.jpg
+原始文件：JPG · SHA-256 e77e3598c4610ad756e6ea00189e1002bbf5bb32cf2bed52f60ed4264104940b
+入库：NW-16-021 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

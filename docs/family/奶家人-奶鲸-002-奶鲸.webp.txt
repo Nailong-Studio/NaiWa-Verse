@@ -1,0 +1,14 @@
+奶鲸
+
+奶鲸：黄色鲸鱼奶鲸在浅色背景里侧身漂浮，身旁跟着几只迷你小奶鲸，一起摆尾游动。
+
+角色：奶鲸（奶科生物）
+分类：奶家人（family）
+分辨率：1254×1254
+格式：WEBP
+文件大小：37258 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1437.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1437.jpg
+原始文件：JPG · SHA-256 76154ba459b6bbb087969556685234f10422111e4ef6587f4ee4c3e1036423c8
+入库：NW-16-062 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

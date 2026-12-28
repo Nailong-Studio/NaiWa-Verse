@@ -1,0 +1,14 @@
+歪头小狗
+
+歪头小狗（生肖狗）：黄色小狗坐着歪头望向镜头，垂着耳朵，头顶一撮呆毛。
+
+角色：奶狗（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：720×720
+格式：WEBP
+文件大小：14590 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1762.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1762.jpg
+原始文件：JPG · SHA-256 da888b8bf9e778cf5d6a858929f2c65e5f802c9036bef11d019b03f2af4f401f
+入库：NW-16-053 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

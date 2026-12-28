@@ -1,0 +1,14 @@
+这个东西我无法和你解释，因为我只是一只奶蛋
+
+梗图：左上小图配文「这个东西我无法和你解释」，右侧奶蛋从绿色门框后探头，配文「因为我只是一只奶蛋」。
+
+角色：奶蛋（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：1195×1600
+格式：WEBP
+文件大小：55882 字节
+来源：lin-alg/NaiLoong（musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0199.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0199.jpg
+原始文件：JPG · SHA-256 c6d581302765d58a430040819aeff979c07afa6fdfcbdc1fcb76735a64a8d1ff
+入库：NW-16-004 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

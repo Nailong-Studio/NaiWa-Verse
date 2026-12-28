@@ -1,0 +1,14 @@
+蛾人
+
+蛾人：长着触角、复眼和灰褐色翅膀的人形蛾怪直立站着，黄色圆肚配奶蛙的绿圈大眼。
+
+角色：蛾人（奶科生物）
+分类：奶家人（family）
+分辨率：768×1282
+格式：WEBP
+文件大小：45806 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0287.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0287.jpg
+原始文件：JPG · SHA-256 54e467c962a3a28f9b14e787b5e5d588f36fb7ce9f8a083163acb1fa1bdc2dc2
+入库：NW-16-075 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

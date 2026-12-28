@@ -1,0 +1,14 @@
+七彩奶鹦鹉
+
+七彩奶鹦鹉：黄色鹦鹉侧立，翅膀由绿、红、蓝多色羽毛拼成，头顶带橙色羽冠。
+
+角色：七彩奶鹦鹉（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：26612 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0391.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0391.jpg
+原始文件：JPG · SHA-256 6209d0834cd25bff430b92f0a42b8cb52a5f01c6b1ead03877e333f3dd875673
+入库：NW-16-108 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

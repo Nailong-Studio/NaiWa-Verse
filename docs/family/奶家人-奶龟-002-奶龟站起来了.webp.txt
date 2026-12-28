@@ -1,0 +1,14 @@
+奶龟站起来了
+
+奶龟站起来了：奶龟背着龟壳直立站起，两只前爪搭在肚皮前，一脸无辜地看着前方。
+
+角色：奶龟（奶科生物）
+分类：奶家人（family）
+分辨率：1086×1448
+格式：WEBP
+文件大小：30094 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0466.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0466.jpg
+原始文件：JPG · SHA-256 59f6dc8b13d67f17ce076019add9848a2e078dc8a59a7c7b730a69e97f0be2b5
+入库：NW-16-044 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

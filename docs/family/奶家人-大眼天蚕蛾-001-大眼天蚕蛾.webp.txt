@@ -1,0 +1,14 @@
+大眼天蚕蛾
+
+大眼天蚕蛾：黄色蛾身展开棕黄双翅，翅面生着大眼斑，羽毛状触角向外伸展。
+
+角色：大眼天蚕蛾（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：68486 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0283.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0283.jpg
+原始文件：JPG · SHA-256 4c58a002b5e2906166393269d6e766f02879b63d1db0f03cc3a6b2697137fefd
+入库：NW-16-073 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+奶马抬蹄
+
+奶马抬蹄：黄色马形奶科生物四脚站立，抬起一只前蹄，长脸短鬃，绿圈大眼正视前方。
+
+角色：奶马（奶家人 · 生肖）
+分类：奶家人（family）
+分辨率：640×640
+格式：WEBP
+文件大小：11534 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1754.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1754.jpg
+原始文件：JPG · SHA-256 df2b70a78e9b345655ab37fe329b3c86a8dbfb4d817a94d6eeea943f5dca2b30
+入库：NW-16-121 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+飘逸小辫
+
+飘逸小辫：黄色小鸟侧身站立，脑后几根细长冠羽向后飘起，翅膀是橙棕色，白底无字。
+
+角色：飘逸小辫（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：26100 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0324.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0324.jpg
+原始文件：JPG · SHA-256 321f452644d60beb18ab8caf2b870a6cd014774cea13ad3281aa63a6b289ce47
+入库：NW-16-089 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

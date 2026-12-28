@@ -1,0 +1,14 @@
+摇尾巴
+
+摇尾巴：黄色奶狗戴着红色项圈背对镜头，扭头看向身后摇动的尾巴，白底无字。
+
+角色：奶狗（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：1086×1448
+格式：WEBP
+文件大小：31024 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0409.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0409.jpg
+原始文件：JPG · SHA-256 189af078bc06e753ace2ac8914a0873767c6a9e9626072976b0c3ab893d58625
+入库：NW-16-114 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

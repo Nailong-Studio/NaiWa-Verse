@@ -1,0 +1,14 @@
+雄赳赳大公鸡
+
+雄赳赳大公鸡（生肖鸡）：黄色大公鸡昂首站着，头顶红鸡冠，展开多层尾羽。
+
+角色：奶鸡（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：720×720
+格式：WEBP
+文件大小：16186 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1765.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1765.jpg
+原始文件：JPG · SHA-256 b23cc085f12d5b9cfd5fe2911102a850d414ad8f2e3f72e5b252dce142322c69
+入库：NW-16-056 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+始祖蛙
+
+始祖蛙：奶蛙以始祖鸟化石骨架的形式呈现，黄色骨骼带绿圈眼，下方印着「ARC'TERYX」及骨骼纹样。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：944×944
+格式：WEBP
+文件大小：25984 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0258.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0258.jpg
+原始文件：JPG · SHA-256 f7b447de8d734c5a43a0bf29db54752b045393123add409845c38367b3e8911c
+入库：NW-3-606 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

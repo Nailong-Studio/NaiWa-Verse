@@ -1,0 +1,14 @@
+奶鱼钢管舞
+
+奶鱼钢管舞：粉色灯光下，黄色奶鱼侧身绕着一根钢管扭动身体，周围飘着透明泡泡。
+
+角色：奶鱼（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：300×400
+格式：GIF
+文件大小：2791154 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0225.gif）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/a5e2172b2a1637b0ead67ecbb96efa11b7d43f58/assets/memes/naiwa_0225.gif
+原始文件：GIF · SHA-256 fed51f8d7b9dc568771fea490afb3225f0898ebf427ed62aeb1ab5a7ee9489a2
+入库：NW-16-123 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

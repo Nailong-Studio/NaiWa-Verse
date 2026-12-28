@@ -1,0 +1,14 @@
+中国科学院大学奶蛙
+
+蓝白折纸风背景前，白色3D奶蛙双手抱着一枚蓝白圆形校徽张口大笑；校徽外圈写着「中国科学院大学」「CHINESE ACADEMY OF SCIENCES」。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：1254×1254
+格式：WEBP
+文件大小：118676 字节
+来源：lin-alg/NaiLoong（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0239.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0239.jpg
+原始文件：JPG · SHA-256 e8c091a005992c7871b2389f5352dea97f89f1406dcfcf072c1a6d1ecde80de1
+入库：NW-16-025 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

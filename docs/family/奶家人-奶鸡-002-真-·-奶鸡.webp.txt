@@ -1,0 +1,14 @@
+真 · 奶鸡
+
+真·奶鸡：奶鸡侧身站在白底上，黄色鸡身、红鸡冠、橙红尾羽，睁着绿眼微笑。
+
+角色：奶鸡（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：850×871
+格式：WEBP
+文件大小：11258 字节
+来源：lin-alg/NaiLoong（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0246.png）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0246.png
+原始文件：PNG · SHA-256 b10e16ba6923809a8f620cebd82a79187e6e1bf0d9c9b1d8a68e4278f93599ee
+入库：NW-16-033 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

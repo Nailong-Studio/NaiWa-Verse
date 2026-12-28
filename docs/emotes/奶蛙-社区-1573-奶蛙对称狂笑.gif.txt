@@ -1,0 +1,14 @@
+奶蛙对称低头（镜像）
+
+两只奶蛙左右镜像对称，低头相向站在带蓝色光带的室内通道里，双手交叠在身前。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：200×200
+格式：GIF
+文件大小：1224464 字节
+来源：https://github.com/musemantic/NaiLoong/blob/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0025.gif
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：assets/memes/naiwa_0025.gif
+原始文件：GIF · 1224464 字节 · SHA-256 03851f5fda8046d5463c11ce18022a1699c30240f3aac908709239d2b9f163f1
+入库：NW-3-008 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

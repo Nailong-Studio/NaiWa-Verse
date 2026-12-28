@@ -1,0 +1,14 @@
+奶鬣狗
+
+奶鬣狗：黄色鬣狗仰头站立，圆耳、短鬃毛，前爪收在腹前，咧嘴露出笑容。
+
+角色：奶鬣狗（奶科生物）
+分类：奶家人（family）
+分辨率：768×1282
+格式：WEBP
+文件大小：22748 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0292.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0292.jpg
+原始文件：JPG · SHA-256 b942c742dd373e6d6fad8ffdd5b3ef0c58c5e86aea10d4d63d3f15a0a156eb6b
+入库：NW-16-077 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

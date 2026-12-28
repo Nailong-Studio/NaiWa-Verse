@@ -1,15 +1,14 @@
-奶蛙 · Hola~ 嘎巴跌
+Hola~ 嘎巴跌
 
 约 1.8 秒的奶蛙招呼语音，开口就是一句「Hola~ 嘎巴跌！」。
 
+角色：奶蛙（主体角色）
 分类：音效语音（audio）
-时长：约 1.85 秒
+分辨率：—
+格式：MP3
 文件大小：27600 字节
 来源：https://github.com/lin-alg/NaiLoong/blob/main/assets/audio/hola_ganbadie.mp3
-作者 / 投稿：lin-alg/NaiLoong 语音库
 许可：社区共有（lin-alg/NaiLoong；非商业署名收录）
 原始路径：hola_ganbadie.mp3
 原始文件：MP3 · 27600 字节 · SHA-256 45a94b77be6302d0f271461028f3ba48158e7662db585349aa21767a11525c6a
-入库：NW-14-004 · 2026-12-27 · 奶蛙宇宙 v1.3.0 语音与视频补充批次
-
-说明：lin-alg/NaiLoong 的 README 仅对图片作社区共有说明，未单列音频许可；本站按非商业民间档案逐件署名，如权利人异议可联系下架。
+入库：NW-14-004 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,13 +1,14 @@
-奶蛙 · 川大奶蛙捧腹大笑
+川大奶蛙捧腹大笑
 
 穿着川大校队背心的奶蛙，捧着肚子放声大笑。
 
+角色：奶蛙（主体角色）
+分类：大笑藏馆（laugh-gallery）
 分辨率：1903×2203
 格式：JPG
 文件大小：268392 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙与川大的羁绊/川大奶蛙捧腹大笑.jpg
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙与川大的羁绊/川大奶蛙捧腹大笑.jpg
 原始文件：JPG · 268392 字节 · SHA-256 cd91db3f262051868dbf1f022d0987460d6d62719d024f0d65a7750a91999203
-入库：NW-2-024 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-2-021 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

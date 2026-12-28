@@ -1,0 +1,14 @@
+奶鲨
+
+奶鲨：黄色鲨鱼侧身游动，背鳍高耸、尾鳍分叉，腹部浅米色，绿圈大眼配微笑。
+
+角色：奶鲨（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：13742 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0313.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0313.jpg
+原始文件：JPG · SHA-256 efc6899cd4348e60a1f4a60c2a894f526100f5cc4fb496b0b8d65ef2f70c5991
+入库：NW-16-079 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

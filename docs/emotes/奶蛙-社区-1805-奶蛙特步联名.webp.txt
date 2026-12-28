@@ -1,0 +1,14 @@
+奶蛙特步联名
+
+奶蛙特步联名：奶蛙身体拉长成特步的 X 形标志，旁边是黑色书法体「特步」。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：1084×1068
+格式：WEBP
+文件大小：19938 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0248.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0248.jpg
+原始文件：JPG · SHA-256 d4b096b4b34dc15e36fec8d48c3467e35988f957d6a2201c52c016012791995d
+入库：NW-3-599 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

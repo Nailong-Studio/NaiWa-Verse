@@ -1,0 +1,14 @@
+蓝环奶章鱼
+
+蓝环奶章鱼：黄色章鱼张开八条腕足，身体布满蓝色圆环斑纹，圆头带绿圈大眼。
+
+角色：蓝环奶章鱼（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：38692 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0373.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0373.jpg
+原始文件：JPG · SHA-256 7e6e54f98a89e79a70ac3592968d9d3265a493b18a7758d5296c116776519540
+入库：NW-16-103 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+戴珍珠耳环的白发少女
+
+奶蛙版《戴珍珠耳环的少女》：白发少女披着蓝黄头巾、回眸望向画外，脸颊是奶蛙的黄色与绿圈大眼，耳垂挂着珍珠。
+
+角色：奶蛙（主体角色）
+分类：圣典名画（classic）
+分辨率：828×1102
+格式：WEBP
+文件大小：80648 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1348.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1348.jpg
+原始文件：JPG · SHA-256 78451dc932a57de31936d8e3791cfb2261fb4905577ffdabd9e2ebf7810493bc
+入库：NW-1-184 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

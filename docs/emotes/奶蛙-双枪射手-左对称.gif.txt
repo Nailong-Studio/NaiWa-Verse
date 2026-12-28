@@ -1,13 +1,14 @@
-奶蛙 · 双枪射手 · 左对称
+双枪射手 · 左对称
 
 双枪射手系列的左对称变体：奶蛙双手持枪向左侧展开。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：258×240
-格式：GIF 动图（保留原始文件字节）
+格式：GIF
 文件大小：1312029 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙双枪射手/左对称的奶蛙双枪射手.gif
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙双枪射手/左对称的奶蛙双枪射手.gif
 原始文件：GIF · 1312029 字节 · SHA-256 30d2ce754256ef9775891dd064fd26c7e12882389e9dd95d60203c672db0ad27
-入库：NW-3-082 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-090 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,13 +1,14 @@
-奶蛙 · 双枪射手 · 下对称
+双枪射手 · 下对称
 
 双枪射手系列的上下对称变体：奶蛙双手持枪，倒影一般向另一侧展开。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：258×240
-格式：GIF 动图（保留原始文件字节）
+格式：GIF
 文件大小：1386464 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙双枪射手/下对称的奶蛙双枪射手.gif
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙双枪射手/下对称的奶蛙双枪射手.gif
 原始文件：GIF · 1386464 字节 · SHA-256 465873a97d279ba626ecb4a81b8166c134f0b30a082fcb84157058080113982c
-入库：NW-3-077 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-085 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

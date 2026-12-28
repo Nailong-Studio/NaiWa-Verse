@@ -1,0 +1,14 @@
+奶鬣蜥
+
+奶鬣蜥：黄色鬣蜥四脚着地，颈背长着锯齿状冠棘，喉下有大垂肉，绿圈大眼望向前方。
+
+角色：奶鬣蜥（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：23114 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0273.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0273.jpg
+原始文件：JPG · SHA-256 8d24e6f3d61778c3d26ae8d30a2e906fa598f8c5f8633d9faffb0c04ed6d3ab0
+入库：NW-16-068 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

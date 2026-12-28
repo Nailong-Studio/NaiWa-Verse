@@ -1,13 +1,14 @@
-奶蛙 · 表情 · 愤怒模式
+表情 · 愤怒模式
 
 「愤怒模式」：红色皮肤、抬手抗议的奶蛙，是生活千姿百态模式系列的一员。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：986×986
 格式：JPG
 文件大小：153610 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙生活千姿百态/奶蛙-愤怒模式.jpg
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙生活千姿百态/奶蛙-愤怒模式.jpg
 原始文件：JPG · 153610 字节 · SHA-256 964399fac64583caa1e713ddee00ee0dee421a6798ef3b15a0de5599ce9942df
-入库：NW-3-071 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-079 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

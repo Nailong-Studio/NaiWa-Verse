@@ -1,0 +1,14 @@
+奶兔
+
+奶兔：黄色奶兔站在白底上，竖着两只长耳朵，背着圆肚皮，侧身看向镜头。
+
+角色：奶兔（奶家人 · 衍生）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：19254 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0397.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0397.jpg
+原始文件：JPG · SHA-256 3354f871cf11e8027c0897ff8e4d849da9c34695d61068ebdab3c0c922bcb4ac
+入库：NW-16-040 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,9 +1,14 @@
-奶蛙 · 平静模式
+表情 · 平静模式
 
 蓝色版本，侧身站着，绿眼看向远处，嘴闭着。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：1075×1075
 格式：WEBP
+文件大小：50346 字节
 来源：WencueCryforme/NaiWa-Universe（GitHub）
 许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
-用途：奶蛙艺术圣殿素材（Nailong-Studio/NaiWa-Verse）
+原始路径：—
+原始文件：—
+入库：NW-3-073 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

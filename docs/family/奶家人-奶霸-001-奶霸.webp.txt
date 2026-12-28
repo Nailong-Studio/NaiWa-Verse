@@ -1,0 +1,14 @@
+奶霸
+
+奶霸：披着金棕色战甲的奶霸直立站着，胸甲上镶着彩色宝石，神情严肃。
+
+角色：奶霸（奶家人 · 社群）
+分类：奶家人（family）
+分辨率：1086×1448
+格式：WEBP
+文件大小：65244 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0468.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0468.jpg
+原始文件：JPG · SHA-256 959544cd9270ade2c053c538a39a3d2e97259ad95d51fe0202746f641e04029e
+入库：NW-16-045 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

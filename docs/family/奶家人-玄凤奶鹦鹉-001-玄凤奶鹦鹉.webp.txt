@@ -1,0 +1,14 @@
+玄凤奶鹦鹉
+
+玄凤奶鹦鹉：黄色玄凤鹦鹉头顶翘起一撮羽冠，脸颊有橙色圆斑，双翅带灰白羽纹。
+
+角色：玄凤奶鹦鹉（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：21346 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0323.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0323.jpg
+原始文件：JPG · SHA-256 510b9a69d75f08272b2dc89ed4880a86c46fa7eef69ac397bc423e01bb09672e
+入库：NW-16-088 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

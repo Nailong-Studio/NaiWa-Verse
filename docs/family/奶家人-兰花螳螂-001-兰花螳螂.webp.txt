@@ -1,0 +1,14 @@
+兰花螳螂
+
+兰花螳螂：黄粉色螳螂的腿节宽大如花瓣，抬起前足立在白底上，通体带粉紫渐变。
+
+角色：兰花螳螂（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：24506 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0342.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0342.jpg
+原始文件：JPG · SHA-256 73c69252330d3bcf64122ed6df1a0b937496868b5e101f0b098c8ae0ffd96400
+入库：NW-16-096 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+奶鸡
+
+奶鸡：奶鸡正面站在浅色背景前，两只翅膀搭在圆肚皮上，头顶红鸡冠，神情认真。
+
+角色：奶鸡（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：1086×1448
+格式：WEBP
+文件大小：31702 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0462.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0462.jpg
+原始文件：JPG · SHA-256 a618588fe74ac5bf7dac7ea20a4acfae210448e5cc008a87fec459ec1d71b678
+入库：NW-16-043 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

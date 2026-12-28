@@ -1,0 +1,14 @@
+奶腕龙
+
+奶腕龙：黄色腕龙四脚站立，长脖子高高扬起，背上有浅橙斑纹，尾巴向后延伸。
+
+角色：奶腕龙（奶科生物）
+分类：奶家人（family）
+分辨率：1440×960
+格式：WEBP
+文件大小：17944 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0494.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0494.jpg
+原始文件：JPG · SHA-256 7c704c54e216a9dbe5a08f56ed23b7601e808d54e105787068208234aba9a1eb
+入库：NW-16-119 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

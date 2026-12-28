@@ -1,0 +1,14 @@
+燕山大学奶校徽
+
+黄白圆形校徽：外圈「YANSHAN UNIVERSITY 1920」，中央黄色三角形里是奶蛙侧脸剪影，下方印「燕山大学」。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：722×755
+格式：WEBP
+文件大小：40374 字节
+来源：lin-alg/NaiLoong（musemantic/7f4b87fbb04b7cb8494b626f51a0808754dcf38e/assets/memes/naiwa_0076.png）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/7f4b87fbb04b7cb8494b626f51a0808754dcf38e/assets/memes/naiwa_0076.png
+原始文件：PNG · SHA-256 3a16e354cd99b22b36bba595aaaefe2f45bc7f6ea282c511c64a6dcc138fb5a1
+入库：NW-16-014 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+奶蛋呆呆站立
+
+奶蛋呆呆站立：奶蛋正面立在浅色背景前，圆滚滚的浅黄色蛋形身体配绿圈大眼，神情放空。
+
+角色：奶蛋（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：1179×1152
+格式：WEBP
+文件大小：19086 字节
+来源：lin-alg/NaiLoong（musemantic/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0040.png）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0040.png
+原始文件：PNG · SHA-256 a22425b8fa3267440c12efb1218f6eeb1c66598fc0a38858e3a5495e4384e481
+入库：NW-16-001 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

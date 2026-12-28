@@ -1,0 +1,14 @@
+奶毒蜥
+
+奶毒蜥：黄色毒蜥四脚着地，身上布满深色斑点与疣粒，尾巴粗短。
+
+角色：奶毒蜥（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：41142 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0356.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0356.jpg
+原始文件：JPG · SHA-256 3e3d4ab5bfa12d3f7fdc9d014ce90f24de5cdc91f8bf0ce91c41de6611c17d26
+入库：NW-16-100 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

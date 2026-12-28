@@ -1,6 +1,6 @@
 # 奶蛙宇宙 · NAIWA VERSE
 
-**从一次 AI 误读开始的非官方档案馆：2189 件藏品、15 个星座、前世今生与全网搜集素材。**
+**从一次 AI 误读开始的非官方档案馆：2262 件藏品、16 个星座、前世今生与全网搜集素材。**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
 [![Mirror](https://img.shields.io/badge/mirror-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nailong-studio.github.io/NaiWa-Verse/)
@@ -23,8 +23,8 @@
 
 | 页面 | 路径 | 内容 |
 | --- | --- | --- |
-| 首页 · 星门 | `docs/index.html` | 奶蛙官网狂笑原片首屏循环、奶氏家族 17 张官方头像跑马灯（点头像深链到角色）、奶蛙游戏 12 款预览、搜索、十五星座索引、编年前瞻、最新入库 |
-| 星图 | `docs/atlas.html` | 十五星座全星图（可点击）、星座轨道陈列、档案条目、方格视图、热门检索、随机看一颗与全站检索 |
+| 首页 · 星门 | `docs/index.html` | 奶蛙官网狂笑原片首屏循环、奶氏家族 17 张官方头像跑马灯（点头像深链到角色）、奶蛙游戏 12 款预览、搜索、十六星座索引、编年前瞻、最新入库 |
+| 星图 | `docs/atlas.html` | 十六星座全星图（可点击）、星座轨道陈列、档案条目、方格视图、热门检索、随机看一颗与全站检索 |
 | 星体档案 | `docs/work.html?id=NW-1-037` | 大图 / 视频 / 音频、编号、来源、授权、登记卡与同星座推荐；复制档案链接、←/→ 切换同星座星体 |
 | 奶家人 | `docs/family.html` | 37 位奶家人、39 条关系：可拖拽物理星图（关系光粒流动）、角色档案与馆藏图；奶蛙官网狂笑原片自动循环/选片、官网背景复刻、原创星海 BGM、76 款游戏封面 + 3D 封面环绕转盘 + 6 张实拍 |
 | 前世今生 | `docs/history.html` | 2020 奶龙前史 → 2024.10.02 星野 AI 误读 → 2026.12 律师声明与图谱上线的十一个里程碑，每个节点标注证据强度与出处 |
@@ -35,7 +35,7 @@
 
 ## 素材总清单
 
-- **唯一事实源**：`docs/assets.json`（2189 件 · 15 个星座 · 每件含编号、标题、叙事、文件、缩略图、预览图、来源、授权、同名登记卡）
+- **唯一事实源**：`docs/assets.json`（2262 件 · 16 个星座 · 每件含编号、标题、叙事、文件、缩略图、预览图、来源、授权、同名登记卡）
 - **原图**：`docs/<星座目录>/`（与同名 `.txt` 登记卡一起）
 - **缩略图**：`docs/thumbs/`（最大 480px）
 - **预览图**：`docs/preview/`（最大 1600px，WebP）
@@ -53,7 +53,7 @@
 │   ├── official/                      ← 官网狂笑原片 / Poster / Logo / 官网实拍 / 原创 BGM / 76 款游戏封面与实拍
 │   ├── family/avatars/                ← 37 张角色头像（含 17 张官方家族头像）
 │   ├── nv.css  nv.js  stars.js  ← 样式、全站脚本、活星野（星尘指针物理）
-│   ├── assets.json       ← 2189 件总清单（唯一事实源）
+│   ├── assets.json       ← 2262 件总清单（唯一事实源）
 │   ├── preview/ thumbs/  ← 网页预览图与缩略图
 │   ├── classic/ art/ emotes/ poses/ poses-wall/ pet/ hd/ 4k/ mobile/
 │   ├── frames/ videos/ fan-videos/ audio/ assets/ laugh-gallery/   ← 原图 + 同名 .txt 登记卡
@@ -68,7 +68,7 @@
 
 ```bash
 python3 scripts/check_site.py
-# → 清单 2189 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
+# → 清单 2262 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
 # 本地预览
 python3 -m http.server 8765 --directory docs
 ```

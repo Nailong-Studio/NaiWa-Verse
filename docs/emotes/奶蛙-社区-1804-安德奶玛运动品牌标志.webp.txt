@@ -1,0 +1,14 @@
+安德奶玛运动品牌标志
+
+安德奶玛运动品牌标志：两只奶蛙伸展身体拼成 Under Armour 的交叠弧形标志，下方印着黑色「UNDER ARMOUR」。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：764×772
+格式：WEBP
+文件大小：15442 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0247.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0247.jpg
+原始文件：JPG · SHA-256 368b50e55b664b4e9763fd31709c819b0f38e062af02dfaa2085c7e8833ccf06
+入库：NW-3-598 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

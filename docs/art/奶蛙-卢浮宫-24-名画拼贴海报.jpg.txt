@@ -1,13 +1,14 @@
-奶蛙 · 卢浮宫 24 名画拼贴海报
+卢浮宫 24 名画拼贴海报
 
 24 幅奶蛙名画拼成的一张合集海报（nit5607/naiwa-art-style）。
 
+角色：奶蛙（主体角色）
+分类：艺术场景（art）
 分辨率：2450×1522
 格式：JPG
 文件大小：1218761 字节
 来源：https://github.com/nit5607/naiwa-art-style/blob/main/showcase/banner_louvre_24.jpg
-作者 / 投稿：@nit5607
-许可：MIT（仓库 LICENSE）。
+许可：MIT
 原始路径：showcase/banner_louvre_24.jpg
 原始文件：JPG · 1218761 字节 · SHA-256 f0ae832111e07e9d1e5a46d2a8855921fbab1d889b8ba7f9f3f56f7e84b25b1d
-入库：NW-7-052 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-7-052 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

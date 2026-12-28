@@ -1,9 +1,14 @@
-奶蛙 · 天使模式
+表情 · 天使模式
 
 头顶金环、背生白翼，双手合十。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：1080×1078
 格式：WEBP
+文件大小：55242 字节
 来源：WencueCryforme/NaiWa-Universe（GitHub）
 许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
-用途：奶蛙艺术圣殿素材（Nailong-Studio/NaiWa-Verse）
+原始路径：—
+原始文件：—
+入库：NW-3-071 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+奶龙本龙
+
+奶龙本龙（生肖龙）：黄色小龙直立，头顶一对小角、背生背棘、拖着长尾巴，抬起一只手微笑。
+
+角色：奶龙（原型角色）
+分类：奶家人（family）
+分辨率：720×720
+格式：WEBP
+文件大小：13490 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1760.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1760.jpg
+原始文件：JPG · SHA-256 5e8ff74dc8ad28f747f69e81a0626f3ecb038b7c8f03493e076d454361e97c5e
+入库：NW-16-052 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

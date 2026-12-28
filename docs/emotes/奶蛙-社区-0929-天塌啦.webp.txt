@@ -1,0 +1,14 @@
+天塌啦
+
+奶蛙穿粉色蕾丝女仆裙，双手高举过头、张大嘴作惊慌呼喊状，白色背景无文字。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：881×1600
+格式：WEBP
+文件大小：119294 字节
+来源：https://github.com/musemantic/NaiLoong/blob/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_1125.jpg
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：assets/memes/naiwa_1125.jpg
+原始文件：JPG · 281365 字节 · SHA-256 eb3582c61eb033f4dc606c53a93231e3dcf55108e240f2e5831f0961ef5910ca
+入库：NW-3-005 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

@@ -1,0 +1,14 @@
+中国海洋大学奶校徽（发光蓝蛙）
+
+模糊发光效果的蓝色奶蛙正面站立，双手举在身侧，肚皮上印着圆形中国海洋大学校徽（可见「1924」与校名），浅色背景带细网格纹。
+
+角色：奶校徽（高校奶校徽二创）
+分类：奶家人（family）
+分辨率：540×531
+格式：GIF
+文件大小：2031461 字节
+来源：lin-alg/NaiLoong（musemantic/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0039.gif）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0039.gif
+原始文件：GIF · SHA-256 f9cc0e7b396489496ca99de5577335aeb05b5f9e90d2582b8da1943a8054e2a3
+入库：NW-16-029 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

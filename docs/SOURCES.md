@@ -387,3 +387,20 @@ NaiwaPixel 为[像素奶蛙数字博物馆](https://naiwapixel.github.io/)的「
 - **选片台**：候选 3 段——官网原片（默认，720×1122 / 17.5s / 790 KB）、馆藏高清版 `cand-laugh-hd.mp4`（由 `videos/奶蛙-大笑.mp4` HEVC 1080×1474 转 H.264 720×982 / 15.4s / 1.1 MB，原片来自奶蛙艺术圣殿 NW-12-005）、社区短片 `fan-videos/奶蛙-爆笑短片.mp4`（WencueCryforme/NaiWa-Universe，MIT，480×600 / 14.2s）；选择存 localStorage。官网原片与 NW-12-005 为同一套动画，官网版不重复入 assets.json。
 - **原创 BGM**：`docs/official/bgm-cosmic-giggle.m4a`《星海狂笑》——text_to_music 生成（初始 m4a 152s / 193 kbps / 3.68 MB），ffmpeg 以首尾 2s 交叉淡化制成 150s 无缝循环（AAC 128k / 2.44 MB）；不含第三方采样。`family.html` 右下角固定 BGM 开关；受浏览器自动播放策略限制，首次点击/触摸页面后开始播放（音量 0.42），可随时开关并记忆；`prefers-reduced-motion` 下不自动播放；开启视频原声时 BGM 自动降到 0.12。
 - **门禁/文档**：`assets.json` version 1.5.0，馆藏仍 2189 件；`VERSION` v1.5.0；CHANGELOG / README / README.zh-CN / DUPLICATES / history.html 同步；新增 `docs/official/README.md` 记录逐项来源与许可。
+
+---
+
+## 第十五批（v1.11.0，2026-12-28）：全库审计 + lin-alg/NaiLoong `others` 补录 77 件
+
+- **范围**：把 [lin-alg/NaiLoong](https://github.com/lin-alg/NaiLoong) 的 `data/{naiwa,naidan,nai-emblem,others}/{static,animated}.json` 全部 1830 条与馆藏逐条比对（原始路径 + 标题 + dHash），发现此前只收了 `others` 116 件里的 33 件、`naiwa` 1684 件里 1666 件。
+- **`naiwa` 缺 18 件复核**：16 件与现有馆藏 dHash=0/2（重复图，原批次去重跳过），2 件含绳套/自缢暗示（安全口径不收），**不补录**。
+- **`others` 缺 83 件**：全部从 `raw.githubusercontent.com/<owner>/NaiLoong/<commit>/...` 下载复核；剔除 6 件非奶蛙/非奶家人（恶搞之家奶易丝、猫娘女仆装奶龙、奶蛙幻化成人类少女、奶莉的诱惑、奶莉坐在树上、脚踩开壳张嘴就吃 GIF），**入库 77 件**：
+  - 奶科生物 54 种（奶守宫…奶斗鱼等，每件一个独立角色名）；
+  - 奶狗（摇尾巴）、奶鱼（鱼长腿了、奶鱼钢管舞 GIF）、奶马（奶马抬蹄）、奶蛇（蛇形走位）、奶霸（我是奶蛙他哥——奶霸）；
+  - 奶龙 2 件（奶龙扮蛙，身价过亿；奶龙 8 EE6）；
+  - 品牌拟物梗 15 件（安德奶玛、特步、阿迪达、鸿星尔克、PUMA、回力、耐克、李宁、始祖鸟、ANTA、奶汽平台、克苏鲁蛙、奶味GPT、deepmilk 黄/蓝字版）；
+  - 奶蛙版《戴珍珠耳环的白发少女》1 件归 `classic`。
+- **格式与体积**：静态图统一转 WebP（长边 ≤1600、质量 85），GIF 保留原始字节；每件另出 480 缩略图、GIF 首帧预览、同名 `.txt` 登记卡（原始路径、原始 SHA-256、许可）。
+- **许可**：同上批 lin 社区共有说明（署名可用、商用需原作者同意），逐件标注 `lin-alg/NaiLoong（@Musemantic 投稿）`；站方为非商业民间档案馆。
+- **其他仓库复查**：WencueCryforme/NaiWa-Universe 63 个媒体中 49 件字节一致、12 件为现有馆藏的同图重压缩或 dHash≤1 变体、2 件 favicon；nit5607/naiwa-art-style 28 件全部字节一致；无新增。naiwa.meme 198 件中大量为「仅本站展示」的用户投稿，MIT/CC 子集未获批量清单，不按仓库批量搬运。
+- **去重与身份审计**：详见 `docs/DUPLICATES.md`、`docs/AUDIT.md`。

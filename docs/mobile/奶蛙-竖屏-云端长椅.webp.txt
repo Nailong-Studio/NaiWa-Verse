@@ -1,6 +1,14 @@
-奶蛙-竖屏-云端长椅 · 奶蛙艺术圣殿 · 手机壁纸
+竖屏 · 云端长椅
 
 坐在云海上的长椅上，脚下是云。
 
-1080×1936 · WEBP · 来源：junjunya2020/nailegewa（MIT，作者 junjunya2020） · 用途：奶蛙壁纸插件内置素材（Nailong-Studio/naiwa-wallpaper）
+角色：奶蛙（主体角色）
+分类：手机壁纸（mobile）
+分辨率：1080×1936
+格式：WEBP
+文件大小：83068 字节
+来源：junjunya2020/nailegewa（MIT，作者 junjunya2020） · 用途：奶蛙壁纸插件内置素材（Nailong-Studio/naiwa-wallpaper）
 许可：MIT（本仓库自制）
+原始路径：—
+原始文件：—
+入库：NW-10-002 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

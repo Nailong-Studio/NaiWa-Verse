@@ -1,13 +1,14 @@
-奶蛙 · 邪恶坏笑的对称奶蛙
+邪恶坏笑的对称奶蛙
 
 对称生活系列：奶蛙眯起眼睛，露出邪恶坏笑。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：396×370
 格式：JPG
 文件大小：23987 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙的对称生活/邪恶坏笑的对称奶蛙.gif
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙的对称生活/邪恶坏笑的对称奶蛙.gif
 原始文件：JPG · 23987 字节 · SHA-256 2cf60e1f9b7507682d18290983264ac2bab790e77c73469048ea1b6b1e9bd7e9
-入库：NW-3-097 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-105 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

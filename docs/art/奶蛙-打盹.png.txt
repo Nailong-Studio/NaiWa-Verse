@@ -1,7 +1,14 @@
-奶蛙-打盹 · 奶蛙艺术圣殿 · 艺术场景
+打盹
 
 缩成一团，眼睛闭着。
 
+角色：奶蛙（主体角色）
+分类：艺术场景（art）
+分辨率：1254×1254
+格式：PNG
+文件大小：621703 字节
 来源：TarelX/Milk-Frog（MIT）· https://github.com/TarelX/Milk-Frog/blob/main/assets/generated/young/sleep.png
-版权：Copyright © 2026 Ti（TarelX/Milk-Frog，MIT）。
-许可：MIT；奶蛙为民间二创形象，如权利人认为不宜收录，请开 Issue，我们会下架。
+许可：MIT
+原始路径：—
+原始文件：—
+入库：NW-7-006 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

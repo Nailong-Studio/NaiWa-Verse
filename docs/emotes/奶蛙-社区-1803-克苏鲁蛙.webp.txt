@@ -1,0 +1,14 @@
+克苏鲁蛙
+
+克苏鲁蛙：幽暗洞穴水边，一只巨大的奶蛙被绿色触手环绕，身旁依偎着两只小奶蛙，蓝色冷光映着水面。
+
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
+分辨率：1260×1260
+格式：WEBP
+文件大小：83254 字节
+来源：lin-alg/NaiLoong（@Musemantic 投稿）（musemantic/fdf22af63ff88e4d3ae6c7532721e6970a0b1579/assets/memes/naiwa_0236.png）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/fdf22af63ff88e4d3ae6c7532721e6970a0b1579/assets/memes/naiwa_0236.png
+原始文件：PNG · SHA-256 7f5fedf2bf4c26e33660573d6a7783009b4e96b9c121dbc60e14e816412c83f3
+入库：NW-3-597 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

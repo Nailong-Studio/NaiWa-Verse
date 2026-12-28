@@ -1,0 +1,14 @@
+奶水豚
+
+奶水豚：圆润的黄色水豚四脚站在白底上，耳朵小而圆，侧身望向左边。
+
+角色：奶水豚（奶科生物）
+分类：奶家人（family）
+分辨率：1024×1024
+格式：WEBP
+文件大小：16462 字节
+来源：lin-alg/NaiLoong（musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0399.jpg）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/3e3fd29900986aef2d65c19f537d42212c281b1b/assets/memes/naiwa_0399.jpg
+原始文件：JPG · SHA-256 8508a3bb2317a10459fcb99279b8b7567db49970db325e8f454670b2ec3c4e40
+入库：NW-16-041 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

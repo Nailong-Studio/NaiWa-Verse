@@ -1,13 +1,14 @@
-奶蛙 · 双枪射手 · 右对称吐烟
+双枪射手 · 右对称吐烟
 
 双枪射手系列的右对称变体：双枪抬起，枪口吐出细烟。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：258×240
-格式：GIF 动图（保留原始文件字节）
+格式：GIF
 文件大小：427965 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙双枪射手/右对称的奶蛙双枪射手吐烟.gif
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙双枪射手/右对称的奶蛙双枪射手吐烟.gif
 原始文件：GIF · 427965 字节 · SHA-256 affaee376253f7a6f9b9cec8e7dd44d01d8895cb47b115892cadd0839b7d4ecb
-入库：NW-3-079 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-087 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

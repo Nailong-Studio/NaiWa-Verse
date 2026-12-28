@@ -1,0 +1,14 @@
+奶鼠挥手打招呼
+
+奶鼠挥手打招呼：奶鼠站在棕色背景前，竖着圆圆的大耳朵，一只手举起挥手，身后拖着细长尾巴。
+
+角色：奶鼠（奶家人 · 核心）
+分类：奶家人（family）
+分辨率：512×512
+格式：WEBP
+文件大小：25584 字节
+来源：lin-alg/NaiLoong（musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0262.png）
+许可：社区共有（lin-alg/NaiLoong；署名可用 · 商用需原作者同意）
+原始路径：musemantic/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0262.png
+原始文件：PNG · SHA-256 14e2c6ea1742a6476469b88072fa7a74e4dc8f728d0896fbd6449048dc3c4503
+入库：NW-16-035 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次

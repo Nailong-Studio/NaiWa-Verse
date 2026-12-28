@@ -1,8 +1,8 @@
 {
- "version": "1.4.0",
- "updated": "2026-12-27",
+ "version": "1.5.0",
+ "updated": "2026-12-28",
  "title": "奶家人关系图谱",
- "intro": "奶蛙不是一只蛙在战斗：2026 年网友围绕它造出了“奶家人”。这里有 37 位成员、39 条关系、官方家族头像与馆藏图片，点击任意成员查看关系与画廊。",
+ "intro": "奶蛙不是一只蛙在战斗：2026 年网友围绕它造出了“奶家人”。关系星图收录 37 位核心成员、39 条关系；另有 54 种奶科生物与全部 123 件奶家人 / 奶校徽 / 奶龙馆藏，收在星图「奶家人」星座（NW-16），点击任意成员查看关系与画廊。",
  "nodes": [
   {
    "id": "naiwa",
@@ -23,15 +23,15 @@
     "NW-1-040",
     "NW-1-057",
     "NW-1-015",
-    "NW-2-002",
-    "NW-2-014",
-    "NW-2-023",
-    "NW-2-024",
-    "NW-2-025",
-    "NW-3-001",
-    "NW-3-008",
-    "NW-3-063",
-    "NW-3-067",
+    "NW-2-001",
+    "NW-2-013",
+    "NW-2-020",
+    "NW-2-021",
+    "NW-2-022",
+    "NW-3-009",
+    "NW-3-016",
+    "NW-3-071",
+    "NW-3-075",
     "NW-7-005",
     "NW-7-002",
     "NW-7-049",
@@ -77,11 +77,13 @@
    ],
    "avatar": "family/avatars/nailong.webp",
    "gallery": [
-    "NW-3-620",
-    "NW-3-642",
-    "NW-2-025"
+    "NW-16-030",
+    "NW-16-052",
+    "NW-2-022",
+    "NW-16-064",
+    "NW-16-069"
    ],
-   "galleryTotal": 3,
+   "galleryTotal": 5,
    "hasMore": false,
    "aliases": [
     "奶龙本龙"
@@ -118,16 +120,16 @@
    "avatar": "family/avatars/xiao-naiwa.webp",
    "gallery": [
     "NW-1-149",
-    "NW-3-008",
-    "NW-3-022",
-    "NW-3-029",
-    "NW-3-084",
-    "NW-3-093",
-    "NW-3-094",
-    "NW-3-095",
+    "NW-3-016",
+    "NW-3-030",
+    "NW-3-037",
+    "NW-3-092",
+    "NW-3-101",
+    "NW-3-102",
+    "NW-3-103",
     "NW-7-002",
     "NW-7-060",
-    "NW-7-1024"
+    "NW-7-1023"
    ],
    "galleryTotal": 11,
    "hasMore": false,
@@ -164,15 +166,15 @@
    ],
    "avatar": "family/avatars/naidan.webp",
    "gallery": [
-    "NW-3-031",
-    "NW-3-590",
-    "NW-3-591",
-    "NW-3-592",
-    "NW-3-593",
-    "NW-3-594",
-    "NW-3-595",
-    "NW-3-596",
-    "NW-7-1083"
+    "NW-3-039",
+    "NW-16-001",
+    "NW-16-002",
+    "NW-16-003",
+    "NW-16-004",
+    "NW-16-005",
+    "NW-16-006",
+    "NW-16-007",
+    "NW-16-061"
    ],
    "galleryTotal": 9,
    "hasMore": false,
@@ -209,9 +211,9 @@
    ],
    "avatar": "family/avatars/naishu.webp",
    "gallery": [
-    "NW-3-625",
-    "NW-3-637",
-    "NW-3-645"
+    "NW-16-035",
+    "NW-16-047",
+    "NW-16-055"
    ],
    "galleryTotal": 3,
    "hasMore": false,
@@ -281,10 +283,11 @@
    ],
    "avatar": "family/avatars/naigou.webp",
    "gallery": [
-    "NW-3-624",
-    "NW-3-643"
+    "NW-16-034",
+    "NW-16-053",
+    "NW-16-114"
    ],
-   "galleryTotal": 2,
+   "galleryTotal": 3,
    "hasMore": false,
    "aliases": [],
    "external": [
@@ -419,10 +422,10 @@
    ],
    "avatar": "family/avatars/naiji.webp",
    "gallery": [
-    "NW-3-619",
-    "NW-3-623",
-    "NW-3-633",
-    "NW-3-646"
+    "NW-3-596",
+    "NW-16-033",
+    "NW-16-043",
+    "NW-16-056"
    ],
    "galleryTotal": 4,
    "hasMore": false,
@@ -496,7 +499,7 @@
    ],
    "avatar": "family/avatars/naimao.webp",
    "gallery": [
-    "NW-3-621"
+    "NW-16-031"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -532,9 +535,11 @@
    ],
    "avatar": "family/avatars/naiyu.webp",
    "gallery": [
-    "NW-3-649"
+    "NW-16-059",
+    "NW-16-107",
+    "NW-16-123"
    ],
-   "galleryTotal": 1,
+   "galleryTotal": 3,
    "hasMore": false,
    "aliases": [],
    "external": [
@@ -703,9 +708,10 @@
    ],
    "avatar": "family/avatars/naiba.webp",
    "gallery": [
-    "NW-3-635"
+    "NW-16-045",
+    "NW-16-063"
    ],
-   "galleryTotal": 1,
+   "galleryTotal": 2,
    "hasMore": false,
    "aliases": [],
    "external": [
@@ -738,8 +744,8 @@
    ],
    "avatar": "family/avatars/naitu.webp",
    "gallery": [
-    "NW-3-630",
-    "NW-3-640"
+    "NW-16-040",
+    "NW-16-050"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -841,28 +847,28 @@
    ],
    "avatar": "family/avatars/naixiaohui.webp",
    "gallery": [
-    "NW-3-597",
-    "NW-3-598",
-    "NW-3-599",
-    "NW-3-600",
-    "NW-3-601",
-    "NW-3-602",
-    "NW-3-603",
-    "NW-3-604",
-    "NW-3-605",
-    "NW-3-606",
-    "NW-3-607",
-    "NW-3-608",
-    "NW-3-609",
-    "NW-3-610",
-    "NW-3-611",
-    "NW-3-612",
-    "NW-3-613",
-    "NW-3-614",
-    "NW-3-615",
-    "NW-3-616",
-    "NW-3-617",
-    "NW-3-618"
+    "NW-16-008",
+    "NW-16-009",
+    "NW-16-010",
+    "NW-16-011",
+    "NW-16-012",
+    "NW-16-013",
+    "NW-16-014",
+    "NW-16-015",
+    "NW-16-016",
+    "NW-16-017",
+    "NW-16-018",
+    "NW-16-019",
+    "NW-16-020",
+    "NW-16-021",
+    "NW-16-022",
+    "NW-16-023",
+    "NW-16-024",
+    "NW-16-025",
+    "NW-16-026",
+    "NW-16-027",
+    "NW-16-028",
+    "NW-16-029"
    ],
    "galleryTotal": 22,
    "hasMore": false,
@@ -897,7 +903,7 @@
    ],
    "avatar": "family/avatars/naihaitun.webp",
    "gallery": [
-    "NW-3-650"
+    "NW-16-060"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -933,8 +939,8 @@
    ],
    "avatar": "family/avatars/naijing.webp",
    "gallery": [
-    "NW-3-622",
-    "NW-7-1084"
+    "NW-16-032",
+    "NW-16-062"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -969,8 +975,8 @@
    ],
    "avatar": "family/avatars/naigui.webp",
    "gallery": [
-    "NW-3-626",
-    "NW-3-634"
+    "NW-16-036",
+    "NW-16-044"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -1005,8 +1011,8 @@
    ],
    "avatar": "family/avatars/naiqie.webp",
    "gallery": [
-    "NW-3-629",
-    "NW-3-636"
+    "NW-16-039",
+    "NW-16-046"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -1041,7 +1047,7 @@
    ],
    "avatar": "family/avatars/naishuitun.webp",
    "gallery": [
-    "NW-3-631"
+    "NW-16-041"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1076,7 +1082,7 @@
    ],
    "avatar": "family/avatars/naiyangtuo.webp",
    "gallery": [
-    "NW-3-628"
+    "NW-16-038"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1111,7 +1117,7 @@
    ],
    "avatar": "family/avatars/naihu.webp",
    "gallery": [
-    "NW-3-632"
+    "NW-16-042"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1147,9 +1153,10 @@
    ],
    "avatar": "family/avatars/naishe.webp",
    "gallery": [
-    "NW-3-627"
+    "NW-16-037",
+    "NW-16-122"
    ],
-   "galleryTotal": 1,
+   "galleryTotal": 2,
    "hasMore": false,
    "aliases": [],
    "external": [
@@ -1181,9 +1188,10 @@
    ],
    "avatar": "family/avatars/naima.webp",
    "gallery": [
-    "NW-3-638"
+    "NW-16-048",
+    "NW-16-121"
    ],
-   "galleryTotal": 1,
+   "galleryTotal": 2,
    "hasMore": false,
    "aliases": [],
    "external": [
@@ -1215,7 +1223,7 @@
    ],
    "avatar": "family/avatars/nainiu.webp",
    "gallery": [
-    "NW-3-639"
+    "NW-16-049"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1249,7 +1257,7 @@
    ],
    "avatar": "family/avatars/naizhu.webp",
    "gallery": [
-    "NW-3-641"
+    "NW-16-051"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1283,7 +1291,7 @@
    ],
    "avatar": "family/avatars/naihou.webp",
    "gallery": [
-    "NW-3-644"
+    "NW-16-054"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1317,7 +1325,7 @@
    ],
    "avatar": "family/avatars/naihu-tiger.webp",
    "gallery": [
-    "NW-3-647"
+    "NW-16-057"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1351,7 +1359,7 @@
    ],
    "avatar": "family/avatars/naiyang.webp",
    "gallery": [
-    "NW-3-648"
+    "NW-16-058"
    ],
    "galleryTotal": 1,
    "hasMore": false,

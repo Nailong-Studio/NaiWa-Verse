@@ -1,13 +1,14 @@
-奶蛙 · 功夫奶蛙在线请战
+功夫奶蛙在线请战
 
 功夫奶蛙摆出架势，在线向屏幕那头请战。
 
+角色：奶蛙（主体角色）
+分类：表情收藏（emotes）
 分辨率：581×581
 格式：JPG
 文件大小：28132 字节
 来源：https://github.com/WencueCryforme/NaiWa-Universe/blob/main/dist/meme/奶蛙的日常生活/功夫奶蛙在线请战.jpg
-作者 / 投稿：@WencueCryforme
-许可：MIT；WencueCryforme/NaiWa-Universe 的 COPYRIGHT 声明奶蛙为粉丝二创形象，不属于任何个人。
+许可：MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）
 原始路径：dist/meme/奶蛙的日常生活/功夫奶蛙在线请战.jpg
 原始文件：JPG · 28132 字节 · SHA-256 be9b06cbd4df13b35340ce8516fecc9a2e1dde62b2f589dd29a88dd77e27d10c
-入库：NW-3-086 · 2026-12-27 · 奶蛙宇宙 v1.2.0 全网表情库批次
+入库：NW-3-094 · 2026-12-28 · 奶蛙宇宙 v1.11.0 全库审计重构批次
