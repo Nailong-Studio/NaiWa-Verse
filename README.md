@@ -3,7 +3,6 @@
 **A fan-run archive that started with one AI misread: 2262 assets, 16 constellations, an origin chronicle and a provenance ledger.**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
-[![Mirror](https://img.shields.io/badge/mirror-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nailong-studio.github.io/NaiWa-Verse/)
 [![Stars](https://img.shields.io/github/stars/Nailong-Studio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/Nailong-Studio/NaiWa-Verse/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -32,7 +31,7 @@ Eight pages ship in `docs/`:
 | External Link Ledger | `docs/links.html` | 63 off-site links: Bilibili films, fan animation, clay/craft UP creators, Douyin / Xiaohongshu shares, GIF & meme archives — links only |
 | Naiwa Circle | `docs/friends.html` | 216 Naiwa / Nailong GitHub friends across 8 circles: local avatars + GitHub preview cards, circle filters, search, sort, random visit, `?id=owner/repo` deep-linked profile modal; metadata only, with self-submit / removal issue forms and a weekly candidates workflow |
 
-Fully static, zero build step, zero external CDN dependencies; self-hosted woff2 font subsets. Site-wide 3D perspective starfield, pointer-driven 3D card tilt and scroll reveals; the homepage hero loops the official Milky Frog laugh video, highlights “奶蛙” in frog yellow, every page header and favicon/PWA icon uses the official Milky Frog face, and the homepage adds a 12-game cover wall, and every page has a ⌘K/Ctrl+K quick-search palette (stars, family, circle, links, pages) plus a mobile search button; a visible “✦ 动效” switch (bottom-right) controls motion instead of silently following OS reduced-motion. The GitHub Pages URL is a lightweight redirect (` .github/pages-mirror/ `) to the Cloudflare Pages primary.
+Fully static, zero build step, zero external CDN dependencies; self-hosted woff2 font subsets. Site-wide 3D perspective starfield, pointer-driven 3D card tilt and scroll reveals; the homepage hero loops the official Milky Frog laugh video, highlights “奶蛙” in frog yellow, every page header and favicon/PWA icon uses the official Milky Frog face, and the homepage adds a 12-game cover wall, and every page has a ⌘K/Ctrl+K quick-search palette (stars, family, circle, links, pages) plus a mobile search button; a visible “✦ 动效” switch (bottom-right) controls motion instead of silently following OS reduced-motion.
 
 ## Single source of truth
 

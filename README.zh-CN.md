@@ -3,7 +3,6 @@
 **从一次 AI 误读开始的非官方档案馆：2262 件藏品、16 个星座、前世今生与全网搜集素材。**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
-[![Mirror](https://img.shields.io/badge/mirror-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nailong-studio.github.io/NaiWa-Verse/)
 [![Stars](https://img.shields.io/github/stars/Nailong-Studio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/Nailong-Studio/NaiWa-Verse/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -32,7 +31,7 @@
 | 外链总账 | `docs/links.html` | 63 条站外链接：B 站原创动画、手书、橡皮泥/黏土手工 UP 主、抖音/小红书分享与 GIF 图库入口，支持关键词 + 平台联合检索 |
 | 奶蛙朋友圈 | `docs/friends.html` | 216 位奶蛙 / 奶龙 GitHub 朋友、8 个圈子：本地头像 + GitHub 预览卡、圈子筛选、搜索、排序、随机串门、`?id=owner/repo` 深链名片弹窗；只收名片与链接，不搬代码；含自荐 / 认领 / 下架 Issue 表单与每周自动候选 |
 
-全站纯静态、无构建步骤、无外部 CDN 依赖；字体为自托管 woff2 子集。任意页面可用 **⌘K / Ctrl+K** 唤起全站快速搜索面板（星体 / 奶家人 / 朋友圈 / 外链 / 页面），手机顶栏也有搜索按钮；前世今生带粘性章节跳转条。全站带透视 3D 星海、卡片 3D 指针倾斜与滚动入场；2026-12-28 起首页首屏直接循环奶蛙官网狂笑原片、标题奶蛙黄高亮、全站导航与 favicon/PWA 图标换奶蛙官方头像 Logo；首页另有 12 款奶蛙游戏墙、⌘K/Ctrl+K 搜索快捷键；右下角「✦ 动效」开关由站内显式控制（默认开，不再被系统「减少动态效果」一键停掉）。GitHub Pages 只保留轻量跳转页（`.github/pages-mirror/`），主站以 Cloudflare Pages 为准。
+全站纯静态、无构建步骤、无外部 CDN 依赖；字体为自托管 woff2 子集。任意页面可用 **⌘K / Ctrl+K** 唤起全站快速搜索面板（星体 / 奶家人 / 朋友圈 / 外链 / 页面），手机顶栏也有搜索按钮；前世今生带粘性章节跳转条。全站带透视 3D 星海、卡片 3D 指针倾斜与滚动入场；2026-12-28 起首页首屏直接循环奶蛙官网狂笑原片、标题奶蛙黄高亮、全站导航与 favicon/PWA 图标换奶蛙官方头像 Logo；首页另有 12 款奶蛙游戏墙、⌘K/Ctrl+K 搜索快捷键；右下角「✦ 动效」开关由站内显式控制（默认开，不再被系统「减少动态效果」一键停掉）。主站以 Cloudflare Pages 为准。
 
 ## 素材总清单
 
