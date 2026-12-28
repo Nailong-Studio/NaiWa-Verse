@@ -41,6 +41,8 @@ jobs:
           st, d = cf('GET', '/pages/projects?per_page=100')
           projects = [p.get('name') for p in (d.get('result', []) if isinstance(d, dict) else [])]
           print('HTTP', st, 'PROJECTS', projects)
+          if st != 200:
+              print('ERROR_DETAIL', str(d)[:500])
           for name in ['nailoong-universe', 'nailoong-wallpaper']:
               if name not in projects:
                   print('MISSING', name)
