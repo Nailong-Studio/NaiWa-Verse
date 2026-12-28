@@ -1,5 +1,11 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.12.2（2026-12-28）· 朋友圈清理已删除旧仓 + 本家主页刷新
+
+- **移除旧名片**：`Nailong-Studio/NaiWa-NewTab` 已并入壁纸仓 `extension/` 并删除旧仓库；奶蛙朋友圈移除该条名片并清理其头像/预览图，朋友 216 → **215**（本家 4 → 3），作者仍 202；`friends.json`、`friends.html` 静态数、首页 `#circle`、`manifest.webmanifest`、README 中英文同步。
+- **本家主页 & 描述刷新**：`NaiWa-Wallpaper` 主页改为 `https://naiwawallpaper.pages.dev/`，`NaiWa-Verse` 主页改为 `https://naiwa-verse.pages.dev/`；宇宙仓库描述从旧 408 件更新为 2262 件 / 16 星座 / 215 位朋友圈；两个仓库 topics 同步为当前主题。
+- 馆藏 2262 件与 16 星座不变；`check_site.py` PASS。
+
 ## v1.12.1（2026-12-28）· 奶蛙朋友圈主题复核：移除 1 条泛青蛙项目
 
 - **主题复核**：邀请前逐条复核 217 位朋友的仓库 README / 描述，移除 `Xalzeroph/MilkyFrogs`——README 只写 Milky Frogs / GitHub Profile SVG，与奶蛙、Naiwa、奶龙无明确关联；清理其头像与预览图 2 个文件。其余 216 位均有明确关联（包括需读 README 才能确认的奶蛙语音采样工作台、奶蛙动作识别、奶蛙表情飞书面板等，已逐一核对）。
