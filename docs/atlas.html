@@ -53,9 +53,9 @@
   <div class="filters-r">
     <label class="atlas-search">
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg>
-      <input id="q" type="search" placeholder="搜索 2262 颗星体：编号 / 标题 / 出处…" aria-label="搜索星体" autocomplete="off">
+      <input id="q" type="search" placeholder="搜索 2262 颗星体、作者、出处…" aria-label="搜索星体" autocomplete="off">
     </label>
-    <div class="viewtog" id="viewtog"><span data-view="orbit" class="on">星图视图</span><span data-view="grid">方格视图</span></div>
+    <div class="viewtog" id="viewtog" role="group" aria-label="切换浏览视图"><button type="button" data-view="orbit" class="on" aria-pressed="true">星图视图</button><button type="button" data-view="grid" aria-pressed="false">方格视图</button></div>
   </div>
 </div>
 
@@ -132,12 +132,14 @@
   const $=id=>document.getElementById(id);
   const qs=NV.qs();
   const initQ=(qs.get('q')||'').trim();
+  const initZone=(qs.get('zone')||'').trim();
   const initType=(['all','image','gif','video','audio'].indexOf(qs.get('type')||'')>=0 ? qs.get('type') : 'all');
+  const initView=(qs.get('view')||'').trim();
   const state={
-    zone: qs.get('zone') || 'classic',
+    zone: initZone || 'classic',
     type: initType,
     q: initQ,
-    view: (initQ || initType!=='all') ? 'grid' : 'orbit',
+    view: initView==='grid' ? 'grid' : (initQ ? 'grid' : (initZone ? 'orbit' : (initType!=='all' ? 'grid' : 'orbit'))),
     recordLimit: 12,
     gridLimit: 24
   };
@@ -272,7 +274,7 @@
   // ---------- state switches ----------
   function syncChrome(){
     document.querySelectorAll('#chips .chip').forEach(c=>c.classList.toggle('on',c.dataset.type===state.type));
-    document.querySelectorAll('#viewtog span').forEach(s=>s.classList.toggle('on',s.dataset.view===state.view));
+    document.querySelectorAll('#viewtog button').forEach(s=>{ const on=s.dataset.view===state.view; s.classList.toggle('on',on); s.setAttribute('aria-pressed',String(on)); });
     $('orbitView').classList.toggle('hidden', state.view!=='orbit');
     $('gridView').classList.toggle('hidden', state.view!=='grid');
     const q=$('q'); if(q.value!==state.q) q.value=state.q;
@@ -338,12 +340,12 @@
         const gv=document.getElementById('gridView'); if(gv) gv.scrollIntoView({behavior:NV.motion?'smooth':'auto', block:'start'});
       }));
       const rb=document.getElementById('randomStar');
-      if(rb) rb.addEventListener('click',()=>{ const pool=M.items.filter(it=>state.type==='all'||it.type===state.type); if(pool.length){ location.href=NV.workUrl(pool[Math.floor(Math.random()*pool.length)]); } });
+      if(rb) rb.addEventListener('click',()=>{ const pool=M.items.filter(it=>(state.view!=='orbit'||it.category===state.zone)&&(state.type==='all'||it.type===state.type)); if(pool.length){ location.href=NV.workUrl(pool[Math.floor(Math.random()*pool.length)]); } });
     }
     // view toggle
-    document.querySelectorAll('#viewtog span').forEach(sp=>sp.addEventListener('click',()=>{
+    document.querySelectorAll('#viewtog button').forEach(sp=>sp.addEventListener('click',()=>{
       state.view=sp.dataset.view; state.gridLimit=24; state.recordLimit=12;
-      if(state.view==='grid' && !state.q && state.type!=='all'){ /* keep filters */ }
+      if(state.view==='orbit' && state.q){ state.q=''; $('q').value=''; }
       render(); pushUrl();
     }));
     // search

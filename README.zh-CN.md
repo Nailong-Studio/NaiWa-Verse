@@ -15,7 +15,7 @@
 
 一座以「星图」为索引方式的小型档案馆。宇宙不是背景：
 
-- **星座** = 15 个素材分类
+- **星座** = 16 个素材分类
 - **星体** = 每一件登记在册的素材，编号 `NW-<星座序号>-<三位序号>`（如 `NW-1-037`）
 - **轨道** = 前世今生的编年史
 
@@ -25,8 +25,8 @@
 | --- | --- | --- |
 | 首页 · 星门 | `docs/index.html` | 奶蛙官网狂笑原片首屏循环、奶氏家族 17 张官方头像跑马灯（点头像深链到角色）、奶蛙游戏 12 款预览、搜索、十六星座索引、编年前瞻、最新入库 |
 | 星图 | `docs/atlas.html` | 十六星座全星图（可点击）、星座轨道陈列、档案条目、方格视图、热门检索、随机看一颗与全站检索 |
-| 星体档案 | `docs/work.html?id=NW-1-037` | 大图 / 视频 / 音频、编号、来源、授权、登记卡与同星座推荐；复制档案链接、←/→ 切换同星座星体 |
-| 奶家人 | `docs/family.html` | 37 位奶家人、39 条关系：可拖拽物理星图（关系光粒流动）、角色档案与馆藏图；奶蛙官网狂笑原片自动循环/选片、官网背景复刻、原创星海 BGM、76 款游戏封面 + 3D 封面环绕转盘 + 6 张实拍 |
+| 星体档案 | `docs/work.html?id=NW-1-037` | 大图 / 视频 / 音频、编号、角色归属、来源、授权、登记卡与同星座推荐；复制档案链接、←/→ 切换同星座星体 |
+| 奶家人 | `docs/family.html` | 37 位核心奶家人、39 条关系（另 54 种奶科生物收在星图 NW-16）：可拖拽物理星图（关系光粒流动）、角色档案与馆藏图；奶蛙官网狂笑原片自动循环/选片、官网背景复刻、原创星海 BGM、76 款游戏封面 + 3D 封面环绕转盘 + 6 张实拍 |
 | 前世今生 | `docs/history.html` | 2020 奶龙前史 → 2024.10.02 星野 AI 误读 → 2026.12 律师声明与图谱上线的十一个里程碑，每个节点标注证据强度与出处 |
 | 全网搜集 | `docs/collect.html` | 来源账本：每一条外部来源、作者、许可与件数，以及可分批展开的外部星体一览 |
 | 外链总账 | `docs/links.html` | 63 条站外链接：B 站原创动画、手书、橡皮泥/黏土手工 UP 主、抖音/小红书分享与 GIF 图库入口，支持关键词 + 平台联合检索 |
@@ -39,7 +39,7 @@
 - **原图**：`docs/<星座目录>/`（与同名 `.txt` 登记卡一起）
 - **缩略图**：`docs/thumbs/`（最大 480px）
 - **预览图**：`docs/preview/`（最大 1600px，WebP）
-- **来源与去重**：`docs/SOURCES.md`、`docs/DUPLICATES.md`、`docs/VOICE.md`
+- **来源、去重与审计**：`docs/SOURCES.md`、`docs/DUPLICATES.md`、`docs/AUDIT.md`、`docs/VOICE.md`
 
 编号规则：`NW-<星座序号>-<三位序号>`。`圣典名画` 是 1 号星座，所以 `NW-1-037` 就是《戴珍珠耳环的少女》。
 
@@ -56,9 +56,9 @@
 │   ├── assets.json       ← 2262 件总清单（唯一事实源）
 │   ├── preview/ thumbs/  ← 网页预览图与缩略图
 │   ├── classic/ art/ emotes/ poses/ poses-wall/ pet/ hd/ 4k/ mobile/
-│   ├── frames/ videos/ fan-videos/ audio/ assets/ laugh-gallery/   ← 原图 + 同名 .txt 登记卡
+│   ├── frames/ videos/ fan-videos/ audio/ assets/ laugh-gallery/ family/   ← 原图 + 同名 .txt 登记卡
 │   ├── fonts/ icons/ manifest.webmanifest  robots.txt  sitemap.xml  _headers
-│   └── SOURCES.md  DUPLICATES.md  VOICE.md
+│   └── SOURCES.md  DUPLICATES.md  AUDIT.md  VOICE.md
 ├── scripts/check_site.py ← 内容门禁（清单 / 链接 / 版本）
 ├── VERSION  CHANGELOG.md  VERSIONING.md
 └── README.md  README.zh-CN.md  CONTRIBUTING.md  SECURITY.md  LICENSE

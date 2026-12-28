@@ -160,11 +160,32 @@
     const top = document.querySelector('.top');
     if(btn && top && btn.dataset.nvMenu !== '1'){
       btn.dataset.nvMenu = '1';
-      btn.addEventListener('click', function(){
-        const open = top.classList.toggle('open');
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        btn.textContent = open ? '✕' : '☰';
+      const nav = top.querySelector('.nav');
+      if(nav && !nav.id) nav.id = 'siteNav';
+      btn.setAttribute('aria-controls', 'siteNav');
+      btn.setAttribute('aria-expanded', 'false');
+      const firstLink = nav ? nav.querySelector('a') : null;
+      function closeMenu(refocus){
+        top.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.setAttribute('aria-label', '打开菜单');
+        btn.textContent = '☰';
+        if(refocus) btn.focus();
+      }
+      btn.addEventListener('click', function(e){
+        e.stopPropagation();
+        const open = !top.classList.contains('open');
+        if(open){
+          top.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+          btn.setAttribute('aria-label', '关闭菜单');
+          btn.textContent = '✕';
+          if(firstLink) firstLink.focus({preventScroll:true});
+        } else closeMenu(false);
       });
+      if(nav) nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ closeMenu(false); }); });
+      document.addEventListener('click', function(e){ if(top.classList.contains('open') && !e.target.closest('.top')) closeMenu(false); });
+      document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && top.classList.contains('open')) closeMenu(true); });
     }
   }
   /* ---------- v1.9 全站快速搜索面板（⌘K / Ctrl+K / 顶栏与手机搜索按钮） ---------- */

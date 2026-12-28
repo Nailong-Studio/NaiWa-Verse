@@ -305,7 +305,7 @@
 <div class="fam-stats">
   <div><b id="fsNodes">37</b><span>位奶家人</span></div>
   <div><b id="fsEdges">39</b><span>条关系</span></div>
-  <div><b id="fsGallery">0</b><span>张馆藏关联</span></div>
+  <div><b id="fsGallery">99</b><span>张馆藏关联</span></div>
   <div><b id="fsOfficial">17</b><span>位官方家族成员</span></div>
 </div>
 
@@ -416,7 +416,7 @@
 <div class="fam-note">
   <b>关系口径</b>　① 奶龙是第七印象文化传媒（深圳）有限公司 2020 年推出的原创动画角色，也是奶蛙的视觉母体/原型；奶龙创作者谢承恩被媒体称为“奶龙之父/奶爸”，与“狼爸”无关——站内不做“狼爸”虚构条目，若你指的是别的“奶爸/狼爸”欢迎 Issue 指路。② 奶蛙最早可追溯到 2024 年 10 月网友“纲手【百豪】”在星野 App 生成奶龙头像时的 AI 偏差（网友考证，无官方确认）。③ 官方家族 17 位（No.00–16）来自 milkyfrog.com；奶兔、奶茶、奶瓶、奶霸、奶校徽、奶科生物与十二生肖来自社区族谱/二创，不属于官方家族设定。④ 官方家族头像仅作角色识别，版权归原作者；头像来自奶蛙官网，其余角色图来自 lin-alg/NaiLoong 社区投稿（@Musemantic），如权利人异议可下架。<br><br>
   <b>官网素材与 BGM</b>　首屏循环动画取自 <a href="https://milkyfrog.com/" target="_blank" rel="noopener">milkyfrog.com</a> 官网狂笑原片；官方 Poster / Logo / 游戏封面存于 <code>official/</code>；背景音乐《星海狂笑》为本站原创生成（150s 无缝循环，右下角开关）。<br><br>
-  <b>数据文件</b>　<a href="family.json">family.json</a> · 奶家人与奶科生物馆藏现独立编入「奶家人」星座（NW-16），与奶蛙主星座分开展示；<a href="assets.json">assets.json</a> 全库 2262 件。历史上文见 <a href="history.html">前世今生</a>，站外视频与手工 UP 主见 <a href="links.html">外链总账</a>。
+  <b>数据文件</b>　<a href="family.json">family.json</a> · 奶家人与奶科生物馆藏现独立编入「奶家人」星座（NW-16），与奶蛙主星座分开展示；<a href="assets.json">assets.json</a> 全库 2262 件，审计口径见 <a href="AUDIT.md">AUDIT.md</a>。历史上文见 <a href="history.html">前世今生</a>，站外视频与手工 UP 主见 <a href="links.html">外链总账</a>。
 </div>
 
 <footer class="footer" style="margin-top:64px">
@@ -814,7 +814,7 @@ if(famRandom) famRandom.addEventListener('click', () => { const list = nodes.fil
 function renderCards() {
   const grid = document.getElementById('memberGrid');
   const list = nodes.filter(isVisible).filter(isMatch);
-  grid.innerHTML = list.map(n => `<button type="button" class="mcard${selected === n.id ? ' on' : ''}" data-id="${n.id}"><img src="${esc(n.avatar)}" alt="${esc(n.name)}" loading="lazy"><div><b>${esc(n.name)}</b><span>${esc(n.tagline)}</span></div></button>`).join('') || '<div style="grid-column:1/-1;color:#8d8577;font-size:13px;padding:20px 0">没有匹配的成员，换个关键词试试。</div>';
+  grid.innerHTML = list.map(n => `<button type="button" class="mcard${selected === n.id ? ' on' : ''}" data-id="${n.id}"><img src="${esc(n.avatar)}" alt="${esc(n.name)}" loading="lazy"><div><b>${esc(n.name)}</b><span>${esc(n.tagline)}</span></div></button>`).join('') || '<div style="grid-column:1/-1;color:#8d8577;font-size:13px;padding:20px 0;line-height:1.8">没有匹配的核心成员。关系图只画 37 位核心奶家人；奶鲨、奶蝶等 54 种奶科生物收在星图「奶家人」星区（NW-16），<a href="atlas.html?zone=family" style="color:#f1d28c;text-decoration:underline">去星图查看 →</a></div>';
   grid.querySelectorAll('.mcard').forEach(c => c.addEventListener('click', () => selectNode(c.dataset.id, { scroll: true })));
   if (window.NV && NV.bindTilt) NV.bindTilt(grid);
 }
