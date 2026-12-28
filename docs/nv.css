@@ -901,3 +901,7 @@ html.nv-pal-open{overflow:hidden}
 .f-note{color:#918878}
 @media(max-width:620px){.f-note{font-size:10.5px;max-width:340px}}
 @media(max-width:350px){.hl-meta,.laugh-meta{display:none}}
+
+/* ---------- v1.12 顶栏七项导航适配（含朋友圈） ---------- */
+@media(min-width:861px) and (max-width:1220px){.top{padding:0 36px}.nav{gap:22px;font-size:12px;letter-spacing:.08em}.top-right{gap:12px}}
+@media(min-width:861px) and (max-width:1060px){.top-right .gh{display:none}.nav{gap:16px;font-size:11.5px;letter-spacing:.06em}}

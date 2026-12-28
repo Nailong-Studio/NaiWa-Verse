@@ -1,5 +1,16 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.12.0（2026-12-28）· 奶蛙朋友圈上线：217 位开源朋友 / 8 个圈子 / 每周自动候选
+
+- **新页面 `docs/friends.html`**：「奶蛙朋友圈 · NAIWA CIRCLE」——217 位奶蛙 / 奶龙 / 奶家人相关 GitHub 朋友、8 个圈子、203 位作者、合计 1.9k 星标。首屏通讯录 + 头像带 + 统计 +「最近在忙」横向动态条；圈子 chips、搜索、排序（推荐 / 星标 / 最近更新 / 刚出生 / 名字）、随机串门、`?id=owner/repo` 深链名片弹窗（预览卡、作者、简介、GitHub 原简介、标签、8 项数据、去 GitHub / 项目主页 / 复制地址、Tab 焦点陷阱、Esc 关闭、点遮罩关闭）。
+- **收录数据 `docs/friends.json`**（v1.0.0，人工审核名单）：`official` 本家 4、`pets` 桌宠与桌面搭子 77、`games` 游戏与互动 43、`stickers` 表情包与聊天搭子 11、`visual` 光标壁纸与美化 18、`archive` 档案馆与模型素材 23、`research` 识别数据与研究 21、`tools` 站点与创作工具 20。每条含仓库名片、中文标题、人工简介、标签、星标 / 派生 / 语言 / 许可 / 归档 / fork / 创建 / 最近推送 / topics / 作者与本地图片路径；归档与派生仓在名片上标注。
+- **素材**：`docs/friends/avatars/` 203 张作者头像（128px WebP）+ `docs/friends/previews/` 217 张 GitHub OG 预览卡（640×320 WebP），共 420 文件 4.0MB；只存名片元数据与预览图，不镜像代码。
+- **采集脚本 `scripts/collect_friends.py`**：`--refresh --images` 刷新已收录仓库动态元数据与缺失图片（`--force-images` 重下全部，OG 失败生成占位卡）、`--scan` 只读扫描 20 组关键词输出候选 JSON + Markdown 表格、`--check` 结构校验、`--prune-images` 清理未引用图片。
+- **每周发现与投稿**：`.github/workflows/friends-scan.yml` 每周一 02:17 UTC 扫描未收录候选，有候选则创建 / 更新唯一 GitHub Issue（不自动上线），并上传 artifact 保留 30 天；`.github/ISSUE_TEMPLATE/friend-submit.yml`（自荐 / 认领）与 `friend-removal.yml`（修改 / 下架）供作者使用。
+- **站内入口与联动**：8 个页面顶栏 + 页脚加「朋友圈」（861–1220px 顶栏七项导航收紧适配，861px 以下进手机菜单）；首页新增 `#circle` 奶蛙朋友圈 teaser（10 张动态头像 + 217 / 8 / 203 统计 + 链接）；⌘K / Ctrl+K 全站搜索新增「奶蛙朋友圈」页面入口与朋友圈分组（搜「桌宠」「奶龙」可直达 4 张名片 + 查看全部 217 位），占位符改为「搜星体、奶家人、朋友圈与站外链接…」；404 页加「看朋友圈」；sitemap / manifest / `_headers` 缓存规则 / README 中英文同步。
+- **门禁**：`scripts/check_site.py` 新增 `friends · 奶蛙朋友圈` 段，校验 8 个圈子 id/名称/描述、`total == len(items)`、≥100 位、id 唯一且等于小写 full_name、分类合法、必填字段、GitHub URL、tags 非空、头像 / 预览图在 `docs/friends/` 下且存在（头像 >100B、预览 >2KB）、`friends.html` 引用 `friends.json`。
+- **验收**：`check_site.py --offline` PASS（v1.12.0）；`collect_friends.py --scan` 实测 20 组关键词 0 报错产出 40 候选（含 `andybi0403/naiwa`、`TwinJades/tokenworks-nailong` 等）；头条 217 卡 0 破图、搜索「奶龙」60 位 / 圈子过滤 / 排序 / 随机串门 / 深链 `yugh6/naiwa` 弹窗 / 复制地址 / Tab 0 逃逸 / Esc 焦点还原、390 / 320 无横向溢出、console 0 error；待线上部署后复测。
+
 ## v1.11.1（2026-12-28）· 细节打磨二轮：档案标签换行 / 手机统计与浮动控件 / 星图深链与键盘可达 / 菜单无障碍
 
 - **星体档案信息表**：`.meta-tbl` 标签列原先被 flex 收缩压成两行（「来/源」「授/权」竖排），改为标签不收缩、不换行，值列右对齐并允许断行；320 / 1440 实测全部标签单行。

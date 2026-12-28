@@ -50,3 +50,12 @@
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 /assets/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/friends.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/friends/avatars/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/friends/previews/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400

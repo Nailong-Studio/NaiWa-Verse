@@ -197,9 +197,10 @@
     {g:'史', t:'前世今生', s:'2020 奶龙前史 → 2024.10 误读 → 2026 奶家人', u:'history.html', k:'历史 前世今生 奶龙 时间线 编年 律师声明'},
     {g:'索', t:'全网搜集', s:'来源账本 · 每一件外部素材的出处', u:'collect.html', k:'搜集 来源 账本 收录 投稿 外部'},
     {g:'链', t:'外链总账', s:'63 条站外链接 · B 站 / 抖音 / 图库 / 手工', u:'links.html', k:'外链 链接 B站 抖音 小红书 手工 动画 图库'},
+    {g:'友', t:'奶蛙朋友圈', s:'奶蛙 / 奶龙 GitHub 朋友通讯录 · 桌宠 / 游戏 / 素材 / 工具', u:'friends.html', k:'朋友圈 朋友 仓库 github 开源 桌宠 游戏 光标 奶龙 naiwa circle'},
     {g:'官', t:'奶蛙官网 ↗', s:'milkyfrog.com', u:'https://milkyfrog.com/', ext:true, k:'官网 官方 milkyfrog 奶蛙 原片'}
   ];
-  const PAL_HOT = ['大笑','奶蛋','4K','圣诞','奶校徽','手工'];
+  const PAL_HOT = ['大笑','奶蛋','4K','圣诞','奶校徽','桌宠','手工'];
   let palData = null, palPromise = null, palOpen = false, palQuery = '', palActive = 0, palItems = [], palPrevFocus = null;
   function palLoadData(){
     if(palData) return Promise.resolve(palData);
@@ -207,15 +208,16 @@
     palPromise = Promise.all([
       fetch('assets.json').then(function(r){ return r.json(); }).catch(function(){ return null; }),
       fetch('family.json').then(function(r){ return r.json(); }).catch(function(){ return null; }),
-      fetch('links.json').then(function(r){ return r.json(); }).catch(function(){ return null; })
-    ]).then(function(a){ palData={assets:a[0], family:a[1], links:a[2]}; return palData; }).catch(function(){ palPromise=null; return null; });
+      fetch('links.json').then(function(r){ return r.json(); }).catch(function(){ return null; }),
+      fetch('friends.json').then(function(r){ return r.json(); }).catch(function(){ return null; })
+    ]).then(function(a){ palData={assets:a[0], family:a[1], links:a[2], friends:a[3]}; return palData; }).catch(function(){ palPromise=null; return null; });
     return palPromise;
   }
   function palDom(){
     let el=document.getElementById('nvPal');
     if(el) return el;
     el=document.createElement('div'); el.id='nvPal'; el.className='nv-pal'; el.hidden=true;
-    el.innerHTML='<div class="nv-pal-bg" data-pal-close></div><div class="nv-pal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="nv-pal-in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="nvPalInput" type="search" inputmode="search" placeholder="搜 2262 件星体、37 位奶家人、63 条外链…" autocomplete="off" spellcheck="false" aria-label="全站搜索"><kbd>Esc</kbd></div><div class="nv-pal-res" id="nvPalRes"></div><div class="nv-pal-foot"><span class="nv-pal-brand"><img src="official/mf-logo.webp" alt="">奶蛙宇宙 · 全站快速搜索</span><span>↑↓ 选择 · ↵ 打开 · Esc 关闭</span></div></div>';
+    el.innerHTML='<div class="nv-pal-bg" data-pal-close></div><div class="nv-pal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="nv-pal-in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="nvPalInput" type="search" inputmode="search" placeholder="搜星体、奶家人、朋友圈与站外链接…" autocomplete="off" spellcheck="false" aria-label="全站搜索"><kbd>Esc</kbd></div><div class="nv-pal-res" id="nvPalRes"></div><div class="nv-pal-foot"><span class="nv-pal-brand"><img src="official/mf-logo.webp" alt="">奶蛙宇宙 · 全站快速搜索</span><span>↑↓ 选择 · ↵ 打开 · Esc 关闭</span></div></div>';
     document.body.appendChild(el);
     const input=el.querySelector('#nvPalInput');
     input.addEventListener('input', function(){ palQuery=input.value.trim(); palActive=0; palRender(); });
@@ -312,6 +314,19 @@
         if(stars.length>8) html+='<a class="nv-pal-more" href="atlas.html?q='+encodeURIComponent(q)+'">在星图查看全部 '+stars.length+' 颗 →</a>';
       }
     }
+    if(palData.friends && palData.friends.items){
+      var fcats={}; (palData.friends.categories||[]).forEach(function(c){ fcats[c.id]=c.name; });
+      var frs=[];
+      palData.friends.items.forEach(function(it){
+        var hay=(it.title+' '+it.full_name+' '+it.blurb+' '+(it.tags||[]).join(' ')+' '+(it.topics||[]).join(' ')+' '+(fcats[it.category]||'')+' '+(it.language||'')+' '+it.owner+' '+it.repo_desc).toLowerCase();
+        if(tokens.every(function(t){ return hay.indexOf(t)>=0; })) frs.push(it);
+      });
+      frs.sort(function(a,b){ return (b.stars||0)-(a.stars||0); });
+      if(frs.length){
+        html+='<div class="nv-pal-sec" style="margin-top:6px"><span>朋友圈</span><span><b>'+frs.length+'</b> 位朋友</span></div>'+frs.slice(0,4).map(function(it){ return '<a class="nv-pal-item" href="friends.html?id='+encodeURIComponent(it.id)+'"><img src="'+NV.enc(it.avatar)+'" alt="" loading="lazy"><span class="nv-pal-tx"><b>'+NV.esc(it.title)+'</b><small>'+NV.esc(it.full_name)+' · ★ '+NV.esc(String(it.stars||0))+' · '+NV.esc(fcats[it.category]||'朋友圈')+'</small></span><span class="nv-pal-arr">↵</span></a>'; }).join('');
+        if(frs.length>4) html+='<a class="nv-pal-more" href="friends.html">在朋友圈查看全部 '+palData.friends.items.length+' 位朋友 →</a>';
+      }
+    }
     if(palData.links && palData.links.sections){
       const rows=[];
       palData.links.sections.forEach(function(sec){ (sec.items||[]).forEach(function(it){
@@ -323,7 +338,7 @@
       }
     }
     if(!html){
-      html='<div class="nv-pal-empty">没找到「'+NV.esc(q)+'」相关的星体、奶家人或外链。<br>换个词试试，或者把整页检索交给星图 → <a href="atlas.html?q='+encodeURIComponent(q)+'">在星图搜索「'+NV.esc(q)+'」</a></div><div class="nv-pal-hot" style="justify-content:center">'+PAL_HOT.map(function(h){ return '<button type="button" data-hot="'+NV.esc(h)+'">'+NV.esc(h)+'</button>'; }).join('')+'</div>';
+      html='<div class="nv-pal-empty">没找到「'+NV.esc(q)+'」相关的星体、奶家人、朋友圈或外链。<br>换个词试试，或者把整页检索交给星图 → <a href="atlas.html?q='+encodeURIComponent(q)+'">在星图搜索「'+NV.esc(q)+'」</a></div><div class="nv-pal-hot" style="justify-content:center">'+PAL_HOT.map(function(h){ return '<button type="button" data-hot="'+NV.esc(h)+'">'+NV.esc(h)+'</button>'; }).join('')+'</div>';
     }
     res.innerHTML=html; palBind();
   }

@@ -1,0 +1,34 @@
+name: 朋友圈名片修改 / 下架
+description: 作者认领后修改名片，或申请从「奶蛙朋友圈」下架
+title: "[朋友圈修改] "
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: 想做什么
+      options:
+        - 修改简介 / 分类 / 标签
+        - 更换名称或作者链接
+        - 从朋友圈下架
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 说明
+      placeholder: 写下修改内容，或下架原因（下架可简单写一句原因）
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 联系方式（可选）
+      description: GitHub 账号或邮箱，方便确认

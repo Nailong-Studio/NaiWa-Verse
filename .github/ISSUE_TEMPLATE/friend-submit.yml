@@ -1,0 +1,61 @@
+name: 自荐 / 认领奶蛙朋友
+description: 推荐一个奶蛙、奶龙、奶家人相关的公开 GitHub 仓库，加入「奶蛙朋友圈」
+title: "[朋友圈自荐] "
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址
+      description: GitHub 仓库链接，例如 https://github.com/owner/repo
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: 和奶蛙的关系
+      options:
+        - 奶蛙 / NaiWa / Milky Frog
+        - 奶龙 / Nailong
+        - 奶家人 / 奶科生物
+        - 奶蛙和奶龙都有
+        - 其他相关
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议圈子
+      options:
+        - 本家（Nailong Studio）
+        - 桌宠与桌面搭子
+        - 游戏与互动
+        - 表情包与聊天搭子
+        - 光标壁纸与美化
+        - 档案馆与模型素材
+        - 识别数据与研究
+        - 站点与创作工具
+  - type: textarea
+    id: intro
+    attributes:
+      label: 一句话介绍
+      description: 用一两句人话告诉大家它是什么、能做什么
+      placeholder: 例如：一个会跟着鼠标转头的 Windows 奶蛙桌宠，支持点击大笑和自定义数量。
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: 你是
+      options:
+        - 仓库作者本人（来认领名片）
+        - 路人推荐（觉得它值得被看见）
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 这是公开可访问的仓库，且明确与奶蛙 / 奶龙 / 奶家人相关；我同意本站只收录仓库名片与链接，不搬运代码。
+          required: true

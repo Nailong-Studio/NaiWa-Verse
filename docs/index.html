@@ -152,6 +152,21 @@
 .sister-card .ss-tag{font-size:10px;border:1px solid rgba(255,216,61,.35);border-radius:999px;padding:4px 9px;color:#ffe08a;background:rgba(255,216,61,.06)}
 .sister-card .ss-go{display:inline-flex;align-items:center;gap:7px;color:#ffe08a;font-size:12.5px;font-weight:500}
 @media(max-width:820px){.sister-card{grid-template-columns:1fr}.sister-card .ss-img{aspect-ratio:16/10;min-height:0}.sister-card .ss-copy{padding:20px 18px 22px}.sister-card h3{font-size:23px}}
+
+/* ---------- v1.12 奶蛙朋友圈 teaser ---------- */
+.circle-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:26px;align-items:center;border:1px solid rgba(239,231,212,.14);border-radius:18px;padding:22px;background:linear-gradient(140deg,rgba(217,180,91,.07),rgba(255,255,255,.015) 55%);text-decoration:none;color:inherit;transition:border-color .25s,transform .25s,box-shadow .25s}
+.circle-card:hover{border-color:rgba(217,180,91,.6);box-shadow:5px 5px 0 rgba(217,180,91,.18);transform:translateY(-3px)}
+.cc-avs{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;min-width:0}
+.cc-avs a,.cc-avs span{display:block;aspect-ratio:1/1;border-radius:14px;overflow:hidden;border:1px solid rgba(239,231,212,.16);background:#151020}
+.cc-avs img{width:100%;height:100%;object-fit:cover;display:block}
+.cc-tx{padding:2px 6px 2px 0;min-width:0}
+.cc-k{font-size:10px;letter-spacing:.2em;color:#d9b45b;text-transform:uppercase}
+.circle-card h3{font-family:var(--serif);font-size:25px;font-weight:600;color:#f5eddb;margin:9px 0 9px;line-height:1.4}
+.circle-card p{font-size:12.5px;line-height:1.9;color:#a9a193}
+.cc-tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 15px}
+.cc-tag{font-size:10px;border:1px solid rgba(217,180,91,.32);border-radius:999px;padding:4px 9px;color:#e8cf9a;background:rgba(217,180,91,.06)}
+.cc-go{display:inline-flex;align-items:center;gap:7px;color:#f1d28c;font-size:12.5px;letter-spacing:.05em;border-bottom:1px solid rgba(217,180,91,.45);padding-bottom:3px}
+@media(max-width:820px){.circle-card{grid-template-columns:1fr;padding:14px;gap:14px}.cc-avs{grid-template-columns:repeat(5,1fr);gap:7px}.cc-avs a,.cc-avs span{border-radius:10px}.circle-card h3{font-size:21px}}
 </style>
 </head>
 <body>
@@ -174,6 +189,7 @@
     <a href="collect.html">全网搜集</a>
     <a href="links.html">外链</a>
     <a href="family.html">奶家人</a>
+    <a href="friends.html">朋友圈</a>
   </nav>
   <div class="top-right">
     <a class="top-search" href="atlas.html#search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg>搜索</a>
@@ -332,6 +348,27 @@
   </div>
 </section>
 
+<!-- ============ NAIWA CIRCLE · 奶蛙朋友圈 ============ -->
+<section class="sec" id="circle" style="padding-top:84px">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow">NAIWA CIRCLE · 奶蛙朋友圈</div>
+      <h2 style="margin-top:16px">站外的奶蛙朋友，<br>都在通讯录里</h2>
+    </div>
+    <div class="side">GitHub 上和奶蛙、奶龙、奶家人相关的开放仓库：桌宠、小游戏、表情包机器人、光标壁纸、3D 模型、识别数据与创作工具。每个仓库是一张朋友名片，点开去原作者家里串门。<br><a class="more" style="display:inline-block;margin-top:12px" href="friends.html">打开奶蛙朋友圈 <span>→</span></a></div>
+  </div>
+  <a class="circle-card" href="friends.html" aria-label="打开奶蛙朋友圈">
+    <div class="cc-avs" id="ccAvs" aria-hidden="true"></div>
+    <div class="cc-tx">
+      <div class="cc-k" id="ccCount">NAIWA CIRCLE · 217 位朋友 · 8 个圈子</div>
+      <h3>把全网奶蛙仓库，<br>收进一张会生长的名片墙。</h3>
+      <p>77 只桌宠、43 款游戏互动、表情包与聊天机器人、光标和图标美化、3D 模型与素材馆、识别数据与奶龙学、各种生成器和 Agent Skill——还有 Nailong Studio 本家的奶蛙宇宙与奶蛙壁纸。只收名片与链接，不搬代码。</p>
+      <div class="cc-tags"><span class="cc-tag">217 位朋友</span><span class="cc-tag">8 个圈子</span><span class="cc-tag">203 位作者</span><span class="cc-tag">每周自动发现</span></div>
+      <span class="cc-go">逛奶蛙朋友圈 · 随机串门 →</span>
+    </div>
+  </a>
+</section>
+
 <!-- ============ SISTER · 奶蛙壁纸 ============ -->
 <section class="sec" id="sister" style="padding-top:84px">
   <div class="sec-head">
@@ -356,11 +393,26 @@
 <footer class="footer">
   <div class="f-brand">奶蛙宇宙<span>NAIWA VERSE</span></div>
   <div class="f-note">民间非官方档案 · 奶蛙是网友对「奶龙」的二次创作，角色原型权利归原权利人 · 素材以各条目登记的授权为准</div>
-  <div class="f-links"><a href="atlas.html">星图</a><a href="history.html">前世今生</a><a href="collect.html">全网搜集</a><a href="family.html">奶家人</a><a href="https://naiwawallpaper.pages.dev/" target="_blank" rel="noopener">奶蛙壁纸 ↗</a><a href="https://milkyfrog.com/" target="_blank" rel="noopener">奶蛙官网 ↗</a><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a></div>
+  <div class="f-links"><a href="atlas.html">星图</a><a href="history.html">前世今生</a><a href="collect.html">全网搜集</a><a href="family.html">奶家人</a><a href="friends.html">朋友圈</a><a href="https://naiwawallpaper.pages.dev/" target="_blank" rel="noopener">奶蛙壁纸 ↗</a><a href="https://milkyfrog.com/" target="_blank" rel="noopener">奶蛙官网 ↗</a><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a></div>
 </footer>
 
 </div>
 </div>
+
+<script>
+/* v1.12 首页朋友圈 teaser：动态头像 + 最新统计 */
+(function(){
+  fetch('friends.json').then(r=>r.json()).then(d=>{
+    const box=document.getElementById('ccAvs'); if(!box||!d.items) return;
+    const cats=d.categories||[];
+    const owners=new Set(d.items.map(x=>x.owner)).size;
+    const cnt=document.getElementById('ccCount');
+    if(cnt) cnt.textContent=`NAIWA CIRCLE · ${d.total} 位朋友 · ${cats.length} 个圈子`;
+    const picks=d.items.slice().sort((a,b)=>(b.featured?1:0)-(a.featured?1:0)||(b.stars||0)-(a.stars||0)).slice(0,10);
+    box.innerHTML=picks.map(it=>`<span><img src="${encodeURI(it.avatar)}" alt="" loading="lazy"></span>`).join('');
+  }).catch(()=>{});
+})();
+</script>
 <script src="stars.js"></script>
 <script src="nv.js"></script>
 <script>

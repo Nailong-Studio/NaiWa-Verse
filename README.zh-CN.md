@@ -19,7 +19,7 @@
 - **星体** = 每一件登记在册的素材，编号 `NW-<星座序号>-<三位序号>`（如 `NW-1-037`）
 - **轨道** = 前世今生的编年史
 
-站内有七个页面：
+站内有八个页面：
 
 | 页面 | 路径 | 内容 |
 | --- | --- | --- |
@@ -30,8 +30,9 @@
 | 前世今生 | `docs/history.html` | 2020 奶龙前史 → 2024.10.02 星野 AI 误读 → 2026.12 律师声明与图谱上线的十一个里程碑，每个节点标注证据强度与出处 |
 | 全网搜集 | `docs/collect.html` | 来源账本：每一条外部来源、作者、许可与件数，以及可分批展开的外部星体一览 |
 | 外链总账 | `docs/links.html` | 63 条站外链接：B 站原创动画、手书、橡皮泥/黏土手工 UP 主、抖音/小红书分享与 GIF 图库入口，支持关键词 + 平台联合检索 |
+| 奶蛙朋友圈 | `docs/friends.html` | 217 位奶蛙 / 奶龙 GitHub 朋友、8 个圈子：本地头像 + GitHub 预览卡、圈子筛选、搜索、排序、随机串门、`?id=owner/repo` 深链名片弹窗；只收名片与链接，不搬代码；含自荐 / 认领 / 下架 Issue 表单与每周自动候选 |
 
-全站纯静态、无构建步骤、无外部 CDN 依赖；字体为自托管 woff2 子集。任意页面可用 **⌘K / Ctrl+K** 唤起全站快速搜索面板（星体 / 奶家人 / 外链 / 页面），手机顶栏也有搜索按钮；前世今生带粘性章节跳转条。全站带透视 3D 星海、卡片 3D 指针倾斜与滚动入场；2026-12-28 起首页首屏直接循环奶蛙官网狂笑原片、标题奶蛙黄高亮、全站导航与 favicon/PWA 图标换奶蛙官方头像 Logo；首页另有 12 款奶蛙游戏墙、⌘K/Ctrl+K 搜索快捷键；右下角「✦ 动效」开关由站内显式控制（默认开，不再被系统「减少动态效果」一键停掉）。GitHub Pages 只保留轻量跳转页（`.github/pages-mirror/`），主站以 Cloudflare Pages 为准。
+全站纯静态、无构建步骤、无外部 CDN 依赖；字体为自托管 woff2 子集。任意页面可用 **⌘K / Ctrl+K** 唤起全站快速搜索面板（星体 / 奶家人 / 朋友圈 / 外链 / 页面），手机顶栏也有搜索按钮；前世今生带粘性章节跳转条。全站带透视 3D 星海、卡片 3D 指针倾斜与滚动入场；2026-12-28 起首页首屏直接循环奶蛙官网狂笑原片、标题奶蛙黄高亮、全站导航与 favicon/PWA 图标换奶蛙官方头像 Logo；首页另有 12 款奶蛙游戏墙、⌘K/Ctrl+K 搜索快捷键；右下角「✦ 动效」开关由站内显式控制（默认开，不再被系统「减少动态效果」一键停掉）。GitHub Pages 只保留轻量跳转页（`.github/pages-mirror/`），主站以 Cloudflare Pages 为准。
 
 ## 素材总清单
 
@@ -43,15 +44,24 @@
 
 编号规则：`NW-<星座序号>-<三位序号>`。`圣典名画` 是 1 号星座，所以 `NW-1-037` 就是《戴珍珠耳环的少女》。
 
+## 奶蛙朋友圈
+
+- **数据**：`docs/friends.json`（217 位朋友 · 8 个圈子 · 唯一人工审核名单，含星标、语言、许可、最近推送、作者、本地头像与 GitHub 预览卡路径）
+- **图片**：`docs/friends/avatars/`（作者头像，128px WebP）与 `docs/friends/previews/`（GitHub 自动生成的仓库预览卡，640×320 WebP）
+- **脚本**：`python3 scripts/collect_friends.py --refresh --images`（刷新已收录仓库元数据与图片）；`--scan`（只读扫描候选，输出 JSON + Markdown 摘要）；`--check`（结构校验）；`--prune-images`（清理未引用图片）
+- **每周发现**：`.github/workflows/friends-scan.yml` 每周一自动扫描 20 组关键词并把候选开成 / 更新到 GitHub Issue；**不会自动上线**，人工审核后写入 `friends.json` 并刷新
+- **原则**：只登记仓库名片与链接，不镜像代码；明确与奶蛙 / 奶龙 / 奶家人相关的公开仓库才收录；归档 / 派生仓会在名片上标注
+
 ## 仓库结构
 
 ```
 .
 ├── docs/                 ← 直接发布的静态站（Cloudflare Pages / GitHub Pages 都指向这里）
-│   ├── index.html  atlas.html  family.html  work.html  history.html  collect.html  links.html  404.html
-│   ├── family.json  links.json        ← 奶家人关系数据（37 节点 / 39 边）、外链总账
+│   ├── index.html  atlas.html  family.html  work.html  history.html  collect.html  links.html  friends.html  404.html
+│   ├── family.json  links.json  friends.json  ← 奶家人关系（37 节点 / 39 边）、外链总账、朋友圈 217 位朋友
 │   ├── official/                      ← 官网狂笑原片 / Poster / Logo / 官网实拍 / 原创 BGM / 76 款游戏封面与实拍
 │   ├── family/avatars/                ← 37 张角色头像（含 17 张官方家族头像）
+│   ├── friends/avatars/ friends/previews/  ← 朋友圈作者头像（128px）与 GitHub 预览卡（640×320）
 │   ├── nv.css  nv.js  stars.js  ← 样式、全站脚本、活星野（星尘指针物理）
 │   ├── assets.json       ← 2262 件总清单（唯一事实源）
 │   ├── preview/ thumbs/  ← 网页预览图与缩略图
@@ -59,7 +69,9 @@
 │   ├── frames/ videos/ fan-videos/ audio/ assets/ laugh-gallery/ family/   ← 原图 + 同名 .txt 登记卡
 │   ├── fonts/ icons/ manifest.webmanifest  robots.txt  sitemap.xml  _headers
 │   └── SOURCES.md  DUPLICATES.md  AUDIT.md  VOICE.md
-├── scripts/check_site.py ← 内容门禁（清单 / 链接 / 版本）
+├── scripts/check_site.py ← 内容门禁（清单 / 链接 / 版本 / 朋友圈）
+├── scripts/collect_friends.py ← 朋友圈刷新、候选扫描与图片处理
+├── .github/workflows/friends-scan.yml / ISSUE_TEMPLATE/friend-*.yml ← 每周候选与自荐 / 下架入口
 ├── VERSION  CHANGELOG.md  VERSIONING.md
 └── README.md  README.zh-CN.md  CONTRIBUTING.md  SECURITY.md  LICENSE
 ```

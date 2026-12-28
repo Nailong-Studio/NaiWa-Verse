@@ -72,8 +72,10 @@ def check_structure(rep: Report) -> None:
             "VERSION", "CHANGELOG.md", "README.md", "README.zh-CN.md", "LICENSE",
             "CONTRIBUTING.md", "SECURITY.md", "VERSIONING.md",
             "docs/index.html", "docs/atlas.html", "docs/work.html",
-            "docs/history.html", "docs/collect.html", "docs/404.html",
-            "docs/assets.json", "docs/nv.css", "docs/nv.js", "docs/stars.js",
+            "docs/history.html", "docs/collect.html", "docs/links.html", "docs/friends.html",
+            "docs/family.html", "docs/404.html",
+            "docs/assets.json", "docs/friends.json", "docs/nv.css", "docs/nv.js", "docs/stars.js",
+            "scripts/collect_friends.py",
             "docs/_headers", "docs/robots.txt", "docs/sitemap.xml",
             "docs/fonts/nv-serif-400.woff2", "docs/fonts/nv-serif-600.woff2",
             "docs/fonts/nv-sans-400.woff2", "docs/fonts/nv-sans-500.woff2",
@@ -120,6 +122,58 @@ def check_manifest(rep: Report, manifest: dict) -> None:
                      f"{it.get('no')}: raw should be a relative path")
         for c in cats:
             s.expect(per_cat.get(c["id"], 0) == c.get("count"), f"category {c['id']} count mismatch")
+
+
+def check_friends(rep: Report) -> None:
+    with rep.section("friends · 奶蛙朋友圈") as s:
+        path = DOCS / "friends.json"
+        if not path.is_file():
+            s.fail("missing docs/friends.json")
+            return
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        cats = doc.get("categories", [])
+        expected_cats = ["official", "pets", "games", "stickers", "visual", "archive", "research", "tools"]
+        cat_ids = [c.get("id") for c in cats]
+        s.expect(cat_ids == expected_cats, f"friend categories {cat_ids} != {expected_cats}")
+        for c in cats:
+            s.expect(bool(c.get("name")), f"friend category {c.get('id')} missing name")
+            s.expect(bool(c.get("desc")), f"friend category {c.get('id')} missing desc")
+        items = doc.get("items", [])
+        s.expect(doc.get("total") == len(items), f"friends total {doc.get('total')} != items {len(items)}")
+        s.expect(len(items) >= 100, f"expected at least 100 friends, got {len(items)}")
+        seen: set[str] = set()
+        owners = set()
+        for it in items:
+            repo = str(it.get("full_name", ""))
+            s.expect(repo.count("/") == 1, f"bad full_name {repo!r}")
+            low = repo.lower()
+            s.expect(it.get("id") == low, f"{repo}: id {it.get('id')!r} != {low!r}")
+            s.expect(low not in seen, f"duplicate friend {repo}")
+            seen.add(low)
+            owners.add(repo.split("/")[0])
+            s.expect(it.get("category") in cat_ids, f"{repo}: bad category {it.get('category')}")
+            for field in ("title", "blurb", "repo_url", "avatar", "preview", "owner", "pushed_at", "added"):
+                s.expect(bool(it.get(field)), f"{repo}: empty {field}")
+            s.expect(str(it.get("repo_url", "")).startswith("https://github.com/"), f"{repo}: bad repo_url")
+            s.expect(isinstance(it.get("stars"), int) and it.get("stars") >= 0, f"{repo}: bad stars")
+            s.expect(isinstance(it.get("tags"), list) and len(it.get("tags", [])) > 0, f"{repo}: empty tags")
+            for field in ("avatar", "preview"):
+                rel = str(it.get(field, ""))
+                target = (DOCS / rel).resolve()
+                try:
+                    target.relative_to(DOCS.resolve())
+                except ValueError:
+                    s.fail(f"{repo}: {field} escapes docs/: {rel}")
+                    continue
+                s.expect(target.is_file(), f"{repo}: missing {field} {rel}")
+                if target.is_file():
+                    minimum = 100 if field == "avatar" else 2000
+                    s.expect(target.stat().st_size > minimum, f"{repo}: {field} suspiciously small {rel}")
+            s.expect(str(it.get("avatar", "")).startswith("friends/avatars/"), f"{repo}: avatar not in friends/avatars/")
+            s.expect(str(it.get("preview", "")).startswith("friends/previews/"), f"{repo}: preview not in friends/previews/")
+        html = read(DOCS / "friends.html")
+        s.expect("friends.json" in html, "friends.html does not reference friends.json")
+        s.expect("奶蛙朋友圈" in html, "friends.html missing title 奶蛙朋友圈")
 
 
 def check_links(rep: Report, manifest: dict) -> None:
@@ -191,6 +245,7 @@ def main() -> int:
     rep = Report()
     check_structure(rep)
     check_manifest(rep, manifest)
+    check_friends(rep)
     check_links(rep, manifest)
     check_no_external_cdn(rep)
     check_versions(rep, manifest)

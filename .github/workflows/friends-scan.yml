@@ -1,0 +1,53 @@
+name: Friends Scan
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: friends-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan uncatalogued repositories
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/collect_friends.py --scan --per-query 50 --limit 80 \
+            --out /tmp/friends-candidates.json --summary /tmp/friends-summary.md
+      - name: Open or update candidate issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if grep -q "本周没有新的候选仓库" /tmp/friends-summary.md; then
+            echo "No candidates this week."
+            exit 0
+          fi
+          NUM=$(gh issue list --state open --search "奶蛙朋友圈 每周候选仓库 in:title" --json number --jq '.[0].number // empty')
+          TITLE="奶蛙朋友圈 · 每周候选仓库 $(date -u +%F)"
+          if [ -n "$NUM" ]; then
+            gh issue edit "$NUM" --title "$TITLE" --body-file /tmp/friends-summary.md
+            echo "Updated issue #$NUM"
+          else
+            gh issue create --title "$TITLE" --body-file /tmp/friends-summary.md
+          fi
+      - name: Upload candidate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: friends-candidates
+          path: |
+            /tmp/friends-candidates.json
+            /tmp/friends-summary.md
+          retention-days: 30
