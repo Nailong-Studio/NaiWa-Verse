@@ -52,7 +52,7 @@
    "desc": "生成器、表情包管理、音乐工作台、Agent Skill 与各种小工具。"
   }
  ],
- "total": 217,
+ "total": 216,
  "items": [
   {
    "id": "nailong-studio/naiwa-wallpaper",
@@ -7291,44 +7291,6 @@
    "updated_at": "2026-12-15",
    "avatar": "friends/avatars/nwverse.webp",
    "preview": "friends/previews/nwverse__naiwa-pili-releases.webp"
-  },
-  {
-   "id": "xalzeroph/milkyfrogs",
-   "full_name": "Xalzeroph/MilkyFrogs",
-   "repo_url": "https://github.com/Xalzeroph/MilkyFrogs",
-   "owner": "Xalzeroph",
-   "owner_type": "User",
-   "title": "GitHub 主页奶蛙群落",
-   "blurb": "给 GitHub Profile 养一窝会生活的 Milky Frogs。",
-   "category": "tools",
-   "tags": [
-    "GitHub",
-    "主页装饰"
-   ],
-   "featured": false,
-   "added": "2026-12-28",
-   "homepage": "",
-   "repo_desc": "A living colony of Milky Frogs for your GitHub profile.",
-   "stars": 1,
-   "forks": 2,
-   "language": "JavaScript",
-   "license": "Apache-2.0",
-   "license_name": "Apache License 2.0",
-   "archived": false,
-   "fork": false,
-   "topics": [
-    "artificial-life",
-    "github-actions",
-    "github-profile",
-    "profile-readme",
-    "svg-animation",
-    "virtual-pet"
-   ],
-   "created_at": "2026-12-08",
-   "pushed_at": "2026-12-08",
-   "updated_at": "2026-12-08",
-   "avatar": "friends/avatars/xalzeroph.webp",
-   "preview": "friends/previews/xalzeroph__milkyfrogs.webp"
   },
   {
    "id": "forktomorrow/nailong-image-transform-skill",
