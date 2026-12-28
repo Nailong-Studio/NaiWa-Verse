@@ -1,0 +1,53 @@
+name: CF Legacy Cleanup
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "list or delete legacy CF Pages projects"
+        required: true
+        default: "list"
+        type: choice
+        options:
+          - list
+          - delete
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Cloudflare Pages legacy projects
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.error, urllib.request
+          tok = os.environ['CLOUDFLARE_API_TOKEN']
+          acc = os.environ['CLOUDFLARE_ACCOUNT_ID']
+          mode = os.environ.get('MODE', 'list')
+          def cf(method, path):
+              req = urllib.request.Request('https://api.cloudflare.com/client/v4/accounts/' + acc + path, method=method, headers={'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json'})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      raw = r.read().decode()
+                      return r.status, (json.loads(raw) if raw else {})
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read().decode('utf-8', 'ignore')[:500]
+          st, d = cf('GET', '/pages/projects?per_page=100')
+          projects = [p.get('name') for p in (d.get('result', []) if isinstance(d, dict) else [])]
+          print('HTTP', st, 'PROJECTS', projects)
+          for name in ['nailoong-universe', 'nailoong-wallpaper']:
+              if name not in projects:
+                  print('MISSING', name)
+                  continue
+              if mode == 'delete':
+                  st2, r2 = cf('DELETE', '/pages/projects/' + name)
+                  print('DELETE', name, st2, str(r2)[:260])
+              else:
+                  print('FOUND', name)
+          PY
