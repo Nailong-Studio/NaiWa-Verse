@@ -1,5 +1,12 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.12.6（2026-12-29）· Lenis 平滑滚动 + 跨页 View Transitions + Speculation Rules 预取
+
+- **平滑滚动**：自托管 **Lenis 1.3.32**（MIT，`docs/vendor/lenis/lenis.min.js` + LICENSE），仅桌面滚轮生效，触屏保留原生；`nv.js` 在动效开启时初始化、关闭时销毁，返回原生动效开关；搜索面板结果、奶家人右侧档案面板、朋友圈弹窗加 `data-lenis-prevent`，内部滚动不被页面接管。
+- **跨页转场**：`nv.css` 增加 `@view-transition { navigation: auto }`，顶栏与页脚命名共享元素、正文 180–280ms 淡入；不支持或 `prefers-reduced-motion` 自动跳过。
+- **预取加速**：共享页脚增加 `speculationrules`，同源文档 moderate 预取，站内跳转更快；不支持浏览器忽略。
+- **验证**：本地 8 页 + 390 宽无 console error / 0 4xx；滚轮从 0 → 853 平滑滚动；锚点 `#family-strip` 滚到 752；⌘K 搜索面板 11 条结果且内部可滚；动效关闭后 Lenis 销毁、原生滚动恢复（752 → 1252）；`family?char=naidan#graph` 仍定位到 3223 并选中奶蛋；档案面板滚轮只滚面板、页面位移 0；站内导航跨页无报错；`check_site.py --offline` PASS。
+
 ## v1.12.5（2026-12-29）· 8 个页面接入 Nunjucks 共享模板（header / footer 只维护一份）
 
 - **模板去重**：新增 `site/pages/`（8 个页面模板）、`site/partials/header.njk`、`site/partials/footer.njk`、`site/pages-meta.json`；每页重复的顶栏、移动菜单按钮、GitHub 徽标、搜索入口与页脚只维护一份，页面通过 `{% include %}` 引用；`work.html`、`family.html` 等页面的导航高亮与页脚说明由 `pages-meta.json` 提供。

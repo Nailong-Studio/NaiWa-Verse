@@ -29,6 +29,23 @@
     window.dispatchEvent(new CustomEvent('nv:motion', {detail:NV.motion}));
   };
 
+  /* ---------- Lenis 平滑滚动（MIT，darkroom.engineering）：仅滚轮，触屏保持原生 ---------- */
+  let lenis = null;
+  function initLenis(){
+    if(lenis || !NV.motion || typeof Lenis === 'undefined') return;
+    try {
+      lenis = new Lenis({ autoRaf:true, duration:1.05, smoothWheel:true, wheelMultiplier:0.95, touchMultiplier:1.4, anchors:{offset:-76}, autoResize:true, stopInertiaOnNavigate:true });
+      NV.lenis = lenis;
+    } catch(e) { lenis = null; NV.lenis = null; }
+  }
+  function destroyLenis(){
+    if(!lenis) return;
+    try { lenis.destroy(); } catch(e){}
+    lenis = null; NV.lenis = null;
+  }
+  initLenis();
+  window.addEventListener('nv:motion', function(){ if(NV.motion) initLenis(); else destroyLenis(); });
+
   NV.esc = function(s){ return String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); };
   NV.enc = function(p){ return String(p).split('/').map(encodeURIComponent).join('/'); };
   NV.bytes = function(n){ if(!n) return ''; return n>=1048576 ? (n/1048576).toFixed(1)+' MB' : Math.max(1,Math.round(n/1024))+' KB'; };
@@ -217,7 +234,7 @@
     let el=document.getElementById('nvPal');
     if(el) return el;
     el=document.createElement('div'); el.id='nvPal'; el.className='nv-pal'; el.hidden=true;
-    el.innerHTML='<div class="nv-pal-bg" data-pal-close></div><div class="nv-pal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="nv-pal-in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="nvPalInput" type="search" inputmode="search" placeholder="搜星体、奶家人、朋友圈与站外链接…" autocomplete="off" spellcheck="false" aria-label="全站搜索"><kbd>Esc</kbd></div><div class="nv-pal-res" id="nvPalRes"></div><div class="nv-pal-foot"><span class="nv-pal-brand"><img src="official/mf-logo.webp" alt="">奶蛙宇宙 · 全站快速搜索</span><span>↑↓ 选择 · ↵ 打开 · Esc 关闭</span></div></div>';
+    el.innerHTML='<div class="nv-pal-bg" data-pal-close></div><div class="nv-pal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="nv-pal-in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="nvPalInput" type="search" inputmode="search" placeholder="搜星体、奶家人、朋友圈与站外链接…" autocomplete="off" spellcheck="false" aria-label="全站搜索"><kbd>Esc</kbd></div><div class="nv-pal-res" id="nvPalRes" data-lenis-prevent></div><div class="nv-pal-foot"><span class="nv-pal-brand"><img src="official/mf-logo.webp" alt="">奶蛙宇宙 · 全站快速搜索</span><span>↑↓ 选择 · ↵ 打开 · Esc 关闭</span></div></div>';
     document.body.appendChild(el);
     const input=el.querySelector('#nvPalInput');
     input.addEventListener('input', function(){ palQuery=input.value.trim(); palActive=0; palRender(); });

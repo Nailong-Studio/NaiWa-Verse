@@ -304,13 +304,15 @@ html.fd-open,html.fd-open body{overflow:hidden}
   <div class="f-note">奶蛙朋友圈 · 只收名片与链接，不搬代码 · 版权归各作者与仓库</div>
   <div class="f-links"><a href="index.html">首页</a><a href="atlas.html">星图</a><a href="history.html">前世今生</a><a href="collect.html">全网搜集</a><a href="links.html">外链</a><a href="family.html">奶家人</a><a href="friends.html">朋友圈</a><a href="https://naiwawallpaper.pages.dev/" target="_blank" rel="noopener">奶蛙壁纸 ↗</a><a href="https://milkyfrog.com/" target="_blank" rel="noopener">奶蛙官网 ↗</a><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a></div>
 </footer>
+<script src="vendor/lenis/lenis.min.js"></script>
+<script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 </div>
 </div>
 
 <!-- 朋友名片弹窗 -->
 <div class="fd" id="fdetail" hidden>
   <div class="fd-bg" data-fd-close></div>
-  <div class="fd-box" id="fdBox" role="dialog" aria-modal="true" aria-labelledby="fdTitle">
+  <div class="fd-box" id="fdBox" role="dialog" aria-modal="true" aria-labelledby="fdTitle" data-lenis-prevent>
     <button type="button" class="fd-x" id="fdClose" data-fd-close aria-label="关闭名片">✕</button>
     <div class="fd-shot"><img id="fdShot" alt=""><span class="fd-cat" id="fdCat"></span></div>
     <div class="fd-body">
