@@ -1,5 +1,13 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.12.5（2026-12-29）· 8 个页面接入 Nunjucks 共享模板（header / footer 只维护一份）
+
+- **模板去重**：新增 `site/pages/`（8 个页面模板）、`site/partials/header.njk`、`site/partials/footer.njk`、`site/pages-meta.json`；每页重复的顶栏、移动菜单按钮、GitHub 徽标、搜索入口与页脚只维护一份，页面通过 `{% include %}` 引用；`work.html`、`family.html` 等页面的导航高亮与页脚说明由 `pages-meta.json` 提供。
+- **构建工具**：`scripts/build-templates.mjs` 用 **Nunjucks 3.2.4**（BSD-2-Clause）把 `site/pages/*.html` 渲染到 `docs/*.html`，其余 JSON / 图片 / 脚本等静态资产原样保留；`npm run build:templates` / `npm run check:templates` 一条命令重建或校验；`package.json` + `package-lock.json` 只含一个 devDependency。
+- **输出收口**：8 个 docs 页面除页脚链接统一为「首页 / 星图 / 前世今生 / 全网搜集 / 外链 / 奶家人 / 朋友圈 + 站外」外，正文、内联脚本与样式逐字不变；修复旧页脚链接不一致。
+- **CI**：`content-check.yml` 与 `cloudflare-pages.yml` 增加 `setup-node@v4` + `npm ci` + 模板同步校验/构建；新增 `site/**`、`package*.json` 触发路径。
+- **验证**：`npm run check:templates`、`check_site.py --offline` PASS；本地 8 个页面无 console error / 0 4xx，导航 active 各 1 个，页脚链接 10 条，family force-graph / friends / atlas / index 交互回归通过。
+
 ## v1.12.4（2026-12-29）· 修复 force-graph 首次自适应缩放偶发过大
 
 - **修复**：去掉 `requestAnimationFrame` 里过早调用的 `zoomToFit`（节点尚未铺开时 bbox 过小，偶发把奶蛙节点放大到占满画布）；改为在 `onEngineTick` 第 18 个物理步后执行一次 `zoomToFit(0, 42)`，动效关闭时完成适配后再暂停渲染。

@@ -53,6 +53,9 @@ Numbering: `NW-<category index>-<3-digit index>` — *Classic Masters* is catego
 ## Verify locally
 
 ```bash
+npm ci                        # installs Nunjucks (build-time only)
+npm run build:templates       # renders site/pages/*.html + shared partials into docs/*.html
+npm run check:templates       # verifies docs/*.html are in sync with templates
 python3 scripts/check_site.py      # manifest, links, asset files, versions, circle
 python3 -m http.server 8765 --directory docs
 ```

@@ -1,0 +1,30 @@
+<header class="top">
+  <a class="brand" href="index.html">
+    <img class="brand-face" src="official/mf-logo.webp" alt="奶蛙">
+    <span><b>奶蛙宇宙</b><i>NAIWA VERSE</i></span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    {% if navFamily %}
+    <a{% if active == 'index' %} class="on"{% endif %} href="index.html">首页</a>
+    <a{% if active == 'atlas' %} class="on"{% endif %} href="atlas.html">星图</a>
+    <a{% if active == 'family' %} class="on"{% endif %} href="family.html">奶家人</a>
+    <a{% if active == 'friends' %} class="on"{% endif %} href="friends.html">朋友圈</a>
+    <a{% if active == 'history' %} class="on"{% endif %} href="history.html">前世今生</a>
+    <a{% if active == 'collect' %} class="on"{% endif %} href="collect.html">全网搜集</a>
+    <a{% if active == 'links' %} class="on"{% endif %} href="links.html">外链</a>
+    {% else %}
+    <a{% if active == 'index' %} class="on"{% endif %} href="index.html">首页</a>
+    <a{% if active == 'atlas' %} class="on"{% endif %} href="atlas.html">星图</a>
+    <a{% if active == 'history' %} class="on"{% endif %} href="history.html">前世今生</a>
+    <a{% if active == 'collect' %} class="on"{% endif %} href="collect.html">全网搜集</a>
+    <a{% if active == 'links' %} class="on"{% endif %} href="links.html">外链</a>
+    <a{% if active == 'family' %} class="on"{% endif %} href="family.html">奶家人</a>
+    <a{% if active == 'friends' %} class="on"{% endif %} href="friends.html">朋友圈</a>
+    {% endif %}
+  </nav>
+  <div class="top-right">
+    <a class="top-search" href="atlas.html#search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg>搜索</a>
+    <span class="gh"><a href="https://github.com/Nailong-Studio/NaiWa-Verse" target="_blank" rel="noopener">GitHub ↗</a> <b>★ 45</b></span>
+    <button class="menu-btn" aria-label="打开菜单" aria-expanded="false">☰</button>
+  </div>
+</header>

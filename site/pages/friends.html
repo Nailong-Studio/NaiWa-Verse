@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>奶蛙朋友圈 · NAIWA CIRCLE · 奶蛙宇宙</title>
+<meta name="description" content="奶蛙朋友圈：把全网奶蛙、奶龙、奶家人相关的 GitHub 仓库收进一张通讯录——桌宠、小游戏、表情包机器人、光标壁纸、3D 模型、识别数据与创作工具。">
+<meta name="theme-color" content="#06050a">
+<link rel="canonical" href="https://naiwa-verse.pages.dev/friends.html">
+<meta property="og:title" content="奶蛙朋友圈 · NAIWA CIRCLE">
+<meta property="og:description" content="奶蛙、奶龙、奶家人的 GitHub 朋友通讯录：桌宠、游戏、表情包、光标、模型、数据与工具。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://naiwa-verse.pages.dev/official/mf-poster.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="nv.css">
+<style>
+.fhero{padding-bottom:30px}
+.fhero h1{max-width:820px}
+.fhero .side{max-width:440px}
+.fhero-avs{display:flex;align-items:center;gap:8px;margin-top:20px}
+.fhero-avs img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid rgba(239,231,212,.25);background:#14101e}
+.fhero-avs span{font-size:11px;color:#918878;letter-spacing:.06em;margin-left:4px}
+
+/* 最近在忙 */
+.ffeed-wrap{margin:28px 64px 0}
+.ffeed-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:10px}
+.ffeed-head b{font-size:11px;letter-spacing:.2em;color:#d9b45b;font-weight:500}
+.ffeed-head span{font-size:11px;color:#827a6c}
+.ffeed{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:thin;scrollbar-color:rgba(217,180,91,.35) transparent}
+.ffeed::-webkit-scrollbar{height:6px}
+.ffeed::-webkit-scrollbar-thumb{background:rgba(217,180,91,.3);border-radius:99px}
+.feed-i{flex:0 0 246px;display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid rgba(239,231,212,.1);border-radius:12px;background:rgba(255,255,255,.022);text-decoration:none;color:inherit;transition:border-color .2s,background .2s}
+.feed-i:hover{border-color:rgba(217,180,91,.48);background:rgba(217,180,91,.05)}
+.feed-i img{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none;border:1px solid rgba(239,231,212,.16);background:#171221}
+.feed-i .tx{min-width:0}
+.feed-i b{display:block;font-size:12.5px;font-weight:500;color:#eee6d5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.feed-i small{display:block;font-size:10.5px;color:#8e8678;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 工具条 */
+.fctrl{margin-top:30px}
+.fsearchbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.fsearchbar label{display:flex;align-items:center;gap:10px;border:1px solid rgba(239,231,212,.16);border-radius:999px;padding:10px 15px;background:rgba(10,8,18,.55);width:min(430px,100%);box-sizing:border-box}
+.fsearchbar label:focus-within{border-color:rgba(255,216,61,.55)}
+.fsearchbar svg{width:14px;height:14px;color:#d9b45b;flex:none}
+.fsearchbar input{flex:1;min-width:0;background:none;border:none;outline:none;color:#efe7d4;font:inherit;font-size:13px}
+.fsearchbar input::placeholder{color:#8b8273}
+#fqCount{font-size:11.5px;letter-spacing:.06em;color:#918878}
+.fchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.fchips button{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.025);border:1px solid rgba(239,231,212,.14);color:#bdb5a8;border-radius:999px;padding:8px 13px;font:inherit;font-size:12px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.fchips button b{color:#d9b45b;font-weight:500;font-size:11px}
+.fchips button.on,.fchips button:hover{border-color:rgba(217,180,91,.55);color:#efe7d4;background:rgba(217,180,91,.08)}
+.fchips button.on b{color:#ffe08a}
+.fctrl-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.fsort{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#8e8678}
+.fsort select{background:#0d0b15;border:1px solid rgba(239,231,212,.16);border-radius:999px;color:#d8d0c0;padding:7px 30px 7px 12px;font:inherit;font-size:12px;outline:none;cursor:pointer}
+.fsort select:focus-visible{border-color:rgba(255,216,61,.6)}
+.frandom{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(217,180,91,.5);border-radius:999px;background:rgba(217,180,91,.08);color:#f1d28c;padding:8px 14px;font:inherit;font-size:12px;letter-spacing:.04em;cursor:pointer;transition:background .2s,border-color .2s}
+.frandom:hover{background:rgba(217,180,91,.15);border-color:rgba(255,216,61,.8)}
+.fstatus{margin-top:16px;color:#8f8779;font-size:12.5px}
+.ferr{margin-top:16px;padding:22px;border:1px dashed rgba(239,231,212,.2);border-radius:14px;color:#b9b0a0;font-size:13px;line-height:1.8}
+.ferr button{margin-left:8px;border:1px solid rgba(255,216,61,.4);background:rgba(255,216,61,.08);color:#ffe08a;border-radius:999px;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}
+.fempty{margin-top:18px;padding:34px 20px;text-align:center;color:#9c9383;font-size:13px;border:1px dashed rgba(239,231,212,.18);border-radius:14px;background:rgba(255,255,255,.02);line-height:1.9}
+.fempty button{margin-left:8px;border:1px solid rgba(255,216,61,.4);background:rgba(255,216,61,.08);color:#ffe08a;border-radius:999px;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}
+.fempty[hidden],.ferr[hidden]{display:none}
+
+/* 圈子 & 卡片 */
+.fsec{padding:64px 64px 0;scroll-margin-top:12px}
+.fsec[hidden]{display:none}
+.fsec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;border-bottom:1px solid rgba(239,231,212,.1);padding-bottom:15px;margin-bottom:20px}
+.fsec-head h2{font-size:30px;margin-top:8px;color:#efe7d4;font-weight:500;line-height:1.25}
+.fsec-head h2 b{font-family:var(--sans);font-size:12px;font-weight:400;color:#948c7e;letter-spacing:.04em;margin-left:8px;vertical-align:3px}
+.fsec-head .side{max-width:540px;color:#9e978c;font-size:13px;line-height:1.8;text-align:right}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fcard{display:flex;flex-direction:column;border:1px solid rgba(239,231,212,.11);border-radius:15px;overflow:hidden;background:rgba(255,255,255,.022);transition:border-color .25s,transform .25s,background .25s,box-shadow .25s}
+.fcard:hover{border-color:rgba(217,180,91,.5);background:rgba(217,180,91,.035);transform:translateY(-3px);box-shadow:0 18px 40px -26px rgba(0,0,0,.9)}
+.fcard.is-official{border-color:rgba(255,216,61,.3);background:linear-gradient(160deg,rgba(255,216,61,.075),rgba(255,255,255,.018) 55%)}
+.fcard.is-official:hover{border-color:rgba(255,216,61,.65)}
+.fc-hit{display:block;background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit;text-decoration:none;cursor:pointer;min-width:0}
+.fc-hit:focus-visible{outline:2px solid var(--gold2);outline-offset:-3px;border-radius:14px 14px 0 0}
+.fc-shot{position:relative;aspect-ratio:2/1;overflow:hidden;background:#0d0b15;border-bottom:1px solid rgba(239,231,212,.08)}
+.fc-shot img{width:100%;height:100%;object-fit:cover;filter:brightness(.9) saturate(.92);transition:transform .55s ease,filter .3s ease}
+.fcard:hover .fc-shot img{filter:brightness(.97) saturate(1)}
+.fcard:hover .fc-shot img{transform:scale(1.035)}
+.fc-shot:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,5,10,.28),transparent 35%,transparent 70%,rgba(6,5,10,.35));pointer-events:none}
+.fc-cat{position:absolute;left:10px;top:10px;z-index:2;display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border-radius:999px;background:rgba(7,6,14,.8);border:1px solid rgba(239,231,212,.2);color:#e7dcc4;font-size:10.5px;letter-spacing:.04em;backdrop-filter:blur(6px)}
+.fcard.is-official .fc-cat{border-color:rgba(255,216,61,.5);color:#ffe08a}
+.fc-star{position:absolute;right:10px;top:10px;z-index:2;display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;background:rgba(7,6,14,.82);border:1px solid rgba(217,180,91,.3);color:#f1d28c;font-size:10.5px;font-variant-numeric:tabular-nums;backdrop-filter:blur(6px)}
+.fc-flags{position:absolute;left:10px;bottom:9px;z-index:2;display:flex;flex-wrap:wrap;gap:5px}
+.fc-flag{padding:3px 8px;border-radius:999px;background:rgba(7,6,14,.82);border:1px solid rgba(239,231,212,.22);color:#cfc6b6;font-size:10px;letter-spacing:.04em}
+.fc-flag.arch{color:#e6a98f;border-color:rgba(230,169,143,.4)}
+.fc-flag.fork{color:#a9c1e8;border-color:rgba(127,156,199,.45)}
+.fc-body{padding:13px 15px 0}
+.fc-id{display:flex;align-items:center;gap:10px;min-width:0}
+.fc-av{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid rgba(239,231,212,.2);background:#171221;flex:none}
+.fc-t{min-width:0;flex:1}
+.fc-t h3{font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.35;color:#f2ecdf;letter-spacing:.02em;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fc-t .repo{display:block;font-size:11px;color:#8f8779;letter-spacing:.02em;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fc-blurb{font-size:12.5px;line-height:1.82;color:#a9a193;margin-top:10px;min-height:3.6em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.fc-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;max-height:48px;overflow:hidden}
+.fc-tag{font-size:10px;line-height:1.3;padding:3px 7px;border-radius:6px;background:rgba(239,231,212,.055);border:1px solid rgba(239,231,212,.085);color:#a49b8b;white-space:nowrap}
+.fc-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:11px;color:#8a8274;padding:10px 0 11px}
+.fc-meta i{font-style:normal;display:inline-flex;align-items:center;gap:5px}
+.fc-dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:#8f8676}
+.fc-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 15px 12px;border-top:1px solid rgba(239,231,212,.075);margin-top:auto}
+.fc-more{font-size:11.5px;color:#a9a193;letter-spacing:.04em}
+.fc-out{font-size:12px;color:#f1d28c;letter-spacing:.02em;padding-bottom:2px;border-bottom:1px solid rgba(217,180,91,.35);transition:border-color .2s,color .2s}
+.fc-out:hover{color:#ffe08a;border-color:#ffe08a}
+.fc-out:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:3px}
+
+/* 加入说明 */
+.fjoin{margin-top:60px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:26px;align-items:center;padding:24px 26px;border:1px solid rgba(217,180,91,.28);border-radius:18px;background:linear-gradient(140deg,rgba(217,180,91,.08),rgba(255,255,255,.018))}
+.fjoin h2{font-family:var(--serif);font-size:27px;font-weight:600;color:#f4ecd9;line-height:1.35;margin-bottom:8px}
+.fjoin p{font-size:12.5px;line-height:1.9;color:#a9a193}
+.fjoin .acts{display:flex;flex-wrap:wrap;gap:10px}
+.fjoin .acts a{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid rgba(217,180,91,.45);border-radius:999px;color:#f1d28c;font-size:12px;letter-spacing:.03em;text-decoration:none;background:rgba(217,180,91,.06);transition:background .2s,border-color .2s}
+.fjoin .acts a:hover{background:rgba(217,180,91,.14);border-color:rgba(255,216,61,.8)}
+.fjoin .acts a.ghost{border-color:rgba(239,231,212,.18);color:#b6ad9d;background:rgba(255,255,255,.02)}
+.fnote{margin-top:22px;padding:20px 22px;border:1px solid rgba(239,231,212,.1);border-radius:14px;background:rgba(255,255,255,.02);color:#9e978c;font-size:12.5px;line-height:1.95}
+.fnote b{color:#e7dcc4;font-weight:500}
+
+/* 名片弹窗 */
+.fd{position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;padding:24px}
+.fd[hidden]{display:none}
+.fd-bg{position:absolute;inset:0;background:rgba(3,2,8,.78);backdrop-filter:blur(8px)}
+.fd-box{position:relative;width:min(760px,100%);max-height:88vh;overflow:auto;border:1px solid rgba(217,180,91,.32);border-radius:20px;background:#0c0a14;box-shadow:0 40px 90px -35px rgba(0,0,0,.95);overscroll-behavior:contain}
+.fd-box:focus{outline:none}
+.fd-x{position:absolute;right:12px;top:12px;z-index:3;width:36px;height:36px;border-radius:50%;border:1px solid rgba(239,231,212,.24);background:rgba(7,6,14,.78);color:#e7dcc4;font-size:14px;cursor:pointer;backdrop-filter:blur(6px)}
+.fd-x:hover{border-color:rgba(255,216,61,.65);color:#fff}
+.fd-x:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.fd-shot{position:relative;aspect-ratio:2.2/1;background:#151020;border-bottom:1px solid rgba(239,231,212,.1);overflow:hidden}
+.fd-shot img{width:100%;height:100%;object-fit:cover}
+.fd-cat{position:absolute;left:14px;top:14px;padding:4px 10px;border-radius:999px;background:rgba(7,6,14,.84);border:1px solid rgba(217,180,91,.4);color:#f1d28c;font-size:10.5px;letter-spacing:.08em}
+.fd-body{padding:20px 24px 24px}
+.fd-head{display:flex;align-items:flex-start;gap:14px}
+.fd-head img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:1px solid rgba(239,231,212,.24);background:#171221;flex:none}
+.fd-head h2{font-family:var(--serif);font-size:27px;line-height:1.3;font-weight:600;color:#f4ecd9;overflow-wrap:anywhere}
+.fd-repo{display:inline-block;margin-top:5px;font-size:12px;color:#a69d8d;word-break:break-all}
+.fd-repo:hover{color:#f1d28c}
+.fd-blurb{margin-top:15px;font-size:14px;line-height:1.9;color:#e0d7c7}
+.fd-desc{margin-top:8px;font-size:12.5px;line-height:1.8;color:#938b7d}
+.fd-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.fd-tags span{font-size:10.5px;padding:4px 9px;border-radius:999px;background:rgba(217,180,91,.08);border:1px solid rgba(217,180,91,.22);color:#d8c193}
+.fd-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:18px;border:1px solid rgba(239,231,212,.1);border-radius:13px;overflow:hidden;background:rgba(239,231,212,.1)}
+.fd-stats div{background:#0d0b16;padding:11px 12px}
+.fd-stats b{display:block;font-family:var(--serif);font-size:20px;font-weight:500;color:#f1d28c;line-height:1.2;overflow-wrap:anywhere}
+.fd-stats span{display:block;font-size:10px;color:#847c6e;letter-spacing:.1em;margin-top:4px}
+.fd-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.fd-actions a,.fd-actions button{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 15px;border-radius:999px;font:inherit;font-size:12.5px;letter-spacing:.03em;cursor:pointer;text-decoration:none}
+.fd-actions .pri{background:#f5d66b;border:1px solid #f5d66b;color:#1a1510;font-weight:500}
+.fd-actions .pri:hover{background:#ffe188}
+.fd-actions .sec{background:none;border:1px solid rgba(239,231,212,.22);color:#d9d0bf}
+.fd-actions .sec:hover{border-color:rgba(217,180,91,.55);color:#f1d28c}
+.fd-actions .pri:focus-visible,.fd-actions .sec:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.fd-note{margin-top:14px;font-size:11.5px;line-height:1.75;color:#827a6c}
+html.fd-open,html.fd-open body{overflow:hidden}
+
+@media(max-width:1180px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+  .fhero{padding:44px 20px 26px;display:block}
+  .fhero h1{font-size:36px;line-height:1.22;margin-top:14px}
+  .fhero .side{margin-top:14px;max-width:none;font-size:12.5px;line-height:1.95}
+  .fhero-avs{margin-top:16px;flex-wrap:wrap;gap:6px}
+  .fhero-avs img{width:30px;height:30px}
+  .fhero-avs span{flex-basis:100%;margin-left:0;margin-top:3px}
+  .fstats{margin:0 20px}
+  .fstats .c-stat{padding:18px 14px}
+  .fstats .c-stat b{font-size:28px}
+  .fstats .c-stat span{font-size:9.5px;letter-spacing:.12em}
+  .ffeed-wrap{margin:22px 20px 0}
+  .fctrl{padding-left:20px;padding-right:20px}
+  .fsec{padding:48px 20px 0}
+  .fsec-head{display:block;padding-bottom:12px;margin-bottom:16px}
+  .fsec-head h2{font-size:25px}
+  .fsec-head .side{text-align:left;margin-top:8px;font-size:12px}
+  .fgrid{gap:12px}
+  .fjoin{grid-template-columns:1fr;padding:20px 18px;margin:46px 20px 0;gap:16px}
+  .fjoin h2{font-size:23px}
+  .fnote{margin:18px 20px 0;padding:16px 16px;font-size:12px}
+  .fd{padding:10px;align-items:flex-end}
+  .fd-box{max-height:92vh;border-radius:18px}
+  .fd-shot{aspect-ratio:2/1}
+  .fd-body{padding:16px 16px 20px}
+  .fd-head h2{font-size:22px}
+  .fd-head img{width:48px;height:48px}
+  .fd-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .fd-actions a,.fd-actions button{flex:1 1 auto}
+}
+@media(max-width:640px){
+  .fgrid{grid-template-columns:1fr}
+  .fsec-head h2{font-size:24px}
+  .fstats{grid-template-columns:repeat(2,1fr)}
+  .fstats .c-stat:nth-child(2){border-right:none}
+  .fstats .c-stat:nth-child(-n+2){border-bottom:1px solid var(--line2)}
+  .feed-i{flex-basis:222px}
+  .fc-blurb{min-height:0}
+  .fd-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:380px){
+  .fchips button{padding:7px 10px;font-size:11px}
+  .frandom{width:100%;justify-content:center}
+}
+@media(max-width:360px){
+  .fhero h1{font-size:29px;letter-spacing:.05em}
+  .fhero-avs img{width:27px;height:27px}
+}
+</style>
+</head>
+<body>
+<div class="stage">
+<canvas id="stars"></canvas>
+<div class="nebula"></div>
+<div class="grain"></div>
+<div class="page">
+{% include "header.njk" %}
+
+<section class="c-hero fhero">
+  <div>
+    <div class="eyebrow">NAIWA CIRCLE · 奶蛙朋友圈</div>
+    <h1>奶蛙的站外朋友，<br><em>都在这张通讯录里</em></h1>
+    <div class="fhero-avs" id="fheroAvs" aria-hidden="true"></div>
+  </div>
+  <div class="side">把 GitHub 上和奶蛙、奶龙、奶家人有关的公开仓库与作者收进通讯录：桌宠、小游戏、表情包机器人、光标壁纸、3D 模型、识别数据与创作工具。每张名片都通向原作者，本站只登记索引与快照，不搬运代码。</div>
+</section>
+
+<div class="c-stats fstats">
+  <div class="c-stat"><b id="fsTotal">215</b><span>位朋友</span></div>
+  <div class="c-stat"><b id="fsCats">8</b><span>个圈子</span></div>
+  <div class="c-stat"><b id="fsOwners">202</b><span>位作者</span></div>
+  <div class="c-stat"><b id="fsStars">1.9k</b><span>社区星标（合计）</span></div>
+</div>
+
+<div class="ffeed-wrap" id="ffeedWrap">
+  <div class="ffeed-head"><b>RECENTLY · 最近在忙</b><span>按仓库最近推送排序，点开看名片</span></div>
+  <div class="ffeed" id="ffeed"></div>
+</div>
+
+<section class="sec fctrl" id="search">
+  <div class="fsearchbar">
+    <label><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="fq" type="search" placeholder="搜桌宠、游戏、光标、作者、标签…" autocomplete="off" aria-label="搜索奶蛙朋友圈"></label>
+    <span id="fqCount">共 215 位朋友</span>
+  </div>
+  <div class="fchips" id="fchips" role="group" aria-label="按圈子筛选"></div>
+  <div class="fctrl-row">
+    <label class="fsort">排序
+      <select id="fsort" aria-label="排序方式">
+        <option value="featured">推荐优先</option>
+        <option value="stars">星标最高</option>
+        <option value="recent">最近更新</option>
+        <option value="new">刚出生</option>
+        <option value="name">按名字</option>
+      </select>
+    </label>
+    <button type="button" class="frandom" id="frandom">随机串门 ✦</button>
+  </div>
+  <noscript>
+    <div class="fnote"><b>需要开启 JavaScript</b>　朋友圈名片墙由 <a href="friends.json" style="color:#f1d28c">friends.json</a> 动态渲染；也可以直接去 <a href="https://github.com/search?q=%E5%A5%B6%E8%9B%99&amp;type=repositories" target="_blank" rel="noopener" style="color:#f1d28c">GitHub 搜索「奶蛙」</a>。</div>
+  </noscript>
+  <div class="fstatus" id="fstatus">正在整理通讯录…</div>
+  <div class="ferr" id="ferr" hidden>朋友圈数据没加载出来。<button type="button" id="fretry">重新加载</button></div>
+  <div class="fempty" id="fempty" hidden>没有找到匹配的朋友，换个关键词或清空筛选。<button type="button" id="fclear">清空筛选</button></div>
+</section>
+
+<main id="fmain" aria-live="polite"></main>
+
+<section class="fjoin" id="join">
+  <div>
+    <h2>你的仓库，也是奶蛙 / 奶龙朋友吗？</h2>
+    <p>欢迎自荐收录，或者来认领已有名片。只要明确和奶蛙、奶龙、奶家人相关，公开可访问，就能来通讯录占个座。只收名片、不搬代码；作者想改名、换简介或下架，也直接开 Issue 说一声。</p>
+  </div>
+  <div class="acts">
+    <a href="https://github.com/Nailong-Studio/NaiWa-Verse/issues/new?template=friend-submit.yml" target="_blank" rel="noopener">自荐 / 认领名片 ↗</a>
+    <a class="ghost" href="https://github.com/Nailong-Studio/NaiWa-Verse/issues/new?template=friend-removal.yml" target="_blank" rel="noopener">申请下架 / 修改 ↗</a>
+  </div>
+</section>
+
+<div class="fnote">
+  <b>朋友圈收录原则</b>　① 明确和奶蛙 / 奶龙 / 奶家人相关，公开可访问，非空仓、非纯 fork 搬运；② 只登记仓库名片、作者头像与 GitHub 自动生成的预览图，不镜像代码，版权归各作者与仓库所有；③ 已归档仓库标「已归档」，派生仓标「派生」；④ 星标、最近更新等是自动刷新快照（<span id="fupdated">2026-12-28</span>），会随 GitHub 变化；⑤ 每周由 GitHub Actions 自动扫描候选并开 Issue，人工审核后才上线；⑥ 想自荐、认领、改名或下架，请走上方 Issue 入口。
+</div>
+
+{% include "footer.njk" %}
+</div>
+</div>
+
+<!-- 朋友名片弹窗 -->
+<div class="fd" id="fdetail" hidden>
+  <div class="fd-bg" data-fd-close></div>
+  <div class="fd-box" id="fdBox" role="dialog" aria-modal="true" aria-labelledby="fdTitle">
+    <button type="button" class="fd-x" id="fdClose" data-fd-close aria-label="关闭名片">✕</button>
+    <div class="fd-shot"><img id="fdShot" alt=""><span class="fd-cat" id="fdCat"></span></div>
+    <div class="fd-body">
+      <div class="fd-head">
+        <img id="fdAv" alt="">
+        <div style="min-width:0"><h2 id="fdTitle"></h2><a class="fd-repo" id="fdRepo" href="#" target="_blank" rel="noopener"></a></div>
+      </div>
+      <p class="fd-blurb" id="fdBlurb"></p>
+      <p class="fd-desc" id="fdDesc"></p>
+      <div class="fd-tags" id="fdTags"></div>
+      <div class="fd-stats" id="fdStats"></div>
+      <div class="fd-actions">
+        <a class="pri" id="fdGit" href="#" target="_blank" rel="noopener">去 GitHub 串门 ↗</a>
+        <a class="sec" id="fdHome" href="#" target="_blank" rel="noopener" hidden>项目主页 ↗</a>
+        <button class="sec" type="button" id="fdCopy">复制仓库地址</button>
+      </div>
+      <div class="fd-note" id="fdNote"></div>
+    </div>
+  </div>
+</div>
+
+<script src="stars.js"></script>
+<script src="nv.js"></script>
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const esc=s=>NV.esc(s==null?'':String(s));
+  const enc=s=>NV.enc(s==null?'':String(s));
+  let doc=null, items=[], cats=[], byId={}, catName={}, catOrder={};
+  let state={cat:'all', q:'', sort:'featured'};
+  let fdPrev=null, fdOpen=false, copyTimer=null;
+
+  function fmtDate(s){ return s ? String(s).replace(/-/g,'.') : '—'; }
+  function fmtStar(n){ n=Number(n)||0; return n>=1000 ? (n/1000).toFixed(1).replace(/\.0$/,'')+'k' : String(n); }
+  function fmtK(n){ n=Number(n)||0; return n>=1000 ? (n/1000).toFixed(1).replace(/\.0$/,'')+'k' : String(n); }
+  function langColor(l){
+    const m={'JavaScript':'#f1e05a','TypeScript':'#3178c6','Python':'#3572A5','C#':'#178600','C++':'#f34b7d','C':'#555555','HTML':'#e34c26','CSS':'#563d7c','PowerShell':'#012456','Rust':'#dea584','Swift':'#F05138','Kotlin':'#A97BFF','Java':'#b07219','GDScript':'#355570','Ren\'Py':'#ff7f7f','TeX':'#3D6117','Vue':'#41b883','Shell':'#89e051','Dart':'#00B4AB','Objective-C':'#438eff','Jupyter Notebook':'#DA5B0B','Scala':'#c22d40','Assembly':'#6E4C13','Ruby':'#701516','Go':'#00ADD8'};
+    return m[l]||'#9c9383';
+  }
+
+  function buildStats(){
+    const total=items.length, owners=new Set(items.map(x=>x.owner)).size;
+    const stars=items.reduce((a,x)=>a+(Number(x.stars)||0),0);
+    $('fsTotal').textContent=total; $('fsCats').textContent=cats.length; $('fsOwners').textContent=owners; $('fsStars').textContent=fmtK(stars);
+    $('fupdated').textContent=doc.updated||'';
+  }
+  function buildHeroAvs(){
+    const picks=items.slice().sort((a,b)=>(b.featured?1:0)-(a.featured?1:0) || (b.stars||0)-(a.stars||0)).slice(0,8);
+    $('fheroAvs').innerHTML=picks.map(it=>`<img src="${enc(it.avatar)}" alt="" loading="lazy">`).join('')+`<span>+${Math.max(0,items.length-picks.length)} 位朋友在通讯录里</span>`;
+  }
+  function buildFeed(){
+    const sorted=items.slice().sort((a,b)=>String(b.pushed_at||'').localeCompare(String(a.pushed_at||'')) || (b.stars||0)-(a.stars||0)).slice(0,7);
+    $('ffeed').innerHTML=sorted.map(it=>`<a class="feed-i" href="friends.html?id=${enc(it.id)}" data-open="${esc(it.id)}"><img src="${enc(it.avatar)}" alt="" loading="lazy"><span class="tx"><b>${esc(it.title)}</b><small>${esc(it.owner)}/${esc(it.full_name.split('/')[1])} · ${fmtDate(it.pushed_at)}</small></span></a>`).join('');
+  }
+  function buildChips(){
+    const counts={}; items.forEach(it=>counts[it.category]=(counts[it.category]||0)+1);
+    $('fchips').innerHTML=`<button type="button" class="on" data-cat="all">全部 <b>${items.length}</b></button>`+cats.map(c=>`<button type="button" data-cat="${esc(c.id)}">${esc(c.name)} <b>${counts[c.id]||0}</b></button>`).join('');
+    $('fchips').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      state.cat=b.dataset.cat;
+      $('fchips').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+      render();
+    }));
+  }
+  function matches(it,tokens){
+    if(state.cat!=='all' && it.category!==state.cat) return false;
+    if(!tokens.length) return true;
+    if(tokens.every(t=>hay(it).indexOf(t)>=0)) return true;
+    return false;
+  }
+  function hay(it){
+    return (it.title+' '+it.full_name+' '+it.blurb+' '+(it.repo_desc||'')+' '+(it.tags||[]).join(' ')+' '+(it.topics||[]).join(' ')+' '+(it.category||'')+' '+(catName[it.category]||'')+' '+(it.language||'')+' '+it.owner).toLowerCase();
+  }
+  function visibleItems(){
+    const tokens=state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let list=items.filter(it=>matches(it,tokens));
+    if(state.cat!=='all'){ /* already filtered */ }
+    return list;
+  }
+  function sortList(list){
+    if(state.sort==='featured') return list; // JSON already curated order
+    const c=list.slice();
+    if(state.sort==='stars') c.sort((a,b)=>(b.stars||0)-(a.stars||0) || a.title.localeCompare(b.title,'zh'));
+    else if(state.sort==='recent') c.sort((a,b)=>String(b.pushed_at||'').localeCompare(String(a.pushed_at||'')) || (b.stars||0)-(a.stars||0));
+    else if(state.sort==='new') c.sort((a,b)=>String(b.created_at||'').localeCompare(String(a.created_at||'')) || (b.stars||0)-(a.stars||0));
+    else if(state.sort==='name') c.sort((a,b)=>a.title.localeCompare(b.title,'zh'));
+    return c;
+  }
+  function cardHtml(it,i){
+    const c=catName[it.category]||it.category;
+    const flags=[];
+    if(it.archived) flags.push('<span class="fc-flag arch">已归档</span>');
+    if(it.fork) flags.push('<span class="fc-flag fork">派生</span>');
+    const color=langColor(it.language);
+    return `<article class="fcard${it.category==='official'?' is-official':''}">
+      <a class="fc-hit" href="friends.html?id=${enc(it.id)}" data-open="${esc(it.id)}" aria-label="查看名片：${esc(it.title)}">
+        <div class="fc-shot">
+          <img src="${enc(it.preview)}" alt="${esc(it.title)} 的 GitHub 预览卡" loading="${i<6?'eager':'lazy'}" decoding="async">
+          <span class="fc-cat">${esc(c)}</span>
+          <span class="fc-star">★ ${fmtStar(it.stars)}</span>
+          ${flags.length?`<span class="fc-flags">${flags.join('')}</span>`:''}
+        </div>
+        <div class="fc-body">
+          <div class="fc-id">
+            <img class="fc-av" src="${enc(it.avatar)}" alt="" loading="lazy">
+            <div class="fc-t"><h3>${esc(it.title)}</h3><span class="repo">${esc(it.full_name)}</span></div>
+          </div>
+          <p class="fc-blurb">${esc(it.blurb)}</p>
+          <div class="fc-tags">${(it.tags||[]).slice(0,4).map(t=>`<span class="fc-tag">${esc(t)}</span>`).join('')}</div>
+          <div class="fc-meta">
+            ${it.language?`<i><span class="fc-dot" style="background:${color}"></span>${esc(it.language)}</i>`:''}
+            ${it.license && it.license!=='NOASSERTION'?`<i>${esc(it.license)}</i>`:''}
+            <i>更新 ${fmtDate(it.pushed_at)}</i>
+          </div>
+        </div>
+      </a>
+      <div class="fc-foot"><span class="fc-more">点开看名片</span><a class="fc-out" href="${esc(it.repo_url)}" target="_blank" rel="noopener">去串门 ↗</a></div>
+    </article>`;
+  }
+  function render(){
+    if(!doc) return;
+    const list=visibleItems();
+    const groups={};
+    list.forEach(it=>{ (groups[it.category]=groups[it.category]||[]).push(it); });
+    let html='';
+    let idx=0;
+    cats.forEach((c,ci)=>{
+      let arr=groups[c.id]; if(!arr||!arr.length) return;
+      arr=sortList(arr);
+      html+=`<section class="fsec" id="cat-${esc(c.id)}" data-cat="${esc(c.id)}">
+        <div class="fsec-head"><div><div class="eyebrow">${String(ci+1).padStart(2,'0')} · ${esc(c.en)}</div><h2>${esc(c.name)}<b>${arr.length} 位</b></h2></div><div class="side">${esc(c.desc)}</div></div>
+        <div class="fgrid">${arr.map((it,i)=>cardHtml(it,idx++)).join('')}</div>
+      </section>`;
+    });
+    $('fmain').innerHTML=html;
+    $('fstatus').hidden=true;
+    $('fempty').hidden=list.length>0;
+    $('fqCount').textContent=(state.q.trim()||state.cat!=='all') ? `显示 ${list.length} / ${items.length} 位朋友` : `共 ${items.length} 位朋友`;
+    bindCards();
+  }
+  function bindCards(){
+    $('fmain').querySelectorAll('[data-open]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+        e.preventDefault(); openDetail(a.dataset.open);
+      });
+    });
+  }
+  function catById(id){ return cats.find(c=>c.id===id) || {name:id,en:''}; }
+
+  function openDetail(id, push){
+    const it=byId[String(id||'').toLowerCase()]; if(!it) return;
+    const c=catById(it.category);
+    fdPrev=document.activeElement;
+    $('fdShot').src=it.preview; $('fdShot').alt=it.title+' 的 GitHub 预览卡';
+    $('fdCat').textContent=c.name; $('fdTitle').textContent=it.title;
+    $('fdRepo').textContent=it.full_name+' ↗'; $('fdRepo').href=it.repo_url;
+    $('fdAv').src=it.avatar; $('fdAv').alt=it.owner+' 的头像';
+    $('fdBlurb').textContent=it.blurb;
+    if(it.repo_desc && it.repo_desc.trim() && it.repo_desc.trim()!==it.blurb.trim()){ $('fdDesc').textContent='GitHub 原简介：'+it.repo_desc; $('fdDesc').hidden=false; } else $('fdDesc').hidden=true;
+    const tags=(it.tags||[]).concat(it.topics||[]).filter((v,i,a)=>v&&a.indexOf(v)===i).slice(0,10);
+    $('fdTags').innerHTML=tags.map(t=>`<span>${esc(t)}</span>`).join('');
+    const lic=(!it.license || it.license==='NOASSERTION') ? '自定义许可' : it.license;
+    const stats=[
+      ['★ '+fmtStar(it.stars),'星标'],
+      [fmtStar(it.forks),'派生'],
+      [it.language||'—','语言'],
+      [lic,'许可'],
+      [it.owner,'作者'],
+      [fmtDate(it.created_at),'创建'],
+      [fmtDate(it.pushed_at),'最近推送'],
+      [fmtDate(it.added),'收录日期']
+    ];
+    $('fdStats').innerHTML=stats.map(s=>`<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('');
+    $('fdGit').href=it.repo_url;
+    const home=$('fdHome');
+    if(/^https?:\/\//i.test(it.homepage||'')){ home.href=it.homepage; home.hidden=false; } else home.hidden=true;
+    const notes=[];
+    if(it.archived) notes.push('该仓库已归档（只读）。');
+    if(it.fork) notes.push('该仓库是派生（fork）仓。');
+    notes.push(`数据快照 ${doc.updated||''}，星标与最近更新会随 GitHub 变化；只收名片，不搬代码。`);
+    $('fdNote').textContent=notes.join(' ');
+    $('fdCopy').textContent='复制仓库地址';
+    $('fdetail').hidden=false;
+    document.documentElement.classList.add('fd-open');
+    fdOpen=true;
+    if(push!==false){ try{ history.replaceState(null,'','friends.html?id='+encodeURIComponent(it.id)); }catch(e){} }
+    setTimeout(()=>{ try{ $('fdClose').focus(); }catch(e){} }, 30);
+  }
+  function closeDetail(updateUrl){
+    if(!fdOpen) return;
+    $('fdetail').hidden=true; document.documentElement.classList.remove('fd-open'); fdOpen=false;
+    if(updateUrl!==false){ try{ history.replaceState(null,'',location.pathname); }catch(e){} }
+    if(fdPrev && document.contains(fdPrev) && fdPrev.focus){ try{ fdPrev.focus({preventScroll:true}); }catch(e){} }
+    fdPrev=null;
+  }
+  function bindModal(){
+    document.addEventListener('click',function(e){
+      const a=e.target.closest('.feed-i[data-open]'); if(!a) return;
+      if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+      e.preventDefault(); openDetail(a.dataset.open);
+    });
+    $('fdetail').addEventListener('click',function(e){ if(e.target.closest('[data-fd-close]')) closeDetail(); });
+    $('fdetail').addEventListener('keydown',function(e){
+      if(e.key==='Escape'){ e.preventDefault(); closeDetail(); return; }
+      if(e.key==='Tab'){
+        const f=[...$('fdBox').querySelectorAll('a[href]:not([hidden]),button:not([disabled])')].filter(x=>x.offsetParent!==null);
+        if(!f.length) return; const first=f[0], last=f[f.length-1];
+        if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
+        else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
+      }
+    });
+    $('fdCopy').addEventListener('click',function(){
+      const cur=currentFdItem;
+      if(!cur) return;
+      const url=cur.repo_url;
+      const done=ok=>{ $('fdCopy').textContent=ok?'已复制 ✓':'复制失败'; clearTimeout(copyTimer); copyTimer=setTimeout(()=>{ $('fdCopy').textContent='复制仓库地址'; },1600); };
+      if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(()=>done(true)).catch(()=>fallbackCopy(url,done));
+      else fallbackCopy(url,done);
+    });
+    window.addEventListener('popstate',function(){
+      const id=(new URLSearchParams(location.search).get('id')||'').toLowerCase();
+      if(id && byId[id]) openDetail(id,false); else if(fdOpen) closeDetail(false);
+    });
+  }
+  let currentFdItem=null;
+  function fallbackCopy(text,done){
+    try{
+      const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+      const ok=document.execCommand('copy'); document.body.removeChild(ta); done(!!ok);
+    }catch(e){ done(false); }
+  }
+  const _openDetail=openDetail;
+  openDetail=function(id,push){
+    currentFdItem=byId[String(id||'').toLowerCase()]||null;
+    _openDetail(id,push);
+  };
+
+  function bindControls(){
+    let t;
+    $('fq').addEventListener('input',function(){ clearTimeout(t); t=setTimeout(()=>{ state.q=$('fq').value||''; render(); },120); });
+    $('fsort').addEventListener('change',function(){ state.sort=$('fsort').value; render(); });
+    $('frandom').addEventListener('click',function(){
+      const list=visibleItems(); if(!list.length){ return; }
+      const it=list[Math.floor(Math.random()*list.length)];
+      openDetail(it.id);
+    });
+    $('fclear').addEventListener('click',function(){
+      $('fq').value=''; state.q=''; state.cat='all'; state.sort='featured'; $('fsort').value='featured';
+      $('fchips').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.cat==='all'));
+      render();
+    });
+    $('fmain').addEventListener('click',function(e){
+      const a=e.target.closest('[data-open]');
+      if(a && !e.target.closest('.fc-out')){ /* handled per anchor */ }
+    });
+  }
+
+  function init(){
+    $('fstatus').hidden=false; $('fstatus').textContent='正在整理通讯录…'; $('ferr').hidden=true;
+    fetch('friends.json').then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(d=>{
+      doc=d; items=d.items||[]; cats=d.categories||[];
+      byId={}; catName={}; catOrder={};
+      cats.forEach((c,i)=>{ catName[c.id]=c.name; catOrder[c.id]=i; });
+      items.forEach(it=>{ byId[it.id]=it; });
+      buildStats(); buildHeroAvs(); buildFeed(); buildChips(); bindModal(); bindControls(); render();
+      const id=(new URLSearchParams(location.search).get('id')||'').toLowerCase();
+      if(id && byId[id]) openDetail(id,false);
+    }).catch(()=>{
+      $('fstatus').hidden=true; $('ferr').hidden=false;
+    });
+  }
+  $('fretry').addEventListener('click',init);
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+</script>
+</body>
+</html>

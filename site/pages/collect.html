@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全网搜集 · 奶蛙宇宙 NAIWA VERSE</title>
+<meta name="description" content="奶蛙宇宙 · 全网搜集：每一件入库素材的来源、作者、授权与原始链接，逐条登记在册。">
+<meta name="theme-color" content="#06050a">
+<link rel="canonical" href="https://naiwa-verse.pages.dev/collect.html">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="nv.css">
+</head>
+<body>
+<div class="stage">
+<canvas id="stars"></canvas>
+<div class="nebula"></div>
+<div class="grain"></div>
+<div class="page">
+
+{% include "header.njk" %}
+
+<section class="c-hero">
+  <div>
+    <div class="eyebrow">OPEN COLLECTION · 全网搜集</div>
+    <h1>全网搜来的每一张，<br><em>都登记在册</em></h1>
+  </div>
+  <div class="side">贴吧、QQ 群、B 站、GitHub 仓库、海内外社交平台——这不是一座只收自己作品的馆。2026.12 新增的 1666 件社区投稿来自 <a href="https://github.com/lin-alg/NaiLoong" target="_blank" rel="noopener">lin-alg/NaiLoong</a>；v1.3 已逐图重写画面描述，并按名画改编、大笑主题、艺术场景、带字表情四类重新归位；同时补入 12 件语音音效与 2 支同人视频，并新增 63 条外链的「外链总账」。外部素材逐件登记来源、作者、授权与原始链接。</div>
+</section>
+
+<div class="c-stats" id="cstats">
+  <div class="c-stat"><b id="cs-total">2262</b><span>在册星体</span></div>
+  <div class="c-stat"><b id="cs-ext">1933</b><span>外部搜集</span></div>
+  <div class="c-stat"><b id="cs-src">17</b><span>来源登记</span></div>
+  <div class="c-stat"><b id="cs-cat">16</b><span>星座分类</span></div>
+</div>
+
+<section class="sec" style="padding-top:66px">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow">SOURCE LEDGER · 来源账本</div>
+      <h2 style="margin-top:16px;font-size:34px">每一笔来源，都写清楚</h2>
+    </div>
+    <div class="side">点击任意一行，会在星图里按来源过滤出对应星体。本站为民间非官方档案，如权利人认为某条不宜收录，可通过 Issue 联系下架。</div>
+  </div>
+  <div class="ledger" id="ledger"></div>
+  <div class="c-note">
+    <b>入库原则</b>　① 先写画面，再写来源：同名登记卡（.txt）记录标题、叙事、来源链接、版权与许可；② 外部素材必须标明作者与授权，MIT / CC BY 4.0 / 社区共有逐条写清；③ 一图一档、像素级去重，重复投稿只留最早或质量最好的一件；④ 不收录令牌、密钥、个人隐私与无关图片；⑤ 官方角色权利归原权利人，本站只做非商业民间二创记录，如权利人异议可联系下架。
+  </div>
+</section>
+
+<section class="sec" style="padding-top:74px">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow">EXTERNAL STARS · 外部星体</div>
+      <h2 style="margin-top:16px;font-size:34px">来自别人的创作，<br>也有名字</h2>
+    </div>
+    <div class="side" id="extNote">正在清点…</div>
+  </div>
+  <div class="vgrid" id="extGrid"></div>
+  <button class="loadmore hidden" id="extMore">展开全部外部星体</button>
+</section>
+
+<section class="sec" id="offsite" style="padding-top:74px">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow">ELSEWHERE · 站外视频</div>
+      <h2 style="margin-top:16px;font-size:34px">站外还有一整个链接账本，<br>去原作者那里看</h2>
+    </div>
+    <div class="side">这里只列 2 支代表短片；B 站 44 条视频入口、9 条抖音分享、小红书与动态图/表情包图库共 63 条外链，已全部登记在 <a href="links.html" style="color:var(--gold2)">外链总账 ↗</a>。这些作品未托管在本站，版权归原作者所有。</div>
+  </div>
+  <div class="c-note" style="display:flex;flex-direction:column;gap:14px">
+    <p><b>《奶蛙·彼岸》</b>　8 分 27 秒 3D 动画短片 · B 站 · 制作项目 <a href="https://github.com/syydaniel/naiwa-beyond" target="_blank" rel="noopener">syydaniel/naiwa-beyond</a>（MIT，仓库仅含制作文档与剧照，未提供视频文件） · <a href="https://www.bilibili.com/video/BV15cn664EJQ/" target="_blank" rel="noopener">去 B 站观看 ↗</a></p>
+    <p><b>《奶蛙测试 The Naiwa Test》</b>　9:16 纯代码动画 · 抖音 · 制作项目 <a href="https://github.com/ericchan916/naiwa-test" target="_blank" rel="noopener">ericchan916/naiwa-test</a>（MIT，README 明确只开源源码与高清剧照，不提供 MP4 下载） · <a href="https://v.douyin.com/jFsSveywc4A" target="_blank" rel="noopener">去抖音观看 ↗</a></p>
+    <p><a href="links.html"><b>→ 打开完整外链总账（原创动画 / 手书 / 橡皮泥手工 / 抖音分享 / GIF 图库）</b></a></p>
+  </div>
+</section>
+
+{% include "footer.njk" %}
+
+</div>
+</div>
+<script src="stars.js"></script>
+<script src="nv.js"></script>
+<script>
+(function(){
+  const esc=NV.esc, $=id=>document.getElementById(id);
+  const isSelf=it=>it.source==='奶蛙艺术圣殿';
+  const isDerived=it=>String(it.source||'').startsWith('本仓库由');
+  NV.load().then(m=>{
+    const ext=m.items.filter(it=>!isSelf(it)&&!isDerived(it));
+    ext.sort((a,b)=>((b.source||"").indexOf("lin-alg/NaiLoong")>=0)-((a.source||"").indexOf("lin-alg/NaiLoong")>=0));
+    const sources=[...new Set(ext.map(it=>it.source))];
+    $('cs-total').textContent=m.total;
+    $('cs-ext').textContent=ext.length;
+    $('cs-src').textContent=new Set(m.items.map(it=>isDerived(it)?'本仓库派生':it.source)).size;
+    $('cs-cat').textContent=m.categories.length;
+
+    // ledger groups
+    const groups=new Map();
+    m.items.forEach(it=>{
+      let key=it.source;
+      if(isDerived(it)) key='本仓库派生（姿势壁纸）';
+      if(!groups.has(key)) groups.set(key,{name:key,count:0,licenses:new Set()});
+      const g=groups.get(key); g.count++; g.licenses.add(NV.licenseShort(it.license));
+    });
+    const rows=[...groups.values()].sort((a,b)=>b.count-a.count).map(g=>{
+      const q = g.name.indexOf('本仓库派生')===0 ? '' : g.name.replace(/（.*?）/g,'').replace(/\(.*?\)/g,'').trim();
+      const repo=NV.srcRepo(g.name);
+      const title = repo ? `<a href="${repo}" target="_blank" rel="noopener"><b>${esc(g.name)} ↗</b></a>` : `<b>${esc(g.name)}</b>`;
+      const lic = [...g.licenses].filter(Boolean).join(' / ');
+      const go = q ? `<a href="atlas.html?q=${encodeURIComponent(q)}">检索 →</a>` : `<a href="atlas.html?zone=poses-wall">检索 →</a>`;
+      return `<div class="lrow"><div>${title}</div><div class="lic">${esc(lic)}</div><div class="lic">${repo?'外部 GitHub 仓库 · 按原许可收录':(g.name==='奶蛙艺术圣殿'?'本仓库自制 · 原创再创作':(g.name.indexOf('本仓库派生')===0?'由姿势立绘派生合成竖屏壁纸':'外部来源 · 按原许可收录'))}</div><div class="cnt">${g.count} 件</div><div class="go">${go}</div></div>`;
+    });
+    $('ledger').innerHTML=rows.join('');
+
+    $('extNote').innerHTML=`共 <b style="color:var(--gold2);font-weight:400">${ext.length}</b> 件来自 ${sources.length} 个外部来源：${esc(sources.slice(0,4).map(s=>s.replace(/（.*?）/g,'')).join('、'))} 等。<br>全部逐件登记来源与授权，点开可看登记卡。`;
+    let extLimit=24;
+    function renderExt(){
+      $('extGrid').innerHTML=ext.slice(0,extLimit).map(it=>{
+        const kind=it.type==='image'?'':`<span class="kind">${NV.KIND[it.type]||''}</span>`;
+        return `<a class="vcard" href="${NV.workUrl(it)}"><div class="frame">${kind}<img src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div><div class="no">${it.no} · ${esc(NV.licenseShort(it.license))}</div><div class="tt">${esc(it.title)}</div><div class="mt">${esc(String(it.source).replace(/（.*?）/g,''))}</div></a>`;
+      }).join('');
+      $('extMore').classList.toggle('hidden', ext.length<=extLimit);
+      $('extMore').textContent=`展开更多外部星体 · 已显示 ${Math.min(extLimit,ext.length)} / ${ext.length}`;
+    }
+    $('extMore').addEventListener('click',()=>{ extLimit+=120; renderExt(); if(NV.observeReveal) NV.observeReveal(document.getElementById('extGrid')); if(NV.drawStars) NV.drawStars(); });
+    renderExt();
+    if(NV.observeReveal){ NV.observeReveal(document.getElementById('cstats')); NV.observeReveal(document.getElementById('ledger')); NV.observeReveal(document.getElementById('extGrid')); }
+    if(NV.drawStars) NV.drawStars();
+  }).catch(e=>{ console.error(e); document.querySelector('.c-hero .side').textContent='素材清单加载失败：'+e.message; });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "index": {
+    "active": "index",
+    "footerNote": "民间非官方档案 · 奶蛙是网友对「奶龙」的二次创作，角色原型权利归原权利人 · 素材以各条目登记的授权为准"
+  },
+  "atlas": {
+    "active": "atlas",
+    "footerNote": "星图视图 · 16 个星座 / 2262 颗星体 · 编目持续更新，来源与授权逐条登记"
+  },
+  "family": {
+    "active": "family",
+    "footerNote": "奶家人关系图谱 · 民间非官方档案 · 角色关系为社区设定与官方家族并列，不代表血缘或官方授权",
+    "navFamily": true,
+    "footerMargin": "64px"
+  },
+  "friends": {
+    "active": "friends",
+    "footerNote": "奶蛙朋友圈 · 只收名片与链接，不搬代码 · 版权归各作者与仓库"
+  },
+  "history": {
+    "active": "history",
+    "footerNote": "本站只记网络传播史，不处理版权归属 · 奶蛙是网友二创形象，角色原型权利归原权利人 · 如有不宜展示内容可提 Issue 调整",
+    "footerMargin": "64px"
+  },
+  "collect": {
+    "active": "collect",
+    "footerNote": "全网搜集 · 来源、作者、授权逐条登记 · 素材版权归各原作者，按条目许可使用"
+  },
+  "links": {
+    "active": "links",
+    "footerNote": "外链总账 · 只登记链接，不搬运文件 · 版权归原作者与平台"
+  },
+  "work": {
+    "active": "atlas",
+    "footerNote": "星体档案 · 每件素材记录原作、编号、来源、授权与入库日期 · 原图遵循条目授权自由取用",
+    "footerMargin": "44px"
+  }
+}

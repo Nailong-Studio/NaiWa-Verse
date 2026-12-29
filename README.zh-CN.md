@@ -31,7 +31,7 @@
 | 外链总账 | `docs/links.html` | 63 条站外链接：B 站原创动画、手书、橡皮泥/黏土手工 UP 主、抖音/小红书分享与 GIF 图库入口，支持关键词 + 平台联合检索 |
 | 奶蛙朋友圈 | `docs/friends.html` | 215 位奶蛙 / 奶龙 GitHub 朋友、8 个圈子：本地头像 + GitHub 预览卡、圈子筛选、搜索、排序、随机串门、`?id=owner/repo` 深链名片弹窗；只收名片与链接，不搬代码；含自荐 / 认领 / 下架 Issue 表单与每周自动候选 |
 
-全站纯静态、无构建步骤、无外部 CDN 依赖；字体为自托管 woff2 子集。任意页面可用 **⌘K / Ctrl+K** 唤起全站快速搜索面板（星体 / 奶家人 / 朋友圈 / 外链 / 页面），手机顶栏也有搜索按钮；前世今生带粘性章节跳转条。全站带透视 3D 星海、卡片 3D 指针倾斜与滚动入场；2026-12-28 起首页首屏直接循环奶蛙官网狂笑原片、标题奶蛙黄高亮、全站导航与 favicon/PWA 图标换奶蛙官方头像 Logo；首页另有 12 款奶蛙游戏墙、⌘K/Ctrl+K 搜索快捷键；右下角「✦ 动效」开关由站内显式控制（默认开，不再被系统「减少动态效果」一键停掉）。主站以 Cloudflare Pages 为准。
+全站纯静态输出、无运行时框架、无外部 CDN 依赖（页面由 `site/pages/` 经 Nunjucks 模板生成到 `docs/`，见「本地校验」）；字体为自托管 woff2 子集。任意页面可用 **⌘K / Ctrl+K** 唤起全站快速搜索面板（星体 / 奶家人 / 朋友圈 / 外链 / 页面），手机顶栏也有搜索按钮；前世今生带粘性章节跳转条。全站带透视 3D 星海、卡片 3D 指针倾斜与滚动入场；2026-12-28 起首页首屏直接循环奶蛙官网狂笑原片、标题奶蛙黄高亮、全站导航与 favicon/PWA 图标换奶蛙官方头像 Logo；首页另有 12 款奶蛙游戏墙、⌘K/Ctrl+K 搜索快捷键；右下角「✦ 动效」开关由站内显式控制（默认开，不再被系统「减少动态效果」一键停掉）。主站以 Cloudflare Pages 为准。
 
 ## 素材总清单
 
@@ -55,7 +55,10 @@
 
 ```
 .
-├── docs/                 ← 直接发布的静态站（Cloudflare Pages / GitHub Pages 都指向这里）
+├── site/pages/           ← 8 个页面的模板源（共享 header / footer 由 partials 提供）
+├── site/partials/        ← header.njk、footer.njk（统一导航与页脚，只改一处）
+├── site/pages-meta.json  ← 每个页面的 active 导航、页脚说明与间距
+├── docs/                 ← 构建后的静态站（模板渲染结果 + 全部素材，直接发布）
 │   ├── index.html  atlas.html  family.html  work.html  history.html  collect.html  links.html  friends.html  404.html
 │   ├── family.json  links.json  friends.json  ← 奶家人关系（37 节点 / 39 边）、外链总账、朋友圈 215 位朋友
 │   ├── official/                      ← 官网狂笑原片 / Poster / Logo / 官网实拍 / 原创 BGM / 76 款游戏封面与实拍
@@ -68,6 +71,7 @@
 │   ├── frames/ videos/ fan-videos/ audio/ assets/ laugh-gallery/ family/   ← 原图 + 同名 .txt 登记卡
 │   ├── fonts/ icons/ manifest.webmanifest  robots.txt  sitemap.xml  _headers
 │   └── SOURCES.md  DUPLICATES.md  AUDIT.md  VOICE.md
+├── scripts/build-templates.mjs ← Nunjucks 模板渲染（site/pages → docs/*.html）
 ├── scripts/check_site.py ← 内容门禁（清单 / 链接 / 版本 / 朋友圈）
 ├── scripts/collect_friends.py ← 朋友圈刷新、候选扫描与图片处理
 ├── .github/workflows/friends-scan.yml / ISSUE_TEMPLATE/friend-*.yml ← 每周候选与自荐 / 下架入口
@@ -78,6 +82,9 @@
 ## 本地校验
 
 ```bash
+# 改过 site/pages 或 site/partials 后先重新生成 docs/*.html
+npm ci
+npm run build:templates      # 或 npm run check:templates 校验 docs 是否与模板同步
 python3 scripts/check_site.py
 # → 清单 2262 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
 # 本地预览

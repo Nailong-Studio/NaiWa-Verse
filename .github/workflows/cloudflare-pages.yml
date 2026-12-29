@@ -5,7 +5,11 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'site/**'
       - 'scripts/check_site.py'
+      - 'scripts/build-templates.mjs'
+      - 'package.json'
+      - 'package-lock.json'
       - '.github/workflows/cloudflare-pages.yml'
   workflow_dispatch:
 
@@ -25,6 +29,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install template engine and render pages
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build:templates
 
       - name: Content gate
         run: python3 scripts/check_site.py

@@ -8,3 +8,4 @@ site/.DS_Store
 site/*.log
 *.vsix
 .vscode/
+node_modules/

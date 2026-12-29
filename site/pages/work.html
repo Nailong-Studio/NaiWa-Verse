@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星体档案 · 奶蛙宇宙 NAIWA VERSE</title>
+<meta name="description" content="奶蛙宇宙 · 星体档案：每件素材的原作、编号、来源、授权与下载。">
+<meta name="theme-color" content="#06050a">
+<link rel="canonical" href="https://naiwa-verse.pages.dev/work.html">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="nv.css">
+</head>
+<body>
+<div class="stage">
+<canvas id="stars"></canvas>
+<div class="nebula"></div>
+<div class="grain"></div>
+<div class="page">
+
+{% include "header.njk" %}
+
+<div class="crumb" id="crumb">星图</div>
+
+<main class="detail" id="detail">
+  <div class="chamber" id="chamber">
+    <svg class="rings" viewBox="0 0 720 760" fill="none" aria-hidden="true">
+      <g transform="rotate(-20 360 370)"><ellipse cx="360" cy="370" rx="336" ry="176" stroke="rgba(217,180,91,.34)" stroke-width="1" stroke-dasharray="2 8"/></g>
+      <g transform="rotate(18 360 370)"><ellipse cx="360" cy="370" rx="350" ry="250" stroke="rgba(239,231,212,.12)" stroke-width="1"/></g>
+      <circle cx="360" cy="370" r="300" stroke="rgba(217,180,91,.2)" stroke-width="1" stroke-dasharray="1 7"/>
+      <g stroke="rgba(217,180,91,.5)" stroke-width="1"><path d="M360 20v14M360 716v14M20 370h14M686 370h14"/></g>
+      <circle cx="128" cy="300" r="3" fill="#d9b45b"/><circle cx="592" cy="452" r="2.4" fill="#efe7d4" opacity=".8"/><circle cx="178" cy="540" r="2" fill="#d9b45b" opacity=".7"/>
+    </svg>
+    <div class="cl tl" id="clTl"></div>
+    <div class="art-main" id="artMain"></div>
+    <div class="cl br" id="clBr"></div>
+    <div class="art-nav" id="artNav"></div>
+  </div>
+
+  <div class="record" id="record"></div>
+</main>
+
+<div class="notfound hidden" id="notfound">
+  <h1>这颗星还没被登记</h1>
+  <p>编号可能写错了，或者它已经搬去别的星座。<br>回到星图，重新找一颗。</p>
+  <a href="atlas.html">回到星图 →</a>
+</div>
+
+{% include "footer.njk" %}
+
+</div>
+</div>
+<script src="stars.js"></script>
+<script src="nv.js"></script>
+<script>
+(function(){
+  const esc=NV.esc, enc=NV.enc;
+  const id=(NV.qs().get('id')||'').trim();
+  const KIND=NV.KIND;
+  const detail=document.getElementById('detail');
+  const notfound=document.getElementById('notfound');
+  let prevHref='', nextHref='';
+  function extOf(f){ const m=/\.([a-z0-9]+)$/i.exec(f||''); return m?m[1].toUpperCase():''; }
+  function srcText(s){
+    if(!s) return '—';
+    const url=NV.srcRepo(s);
+    return url ? `<a class="srclink" href="${url}" target="_blank" rel="noopener">${esc(s)} ↗</a>` : esc(s);
+  }
+  NV.load().then(m=>{
+    const it=NV.byNo(m,id);
+    if(!it){ detail.classList.add('hidden'); document.getElementById('crumb').textContent='星图 / 未找到'; notfound.classList.remove('hidden'); document.title='未找到星体 · 奶蛙宇宙'; return; }
+    const cat=NV.catOf(m,it.category);
+    const siblings=m.items.filter(x=>x.category===it.category);
+    const pos=siblings.findIndex(x=>x.no===it.no);
+    const prev=siblings[(pos-1+siblings.length)%siblings.length];
+    const next=siblings[(pos+1)%siblings.length];
+    prevHref=NV.workUrl(prev); nextHref=NV.workUrl(next);
+    document.title=`${it.title} · 星体档案 · 奶蛙宇宙`;
+    const md=document.querySelector('meta[name="description"]');
+    if(md) md.setAttribute('content', `${it.no} · ${it.title} · ${it.categoryName} · ${it.narrative}`);
+
+    document.getElementById('crumb').innerHTML=`<a href="atlas.html">星图</a> <span style="margin:0 10px;color:#4d473d">/</span> <a href="atlas.html?zone=${cat.id}">${esc(cat.name)}</a> <span style="margin:0 10px;color:#4d473d">/</span> <b>${it.no} · ${esc(it.title)}</b>`;
+
+    // left chamber
+    document.getElementById('clTl').innerHTML=`<b>PLATE ${String(it.no.split('-').pop())}</b>STAR CHAMBER · ${esc(cat.name)}`;
+    document.getElementById('clBr').innerHTML=`<b>${NV.sizeText(it)}${it.bytes?' · '+NV.bytes(it.bytes):''}</b>${esc(NV.licenseShort(it.license))} · 2026.12 编目`;
+    const art=document.getElementById('artMain');
+    art.className='art-main';
+    if(it.type==='video'){
+      art.innerHTML=`<video controls playsinline preload="metadata" poster="${NV.thumbOf(it)}"><source src="${NV.rawOf(it)}" type="video/${extOf(it.file).toLowerCase()==='mp4'?'mp4':'webm'}">你的浏览器不支持视频播放。<a href="${NV.rawOf(it)}">下载视频</a></video>`;
+    }else if(it.type==='audio'){
+      art.classList.add('audio-main');
+      art.innerHTML=`<img src="${NV.thumbOf(it)}" alt="${esc(it.title)}"><audio controls preload="metadata" src="${NV.rawOf(it)}"></audio>`;
+    }else if(it.type==='gif'){
+      art.innerHTML=`<img src="${NV.rawOf(it)}" alt="${esc(it.title)}">`;
+    }else{
+      art.innerHTML=`<img src="${NV.previewOf(it)}" alt="${esc(it.title)}">`;
+    }
+    document.getElementById('artNav').innerHTML=`
+      <a class="an" href="${NV.workUrl(prev)}"><div class="th"><img src="${NV.thumbOf(prev)}" alt=""></div><div><small>← 上一个星体</small>${prev.no} ${esc(prev.title)}</div></a>
+      <a class="an" href="${NV.workUrl(next)}" style="text-align:right"><div style="text-align:right"><small>下一个星体 →</small>${next.no} ${esc(next.title)}</div><div class="th"><img src="${NV.thumbOf(next)}" alt=""></div></a>`;
+
+    // right record
+    const others=siblings.filter(x=>x.no!==it.no);
+    const pick=[]; for(let k=0;k<Math.min(5,others.length);k++){ pick.push(others[Math.round(k*(others.length-1)/Math.max(1,Math.min(5,others.length)-1))]); }
+    const uniq=[...new Map(pick.map(x=>[x.no,x])).values()];
+    const sameHtml=uniq.map(x=>`<a class="s" href="${NV.workUrl(x)}"><div class="th"><img src="${NV.thumbOf(x)}" alt="" loading="lazy"></div><span>${esc(x.title)}</span></a>`).join('');
+    const srcUrl=NV.srcRepo(it.source);
+    const origUrl=it.source && it.source.indexOf('/')>0 ? srcUrl : null;
+    const lic = esc(it.license||'—');
+    const groupLabel={naiwa:'主体角色',core:'奶家人 · 核心',variant:'奶家人 · 衍生',bio:'奶科生物',zodiac:'奶家人 · 生肖',fan:'奶家人 · 社群',emblem:'高校奶校徽二创',nailong:'原型角色'};
+    const metaRows=[
+      ['馆藏编号', it.no],
+      ['所属星座', `${esc(cat.name)} · ${cat.count} 件`],
+      ['角色归属', `${esc(it.character||'奶蛙')} · ${esc(groupLabel[it.characterGroup]||it.characterGroup||'奶蛙')}`],
+      ['形态', `${KIND[it.type]||it.type}${extOf(it.file)?' · '+extOf(it.file):''}`],
+      ['尺寸', `${NV.sizeText(it)||'—'}${it.bytes?' · '+NV.bytes(it.bytes):''}`],
+      ['来源', srcText(it.source)],
+      ['授权', lic],
+      ['编目', '2026.12 · NAIWA VERSE'],
+      ['原始登记', it.sidecar ? `<a class="srclink" href="${enc(it.sidecar)}" target="_blank" rel="noopener">同名登记卡 .txt ↗</a>` : '—']
+    ];
+    document.getElementById('record').innerHTML=`
+      <div class="eyebrow">CELESTIAL RECORD · 星体档案</div>
+      <h1>${esc(it.title)}</h1>
+      <div class="orig">星座 <b>${esc(cat.name)}</b> · ${esc(cat.en||'')} · ${cat.count} 件<br>${esc(cat.desc)}</div>
+      <p class="narr">${esc(it.narrative)}</p>
+      <div class="meta-tbl">
+        ${metaRows.map(([k,v])=>`<div><span>${k}</span><b>${v}</b></div>`).join('')}
+      </div>
+      <div class="cta">
+        <a class="btn-gold" href="${NV.rawOf(it)}" download>取走原图 ↓</a>
+        <a class="btn-ghost" href="${NV.rawOf(it)}" target="_blank" rel="noopener">打开原图 ↗</a>
+        <button class="btn-ghost" type="button" id="copyLink">复制档案链接</button>
+        ${origUrl ? `<a class="link-gold" href="${origUrl}" target="_blank" rel="noopener">查看原始出处 ↗</a>` : `<a class="link-gold" href="collect.html">查看来源账本 →</a>`}
+      </div>
+      <div class="key-hint">按 <kbd>←</kbd> / <kbd>→</kbd> 切换本星座上一个 / 下一个星体</div>
+      <div class="same">
+        <div class="lb">SAME CONSTELLATION · 同一星座</div>
+        <div class="row">${sameHtml}</div>
+      </div>`;
+    const cp=document.getElementById('copyLink');
+    if(cp) cp.addEventListener('click', function(){
+      const url=location.href;
+      const done=function(){ cp.textContent='已复制 ✓'; setTimeout(function(){ cp.textContent='复制档案链接'; }, 1800); };
+      try { if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); }); } else { fallback(); } } catch(e){ fallback(); }
+      function fallback(){ try{ const ta=document.createElement('textarea'); ta.value=url; ta.style.cssText='position:fixed;left:-9999px;top:0'; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); done(); }catch(err){} }
+    });
+    if(NV.observeReveal){ NV.observeReveal(document.getElementById('detail')); }
+    if(NV.drawStars) NV.drawStars();
+  }).catch(e=>{
+    console.error(e);
+    detail.classList.add('hidden'); notfound.classList.remove('hidden');
+    notfound.querySelector('h1').textContent='素材清单加载失败';
+    notfound.querySelector('p').textContent=e.message;
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey) return;
+    if(document.documentElement.classList.contains('nv-pal-open')) return;
+    const ae=document.activeElement;
+    if(ae && /^(INPUT|TEXTAREA|SELECT|VIDEO|AUDIO)$/.test(ae.tagName)) return;
+    if(e.key==='ArrowLeft' && prevHref){ location.href=prevHref; }
+    else if(e.key==='ArrowRight' && nextHref){ location.href=nextHref; }
+  });
+})();
+</script>
+</body>
+</html>
