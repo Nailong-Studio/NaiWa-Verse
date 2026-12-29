@@ -2,7 +2,7 @@
  "version": "1.5.0",
  "updated": "2026-12-28",
  "title": "奶家人关系图谱",
- "intro": "奶蛙不是一只蛙在战斗：2026 年网友围绕它造出了“奶家人”。关系星图收录 37 位核心成员、39 条关系；另有 54 种奶科生物与全部 123 件奶家人 / 奶校徽 / 奶龙馆藏，收在星图「奶家人」星座（NW-16），点击任意成员查看关系与画廊。",
+ "intro": "奶蛙不是一只蛙在战斗：2026 年网友围绕它造出了“奶家人”。关系星图收录 36 位核心成员、38 条关系；另有 54 种奶科生物与全部 119 件奶家人 / 奶校徽馆藏，收在星图「奶家人」星座（NW-16），点击任意成员查看关系与画廊。",
  "nodes": [
   {
    "id": "naiwa",
@@ -27,7 +27,6 @@
     "NW-2-013",
     "NW-2-020",
     "NW-2-021",
-    "NW-2-022",
     "NW-3-009",
     "NW-3-016",
     "NW-3-071",
@@ -39,7 +38,7 @@
     "NW-14-001",
     "NW-14-003"
    ],
-   "galleryTotal": 18,
+   "galleryTotal": 17,
    "hasMore": false,
    "aliases": [
     "Milky Frog",
@@ -60,49 +59,6 @@
     }
    ],
    "avatarCredit": "奶蛙官网 milkyfrog.com 奶氏家族头像（仅作角色识别，版权归原作者）"
-  },
-  {
-   "id": "nailong",
-   "name": "奶龙",
-   "en": "Nailong",
-   "tier": 0,
-   "group": "core",
-   "tagline": "原型 · 视觉母体",
-   "desc": "奶龙是第七印象文化传媒（深圳）有限公司于 2020 年推出的原创动画角色，一只流落地球的外星幼龙，圆滚滚的黄色身体和大肚皮是奶蛙的视觉母体。奶龙创作者谢承恩（媒体称“奶龙之父/奶爸”）带队设计了这一 IP；2026-12-16 权利方声明称奶蛙系基于奶龙美术作品的网友二创。",
-   "traits": [
-    "2020 年诞生",
-    "外星幼龙",
-    "第七印象",
-    "奶蛙原型"
-   ],
-   "avatar": "family/avatars/nailong.webp",
-   "gallery": [
-    "NW-16-030",
-    "NW-16-052",
-    "NW-2-022",
-    "NW-16-064",
-    "NW-16-069"
-   ],
-   "galleryTotal": 5,
-   "hasMore": false,
-   "aliases": [
-    "奶龙本龙"
-   ],
-   "external": [
-    {
-     "label": "奶蛙官网奶氏家族",
-     "url": "https://milkyfrog.com/"
-    },
-    {
-     "label": "在星图检索",
-     "url": "atlas.html?q=奶龙"
-    },
-    {
-     "label": "B 站搜索 奶龙",
-     "url": "https://search.bilibili.com/all?keyword=奶龙"
-    }
-   ],
-   "avatarCredit": "lin-alg/NaiLoong 社区投稿（@Musemantic）"
   },
   {
    "id": "xiao-naiwa",
@@ -174,7 +130,7 @@
     "NW-16-005",
     "NW-16-006",
     "NW-16-007",
-    "NW-16-061"
+    "NW-16-059"
    ],
    "galleryTotal": 9,
    "hasMore": false,
@@ -211,9 +167,9 @@
    ],
    "avatar": "family/avatars/naishu.webp",
    "gallery": [
-    "NW-16-035",
-    "NW-16-047",
-    "NW-16-055"
+    "NW-16-034",
+    "NW-16-046",
+    "NW-16-053"
    ],
    "galleryTotal": 3,
    "hasMore": false,
@@ -283,9 +239,9 @@
    ],
    "avatar": "family/avatars/naigou.webp",
    "gallery": [
-    "NW-16-034",
-    "NW-16-053",
-    "NW-16-114"
+    "NW-16-033",
+    "NW-16-051",
+    "NW-16-110"
    ],
    "galleryTotal": 3,
    "hasMore": false,
@@ -423,9 +379,9 @@
    "avatar": "family/avatars/naiji.webp",
    "gallery": [
     "NW-3-596",
-    "NW-16-033",
-    "NW-16-043",
-    "NW-16-056"
+    "NW-16-032",
+    "NW-16-042",
+    "NW-16-054"
    ],
    "galleryTotal": 4,
    "hasMore": false,
@@ -499,7 +455,7 @@
    ],
    "avatar": "family/avatars/naimao.webp",
    "gallery": [
-    "NW-16-031"
+    "NW-16-030"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -535,9 +491,9 @@
    ],
    "avatar": "family/avatars/naiyu.webp",
    "gallery": [
-    "NW-16-059",
-    "NW-16-107",
-    "NW-16-123"
+    "NW-16-057",
+    "NW-16-103",
+    "NW-16-119"
    ],
    "galleryTotal": 3,
    "hasMore": false,
@@ -708,8 +664,8 @@
    ],
    "avatar": "family/avatars/naiba.webp",
    "gallery": [
-    "NW-16-045",
-    "NW-16-063"
+    "NW-16-044",
+    "NW-16-061"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -744,8 +700,8 @@
    ],
    "avatar": "family/avatars/naitu.webp",
    "gallery": [
-    "NW-16-040",
-    "NW-16-050"
+    "NW-16-039",
+    "NW-16-049"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -903,7 +859,7 @@
    ],
    "avatar": "family/avatars/naihaitun.webp",
    "gallery": [
-    "NW-16-060"
+    "NW-16-058"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -939,8 +895,8 @@
    ],
    "avatar": "family/avatars/naijing.webp",
    "gallery": [
-    "NW-16-032",
-    "NW-16-062"
+    "NW-16-031",
+    "NW-16-060"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -975,8 +931,8 @@
    ],
    "avatar": "family/avatars/naigui.webp",
    "gallery": [
-    "NW-16-036",
-    "NW-16-044"
+    "NW-16-035",
+    "NW-16-043"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -1011,8 +967,8 @@
    ],
    "avatar": "family/avatars/naiqie.webp",
    "gallery": [
-    "NW-16-039",
-    "NW-16-046"
+    "NW-16-038",
+    "NW-16-045"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -1047,7 +1003,7 @@
    ],
    "avatar": "family/avatars/naishuitun.webp",
    "gallery": [
-    "NW-16-041"
+    "NW-16-040"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1082,7 +1038,7 @@
    ],
    "avatar": "family/avatars/naiyangtuo.webp",
    "gallery": [
-    "NW-16-038"
+    "NW-16-037"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1117,7 +1073,7 @@
    ],
    "avatar": "family/avatars/naihu.webp",
    "gallery": [
-    "NW-16-042"
+    "NW-16-041"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1153,8 +1109,8 @@
    ],
    "avatar": "family/avatars/naishe.webp",
    "gallery": [
-    "NW-16-037",
-    "NW-16-122"
+    "NW-16-036",
+    "NW-16-118"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -1188,8 +1144,8 @@
    ],
    "avatar": "family/avatars/naima.webp",
    "gallery": [
-    "NW-16-048",
-    "NW-16-121"
+    "NW-16-047",
+    "NW-16-117"
    ],
    "galleryTotal": 2,
    "hasMore": false,
@@ -1223,7 +1179,7 @@
    ],
    "avatar": "family/avatars/nainiu.webp",
    "gallery": [
-    "NW-16-049"
+    "NW-16-048"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1257,7 +1213,7 @@
    ],
    "avatar": "family/avatars/naizhu.webp",
    "gallery": [
-    "NW-16-051"
+    "NW-16-050"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1291,7 +1247,7 @@
    ],
    "avatar": "family/avatars/naihou.webp",
    "gallery": [
-    "NW-16-054"
+    "NW-16-052"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1325,7 +1281,7 @@
    ],
    "avatar": "family/avatars/naihu-tiger.webp",
    "gallery": [
-    "NW-16-057"
+    "NW-16-055"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1359,7 +1315,7 @@
    ],
    "avatar": "family/avatars/naiyang.webp",
    "gallery": [
-    "NW-16-058"
+    "NW-16-056"
    ],
    "galleryTotal": 1,
    "hasMore": false,
@@ -1382,12 +1338,6 @@
   }
  ],
  "edges": [
-  {
-   "source": "nailong",
-   "target": "naiwa",
-   "label": "AI 误读 / 原型",
-   "kind": "origin"
-  },
   {
    "source": "naiwa",
    "target": "xiao-naiwa",
