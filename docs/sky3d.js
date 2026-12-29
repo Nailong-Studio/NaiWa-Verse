@@ -1,5 +1,5 @@
 /* 奶蛙宇宙 · 3D 全星图（Three.js r188 + OrbitControls，MIT）
-   16 个星座组成一座可旋转、可缩放、可点击的 3D 星系；WebGL 不可用时保留原 2D SVG 星图。 */
+   13 个星座组成一座可旋转、可缩放、可点击的 3D 星系；WebGL 不可用时保留原 2D SVG 星图。 */
 import * as THREE from 'three';
 import { OrbitControls } from './vendor/three/OrbitControls.js';
 
@@ -86,7 +86,7 @@ function init(cats) {
   addNebula(scene, 5.8, -1.0, -3.2, 8.5, 0x8a6028, 0.18);
   addNebula(scene, 1.2, 0.2, 1.4, 6.4, 0x7c2d25, 0.11);
 
-  // ---------- 16 星座 ----------
+  // ---------- 13 星座 ----------
   const palette = [0xd9b45b, 0x6f9ade, 0xd97757, 0x7fc8a9];
   const zones = [];
   const hitMeshes = [];

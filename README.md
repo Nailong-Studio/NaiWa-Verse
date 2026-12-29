@@ -1,6 +1,6 @@
 # NaiWa Verse · 奶蛙宇宙
 
-**A fan-run archive that started with one AI misread: 2257 assets, 16 constellations, an origin chronicle and a provenance ledger.**
+**A fan-run archive that started with one AI misread: 2081 assets, 13 constellations, an origin chronicle and a provenance ledger.**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
 [![Stars](https://img.shields.io/github/stars/Nailong-Studio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/Nailong-Studio/NaiWa-Verse/stargazers)
@@ -14,7 +14,7 @@
 
 A small archive indexed as a star atlas. The universe is the navigation system, not wallpaper:
 
-- **Constellations** = 16 asset categories
+- **Constellations** = 13 asset categories
 - **Stars** = every catalogued asset, numbered `NW-<category>-<index>` (e.g. `NW-1-037`)
 - **Orbits** = the origin & afterlife timeline
 
@@ -25,7 +25,7 @@ Eight pages ship in `docs/`:
 | Home · Gate | `docs/index.html` | Official Milky Frog laugh loop in the hero, 17-avatar family marquee, search, constellation index, timeline preview, recent intake |
 | Star Atlas | `docs/atlas.html` | Interactive 16-constellation sky map, orbital showcase, index cards, grid view and full search |
 | Celestial Record | `docs/work.html?id=NW-1-037` | Large image / video / audio, number, character attribution, source, licence, provenance card, same-constellation picks |
-| Naiwa Family | `docs/family.html` | 37 core family members and 39 relations (54 extra bio species live in atlas zone NW-16): draggable force-directed star graph, character dossiers with gallery images, an autoplaying official Milky Frog laugh loop (switchable), a recreation of the official site backdrop, original BGM, a 76-game cover + 6-screenshot asset wall, and a drag-spinnable 3D game-cover ring |
+| Naiwa Family | `docs/family.html` | 36 core family members and 38 relations (54 extra bio species live in atlas zone NW-16): draggable force-directed star graph, character dossiers with gallery images, an autoplaying official Milky Frog laugh loop (switchable), a recreation of the official site backdrop, original BGM, a 76-game cover + 6-screenshot asset wall, and a drag-spinnable 3D game-cover ring |
 | Origin & Afterlife | `docs/history.html` | Eleven milestones from the 2024-10-02 Xingye AI misread to the 2026-12 family atlas, with evidence grades and references |
 | Open Collection | `docs/collect.html` | Source ledger: every external source, author, licence and count, plus external stars |
 | External Link Ledger | `docs/links.html` | 63 off-site links: Bilibili films, fan animation, clay/craft UP creators, Douyin / Xiaohongshu shares, GIF & meme archives — links only |
@@ -35,7 +35,7 @@ Fully static, zero build step, zero external CDN dependencies; self-hosted woff2
 
 ## Single source of truth
 
-- **`docs/assets.json`** — 2257 items across 16 categories: `no`, title, narrative, character, characterGroup, form, file, thumbnail, preview, source, licence and sidecar card.
+- **`docs/assets.json`** — 2081 items across 13 categories: `no`, title, narrative, character, characterGroup, form, file, thumbnail, preview, source, licence and sidecar card.
 - **Originals** live in `docs/<category>/` with a same-named `.txt` provenance card.
 - **Thumbnails** in `docs/thumbs/` (≤480px), **previews** in `docs/preview/` (≤1600px WebP).
 - See `docs/SOURCES.md`, `docs/DUPLICATES.md`, `docs/AUDIT.md`, `docs/VOICE.md`.

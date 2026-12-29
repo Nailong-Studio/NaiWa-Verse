@@ -50,7 +50,7 @@
 </section>
 
 <div class="c-stats" id="cstats">
-  <div class="c-stat"><b id="cs-total">2257</b><span>在册星体</span></div>
+  <div class="c-stat"><b id="cs-total">2081</b><span>在册星体</span></div>
   <div class="c-stat"><b id="cs-ext">1933</b><span>外部搜集</span></div>
   <div class="c-stat"><b id="cs-src">17</b><span>来源登记</span></div>
   <div class="c-stat"><b id="cs-cat">16</b><span>星座分类</span></div>
@@ -127,7 +127,7 @@
     const groups=new Map();
     m.items.forEach(it=>{
       let key=it.source;
-      if(isDerived(it)) key='本仓库派生（姿势壁纸）';
+      if(isDerived(it)) key='本仓库派生';
       if(!groups.has(key)) groups.set(key,{name:key,count:0,licenses:new Set()});
       const g=groups.get(key); g.count++; g.licenses.add(NV.licenseShort(it.license));
     });
@@ -136,8 +136,8 @@
       const repo=NV.srcRepo(g.name);
       const title = repo ? `<a href="${repo}" target="_blank" rel="noopener"><b>${esc(g.name)} ↗</b></a>` : `<b>${esc(g.name)}</b>`;
       const lic = [...g.licenses].filter(Boolean).join(' / ');
-      const go = q ? `<a href="atlas.html?q=${encodeURIComponent(q)}">检索 →</a>` : `<a href="atlas.html?zone=poses-wall">检索 →</a>`;
-      return `<div class="lrow"><div>${title}</div><div class="lic">${esc(lic)}</div><div class="lic">${repo?'外部 GitHub 仓库 · 按原许可收录':(g.name==='奶蛙艺术圣殿'?'本仓库自制 · 原创再创作':(g.name.indexOf('本仓库派生')===0?'由姿势立绘派生合成竖屏壁纸':'外部来源 · 按原许可收录'))}</div><div class="cnt">${g.count} 件</div><div class="go">${go}</div></div>`;
+      const go = q ? `<a href="atlas.html?q=${encodeURIComponent(q)}">检索 →</a>` : `<a href="atlas.html">检索 →</a>`;
+      return `<div class="lrow"><div>${title}</div><div class="lic">${esc(lic)}</div><div class="lic">${repo?'外部 GitHub 仓库 · 按原许可收录':(g.name==='奶蛙艺术圣殿'?'本仓库自制 · 原创再创作':(g.name.indexOf('本仓库派生')===0?'由本仓库素材派生':'外部来源 · 按原许可收录'))}</div><div class="cnt">${g.count} 件</div><div class="go">${go}</div></div>`;
     });
     $('ledger').innerHTML=rows.join('');
 
