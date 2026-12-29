@@ -644,7 +644,7 @@ for (const g of ['all','core','variant','bio','zodiac','fan']) { const el = docu
 // ---- force graph (force-graph 1.52.1, MIT; physics/drag/zoom/hit-test by library) ----
 const box = document.getElementById('graphBox');
 const holder = document.getElementById('famGraph');
-let selected = 'naiwa', hovered = null, filterGroup = 'all', query = '', nearSet = new Set(), graph = null;
+let selected = 'naiwa', hovered = null, filterGroup = 'all', query = '', nearSet = new Set(), graph = null, ticks = 0, fitted = false;
 const motionOn = () => !(window.NV && window.NV.motion === false);
 function isVisible(n) { return filterGroup === 'all' || n.group === filterGroup; }
 function isMatch(n) {
@@ -740,6 +740,14 @@ function initGraph() {
     .onNodeClick(n => selectNode(n.id, { scroll: false }))
     .onNodeHover(n => { hovered = n ? n.id : null; holder.style.cursor = n ? 'pointer' : 'grab'; redraw(); })
     .onNodeDragEnd(n => { n.fx = undefined; n.fy = undefined; })
+    .onEngineTick(() => {
+      ticks++;
+      if (fitted || ticks < 18) return;
+      fitted = true;
+      graph.zoomToFit(0, 42);
+      if (!motionOn()) requestAnimationFrame(() => requestAnimationFrame(() => { if (graph) graph.pauseAnimation(); }));
+      else redraw();
+    })
     .cooldownTicks(180).cooldownTime(4500).warmupTicks(80)
     .d3AlphaDecay(0.026).d3VelocityDecay(0.28)
     .width(Math.max(300, box.clientWidth || 800)).height(Math.max(440, box.clientHeight || 640))
@@ -749,8 +757,7 @@ function initGraph() {
   if (typeof ResizeObserver !== 'undefined') {
     let rt; new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { if (!graph) return; graph.width(Math.max(300, box.clientWidth)).height(Math.max(440, box.clientHeight)); redraw(); }, 90); }).observe(box);
   }
-  if (!motionOn()) { graph.pauseAnimation(); }
-  requestAnimationFrame(() => { if (graph) { graph.zoomToFit(0, 42); redraw(); } });
+  if (!motionOn()) redraw();
 }
 // ---- panel & cards ----
 function relationChips(n) {

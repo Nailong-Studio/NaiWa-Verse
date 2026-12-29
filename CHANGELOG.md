@@ -1,5 +1,10 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.12.4（2026-12-29）· 修复 force-graph 首次自适应缩放偶发过大
+
+- **修复**：去掉 `requestAnimationFrame` 里过早调用的 `zoomToFit`（节点尚未铺开时 bbox 过小，偶发把奶蛙节点放大到占满画布）；改为在 `onEngineTick` 第 18 个物理步后执行一次 `zoomToFit(0, 42)`，动效关闭时完成适配后再暂停渲染。
+- **验证**：本地与线上多次刷新中心亮度一致、无异常放大；深链 `?char=naidan#graph` 选中奶蛋；动效关闭下筛选「核心家族」11 张卡、切卡「小奶蛙」、重置布局正常；`check_site.py --offline` PASS。
+
 ## v1.12.3（2026-12-29）· 奶家人关系图改用 force-graph（开源替换手写物理/绘制/拖拽）
 
 - **开源替换**：`family.html` 自写约 210 行 canvas 力导向物理 + 碰撞 + 拖拽 + 命中测试，改用自托管 **force-graph 1.52.1**（MIT，`docs/vendor/force-graph/force-graph.min.js` 225 KB / gzip 75 KB + LICENSE）；保留点击、拖拽、缩放/平移、悬停、节点图片、关系标签/光粒、查询高亮与动效开关。
