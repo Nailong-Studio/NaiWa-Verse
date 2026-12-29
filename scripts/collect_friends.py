@@ -368,7 +368,7 @@ def write_friends(items: list[dict], updated: str | None = None, version: str = 
     payload = {
         "version": version,
         "updated": updated or today(),
-        "intro": "奶蛙朋友圈收录 GitHub 上与奶蛙、奶龙、奶家人相关的公开仓库：桌宠、游戏、表情包、光标壁纸、模型素材、数据研究与创作工具。只登记仓库名片与链接，不搬运代码；版权归各作者与仓库所有。",
+        "intro": "奶蛙朋友圈收录 GitHub 上与奶蛙、奶家人相关的公开仓库：桌宠、游戏、表情包、光标壁纸、模型素材、数据研究与创作工具。只登记仓库名片与链接，不搬运代码；版权归各作者与仓库所有。",
         "categories": CATEGORIES,
         "total": len(items),
         "items": sort_items(items),

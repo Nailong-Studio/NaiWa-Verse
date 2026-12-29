@@ -1,6 +1,6 @@
 # NaiWa Verse · 奶蛙宇宙
 
-**A fan-run archive that started with one AI misread: 2081 assets, 13 constellations, an origin chronicle and a provenance ledger.**
+**A fan-run archive that started with one AI misread: 2092 assets, 13 constellations, an origin chronicle and a provenance ledger.**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
 [![Stars](https://img.shields.io/github/stars/Nailong-Studio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/Nailong-Studio/NaiWa-Verse/stargazers)
@@ -35,7 +35,7 @@ Fully static, zero build step, zero external CDN dependencies; self-hosted woff2
 
 ## Single source of truth
 
-- **`docs/assets.json`** — 2081 items across 13 categories: `no`, title, narrative, character, characterGroup, form, file, thumbnail, preview, source, licence and sidecar card.
+- **`docs/assets.json`** — 2092 items across 13 categories: `no`, title, narrative, character, characterGroup, form, file, thumbnail, preview, source, licence and sidecar card.
 - **Originals** live in `docs/<category>/` with a same-named `.txt` provenance card.
 - **Thumbnails** in `docs/thumbs/` (≤480px), **previews** in `docs/preview/` (≤1600px WebP).
 - See `docs/SOURCES.md`, `docs/DUPLICATES.md`, `docs/AUDIT.md`, `docs/VOICE.md`.
