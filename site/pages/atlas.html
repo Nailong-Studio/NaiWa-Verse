@@ -56,6 +56,14 @@
   <div class="skymap-wrap">
     <div class="map-tag">FIG. 01 · <b>全星图</b> / 16 CONSTELLATIONS</div>
     <div class="map-corner">RA 00h — 24h<br><b>2257 颗星体 · 2026.12 编目</b></div>
+    <div id="skymap3d" class="skymap3d" aria-label="3D 全星图：拖拽旋转、滚轮缩放、点击星区进入"></div>
+    <div class="sky3d-labels" id="sky3dLabels"></div>
+    <div class="sky3d-ui" id="sky3dUi">
+      <button type="button" data-sky3d="in" aria-label="放大">＋</button>
+      <button type="button" data-sky3d="out" aria-label="缩小">－</button>
+      <button type="button" data-sky3d="reset" aria-label="重置视角">↺</button>
+      <button type="button" data-sky3d="auto" aria-pressed="true" aria-label="自动旋转">⟳</button>
+    </div>
     <svg id="skymap" viewBox="0 0 1312 560" preserveAspectRatio="xMidYMid meet" role="img" aria-label="十六个星座的全星图"></svg>
   </div>
   <div class="map-hint">← 左右滑动查看全星图 →</div>
@@ -284,8 +292,9 @@
   }
   function selectZone(id){
     state.zone=id; state.view='orbit'; state.q=''; state.recordLimit=12;
-    syncChrome(); renderOrbitZone(); pushUrl(); if(NV.drawStars) NV.drawStars();
+    syncChrome(); renderOrbitZone(); pushUrl(); window.__atlasStateZone = id; window.dispatchEvent(new CustomEvent('atlas:zone',{detail:id})); if(NV.drawStars) NV.drawStars();
   }
+  window.__atlasSelectZone = selectZone;
   function render(){
     syncChrome();
     if(state.view==='grid'){ renderGrid(); } else { renderOrbitZone(); }
@@ -340,6 +349,10 @@
     // initial
     if(!m.categories.some(c=>c.id===state.zone)) state.zone='classic';
     render(); pushUrl();
+    window.__atlasCategories = m.categories;
+    window.__atlasStateZone = state.zone;
+    window.dispatchEvent(new CustomEvent('atlas:ready', {detail: m.categories}));
+    window.dispatchEvent(new CustomEvent('atlas:zone', {detail: state.zone}));
     if(location.hash==='#search'){ setTimeout(()=>$('q').focus({preventScroll:true}), 150); }
   }).catch(e=>{
     console.error(e);
@@ -347,5 +360,7 @@
   });
 })();
 </script>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+<script type="module" src="sky3d.js"></script>
 </body>
 </html>

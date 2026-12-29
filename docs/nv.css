@@ -922,3 +922,27 @@ footer.footer{view-transition-name:nv-site-footer}
 @keyframes nv-page-out{to{opacity:0}}
 @keyframes nv-page-in{from{opacity:0;transform:translateY(6px)}}
 @media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+
+/* 3D star atlas (Three.js, progressive; 2D SVG stays as fallback) */
+.skymap-wrap .map-tag,.skymap-wrap .map-corner{z-index:6;pointer-events:none}
+.skymap3d{display:none;position:relative;width:100%;height:560px;z-index:1}
+.skymap3d canvas{display:block;width:100%!important;height:100%!important;touch-action:none;cursor:grab}
+.has-sky3d .skymap3d{display:block}
+.has-sky3d #skymap{display:none}
+.has-sky3d .skymap-wrap{overflow:hidden}
+.sky3d-labels{display:none;position:absolute;inset:0;z-index:4;pointer-events:none}
+.has-sky3d .sky3d-labels{display:block}
+.sky3d-label{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 9px;border:1px solid rgba(239,231,212,.14);border-radius:999px;background:rgba(6,5,12,.64);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#d8d0c0;font-family:var(--sans);cursor:pointer;white-space:nowrap;pointer-events:auto;transition:border-color .2s,background .2s,color .2s}
+.sky3d-label b{font-family:var(--serif);font-size:12px;font-weight:500;letter-spacing:.08em}
+.sky3d-label small{font-size:8px;letter-spacing:.12em;color:#8f8676}
+.sky3d-label:hover,.sky3d-label.hover{border-color:rgba(217,180,91,.75);color:#ffe08a}
+.sky3d-label.on{background:#ffd83d;border-color:#ffd83d;color:#1a1612}
+.sky3d-label.on small{color:#4d4128}
+.sky3d-ui{display:none;position:absolute;left:22px;bottom:18px;z-index:7;gap:7px}
+.has-sky3d .sky3d-ui{display:flex}
+.sky3d-ui button{width:32px;height:32px;border:1px solid rgba(217,180,91,.4);border-radius:50%;background:rgba(8,7,14,.72);color:#e7d9b8;font:inherit;font-size:15px;line-height:1;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.sky3d-ui button:hover,.sky3d-ui button.on{background:#ffd83d;color:#1a1612;border-color:#ffd83d}
+.sky3d-ui button[data-sky3d="auto"].on{animation:sky3dSpin 7s linear infinite}
+@keyframes sky3dSpin{to{transform:rotate(360deg)}}
+@media(max-width:820px){.skymap3d{height:400px}.sky3d-ui{left:10px;bottom:10px}.sky3d-ui button{width:28px;height:28px;font-size:13px}.sky3d-label{padding:3px 7px}.sky3d-label b{font-size:11px}.sky3d-label small{font-size:7px}}
+@media (prefers-reduced-motion:reduce){.sky3d-ui button[data-sky3d="auto"].on{animation:none}}
