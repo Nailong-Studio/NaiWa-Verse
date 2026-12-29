@@ -1,5 +1,11 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.12.3（2026-12-29）· 奶家人关系图改用 force-graph（开源替换手写物理/绘制/拖拽）
+
+- **开源替换**：`family.html` 自写约 210 行 canvas 力导向物理 + 碰撞 + 拖拽 + 命中测试，改用自托管 **force-graph 1.52.1**（MIT，`docs/vendor/force-graph/force-graph.min.js` 225 KB / gzip 75 KB + LICENSE）；保留点击、拖拽、缩放/平移、悬停、节点图片、关系标签/光粒、查询高亮与动效开关。
+- **精简**：删除 `initLayout` / `stepPhysics` / `drawGraph` / `resizeGraph` / `startGraph` / 指针拖拽命中代码；筛选/搜索/选中/重置仍调用原 `renderCards` / `renderPanel` / URL `?char=` 深链。
+- **验证**：本地 1440 / 390 无横向溢出、0 console error / 0 4xx；深链 `?char=naidan#graph` 选中奶蛋；点击画布节点可选中奶蛙；分组筛选「奶科生物」8 张卡；搜索「奶蛋」2 条；重置布局、动效关闭重绘均正常；`check_site.py` PASS。
+
 ## v1.12.2（2026-12-28）· 朋友圈清理已删除旧仓 + 本家主页刷新
 
 - **移除旧名片**：`Nailong-Studio/NaiWa-NewTab` 已并入壁纸仓 `extension/` 并删除旧仓库；奶蛙朋友圈移除该条名片并清理其头像/预览图，朋友 216 → **215**（本家 4 → 3），作者仍 202；`friends.json`、`friends.html` 静态数、首页 `#circle`、`manifest.webmanifest`、README 中英文同步。

@@ -74,7 +74,8 @@
 .fam-reset{margin-left:auto;color:#aaa293}
 .graph-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,.85fr);gap:18px;align-items:stretch}
 .graph-box{position:relative;border:1px solid rgba(239,231,212,.12);border-radius:18px;background:radial-gradient(circle at 50% 45%,rgba(25,24,48,.78),rgba(7,6,14,.9));overflow:hidden;min-height:640px}
-.graph-box canvas{width:100%;height:100%;display:block;position:absolute;inset:0;touch-action:pan-y;cursor:grab}
+.graph-box #famGraph{position:absolute;inset:0}
+.graph-box #famGraph canvas{width:100%;height:100%;display:block;position:absolute;inset:0;touch-action:pan-y;cursor:grab}
 .graph-box canvas.dragging{cursor:grabbing}
 .graph-hint{position:absolute;left:14px;bottom:12px;z-index:2;font-size:11px;color:#8f887b;letter-spacing:.04em;pointer-events:none}
 .graph-legend{position:absolute;left:14px;top:12px;z-index:2;display:flex;flex-wrap:wrap;gap:5px 12px;font-size:10.5px;color:#948d80;background:rgba(7,6,14,.55);padding:6px 9px;border-radius:10px;border:1px solid rgba(239,231,212,.09);max-width:calc(100% - 28px)}
@@ -384,7 +385,7 @@
   </div>
   <div class="graph-layout">
     <div class="graph-box" id="graphBox">
-      <canvas id="famGraph" aria-label="奶家人关系星图"></canvas>
+      <div id="famGraph" role="img" aria-label="奶家人关系星图"></div>
       <div class="graph-legend">
         <span><i style="background:#d9b45b"></i>核心家族</span><span><i style="background:#c58bd8"></i>衍生形态</span><span><i style="background:#7fb4ff"></i>奶科生物</span><span><i style="background:#7fd6a5"></i>十二生肖</span><span><i style="background:#ff9a8a"></i>高校 / 社群</span>
       </div>
@@ -621,6 +622,7 @@
   }).catch(e=>console.warn('official games', e));
 })();
 </script>
+<script src="vendor/force-graph/force-graph.min.js"></script>
 <script type="module">
 const esc = window.NV.esc;
 const f = await (await fetch('family.json')).json();
@@ -639,140 +641,117 @@ document.getElementById('fsGallery').textContent = new Set(nodes.flatMap(n => n.
 document.getElementById('fsOfficial').textContent = nodes.filter(n => n.id !== 'nailong' && ['naiwa','xiao-naiwa','naidan','naishu','naifen','naigou','naidou','naishi','dounai','naiji','naigema','naimao','naiyu','daer-naidou','naishen','naitianshi','naitiaowa'].includes(n.id)).length;
 for (const g of ['all','core','variant','bio','zodiac','fan']) { const el = document.getElementById('cnt-' + g); if (el) el.textContent = g === 'all' ? nodes.length : nodes.filter(n => n.group === g).length; }
 
-// ---- force graph ----
-const cv = document.getElementById('famGraph'), ctx = cv.getContext('2d');
+// ---- force graph (force-graph 1.52.1, MIT; physics/drag/zoom/hit-test by library) ----
 const box = document.getElementById('graphBox');
-let W = 0, H = 0, DPR = 1, selected = 'naiwa', hovered = null, filterGroup = 'all', query = '', raf = 0, visible = true, dragging = null, dragOff = { x: 0, y: 0 }, moved = false, downPt = null;
+const holder = document.getElementById('famGraph');
+let selected = 'naiwa', hovered = null, filterGroup = 'all', query = '', nearSet = new Set(), graph = null;
 const motionOn = () => !(window.NV && window.NV.motion === false);
-function resizeGraph() {
-  const r = box.getBoundingClientRect(); W = Math.max(300, r.width); H = Math.max(440, r.height); DPR = Math.min(2, window.devicePixelRatio || 1);
-  cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR); ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-  if (!nodes[0].x) initLayout(); else nodes.forEach(n => { n.x = Math.min(W - 38, Math.max(38, n.x)); n.y = Math.min(H - 44, Math.max(34, n.y)); });
-  if (!motionOn()) { for (let i = 0; i < 220; i++) stepPhysics(0.016); drawGraph(); }
-}
-function initLayout() {
-  const cx = W / 2, cy = H / 2;
-  const center = byId.get('naiwa'); center.x = cx; center.y = cy;
-  const rings = { core: 0.20, variant: 0.34, fan: 0.30, bio: 0.46, zodiac: 0.44 };
-  const groups = {}; nodes.filter(n => n.id !== 'naiwa').forEach(n => { (groups[n.group] = groups[n.group] || []).push(n); });
-  Object.keys(groups).forEach(g => {
-    const arr = groups[g], R = Math.min(W, H) * (rings[g] || 0.36);
-    arr.forEach((n, i) => { const a = (i / arr.length) * Math.PI * 2 + (g === 'core' ? -0.4 : 0.30); n.x = cx + Math.cos(a) * R * (W / Math.max(W, H)); n.y = cy + Math.sin(a) * R; });
-  });
-  // deterministic small scatter
-  let seeded = 7; nodes.forEach(n => { seeded = (seeded * 9301 + 49297) % 233280; n.x += (seeded / 233280 - .5) * 26; seeded = (seeded * 9301 + 49297) % 233280; n.y += (seeded / 233280 - .5) * 22; });
-}
-function isVisible(n) {
-  if (filterGroup !== 'all' && n.group !== filterGroup) return false;
-  return true;
-}
+function isVisible(n) { return filterGroup === 'all' || n.group === filterGroup; }
 function isMatch(n) {
   if (!query) return true;
-  const q = query.toLowerCase(); return (n.name + ' ' + n.en + ' ' + (n.aliases||[]).join(' ') + ' ' + n.desc).toLowerCase().includes(q);
+  const q = query.toLowerCase();
+  return (n.name + ' ' + n.en + ' ' + (n.aliases || []).join(' ') + ' ' + n.desc).toLowerCase().includes(q);
 }
-function stepPhysics(dt) {
-  const vis = nodes.filter(isVisible);
-  for (let i = 0; i < vis.length; i++) {
-    const a = vis[i];
-    for (let j = i + 1; j < vis.length; j++) {
-      const b = vis[j]; let dx = b.x - a.x, dy = b.y - a.y; let d2 = dx * dx + dy * dy + 0.01; let d = Math.sqrt(d2);
-      const minD = a.r + b.r + 30; const rep = 9000 / d2;
-      if (d < minD) { const push = (minD - d) * 0.12; const ux = dx / (d || 1), uy = dy / (d || 1); if (a !== dragging) { a.x -= ux * push; a.y -= uy * push; } if (b !== dragging) { b.x += ux * push; b.y += uy * push; } }
-      if (rep > 0.02) { const fx = (dx / (d || 1)) * rep, fy = (dy / (d || 1)) * rep; if (a !== dragging) { a.vx -= fx; a.vy -= fy; } if (b !== dragging) { b.vx += fx; b.vy += fy; } }
-    }
-  }
-  for (const e of edges) {
-    if (!isVisible(e.a) || !isVisible(e.b)) continue;
-    const rest = e.kind === 'origin' ? 128 : (e.kind === 'core' ? 122 : 136);
-    let dx = e.b.x - e.a.x, dy = e.b.y - e.a.y; const d = Math.sqrt(dx * dx + dy * dy) || 1; const k = 0.016; const force = (d - rest) * k;
-    const fx = (dx / d) * force, fy = (dy / d) * force;
-    if (e.a !== dragging) { e.a.vx += fx; e.a.vy += fy; } if (e.b !== dragging) { e.b.vx -= fx; e.b.vy -= fy; }
-  }
-  const cx = W / 2, cy = H / 2;
-  for (const n of vis) {
-    if (n === dragging) { n.vx = 0; n.vy = 0; continue; }
-    n.vx += (cx - n.x) * 0.0009; n.vy += (cy - n.y) * 0.0012;
-    n.vx *= 0.90; n.vy *= 0.90;
-    const sp = Math.hypot(n.vx, n.vy); if (sp > 6) { n.vx *= 6 / sp; n.vy *= 6 / sp; }
-    n.x += n.vx * dt * 60; n.y += n.vy * dt * 60;
-    const padX = n.r + 24, padTop = n.r + 48, padBottom = n.r + 34;
-    n.x = Math.min(W - padX, Math.max(padX, n.x)); n.y = Math.min(H - padBottom, Math.max(padTop, n.y));
-  }
+function endNode(v) { return typeof v === 'object' && v ? v : byId.get(v); }
+function isHotLink(l) {
+  const s = endNode(l.source), t = endNode(l.target);
+  return !!(selected && s && t && (s.id === selected || t.id === selected));
+}
+function computeNear() {
+  nearSet = new Set();
+  const sel = byId.get(selected); if (!sel) return;
+  nearSet.add(sel.id);
+  edges.forEach(e => {
+    const s = endNode(e.source), t = endNode(e.target);
+    if (!s || !t) return;
+    if (s.id === sel.id) nearSet.add(t.id);
+    if (t.id === sel.id) nearSet.add(s.id);
+  });
 }
 function roundedRect(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
-function drawGraph() {
-  if (!W) return;
-  ctx.clearRect(0, 0, W, H);
+function drawNode(n, ctx, globalScale) {
+  if (!isVisible(n)) return;
+  const match = isMatch(n), hot = selected === n.id, hov = hovered === n.id, nb = nearSet.has(n.id);
   const sel = byId.get(selected);
-  const near = new Set(); if (sel) { near.add(sel.id); edges.forEach(e => { if (e.source === sel.id) near.add(e.target); if (e.target === sel.id) near.add(e.source); }); }
-  // edges
-  for (const e of edges) {
-    if (!isVisible(e.a) || !isVisible(e.b)) continue;
-    const hot = sel && (e.source === sel.id || e.target === sel.id);
-    const a = hot ? 0.78 : 0.26; ctx.strokeStyle = hot ? 'rgba(217,180,91,' + a + ')' : 'rgba(239,231,212,' + a + ')'; ctx.lineWidth = hot ? 1.5 : 0.9;
-    ctx.beginPath(); ctx.moveTo(e.a.x, e.a.y); ctx.lineTo(e.b.x, e.b.y); ctx.stroke();
-    const showLbl = (hovered && (e.source === hovered || e.target === hovered)) || (hot && sel.degree <= 8);
-    if (showLbl) {
-      const mx = (e.a.x + e.b.x) / 2, my = (e.a.y + e.b.y) / 2; const txt = e.label; ctx.font = '10px "Noto Sans SC",sans-serif'; const tw = ctx.measureText(txt).width + 10;
-      ctx.fillStyle = 'rgba(6,5,12,.86)'; roundedRect(ctx, mx - tw / 2, my - 9, tw, 18, 7); ctx.fill(); ctx.strokeStyle = 'rgba(217,180,91,.32)'; ctx.lineWidth = 1; ctx.stroke();
-      ctx.fillStyle = '#e7d6a7'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, mx, my);
-    }
+  const dim = (query && !match) || (sel && !hot && !nb && query);
+  const r = n.r + (hot ? 3 : 0) + (hov ? 2 : 0);
+  const scale = Math.max(0.68, Math.min(1.35, globalScale || 1));
+  const fs = 12 / scale, fsHot = 13 / scale;
+  ctx.save(); ctx.globalAlpha = dim ? 0.22 : 1;
+  if (hot || hov) {
+    const g = ctx.createRadialGradient(n.x, n.y, r * 0.6, n.x, n.y, r * 2.4);
+    g.addColorStop(0, 'rgba(217,180,91,.32)'); g.addColorStop(1, 'rgba(217,180,91,0)');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(n.x, n.y, r * 2.4, 0, 6.2832); ctx.fill();
   }
-  // 沿关系流动的光粒（动效关时停在固定位置）
-  const flowNow = motionOn() ? performance.now() / 1000 : 0;
-  let ei = 0;
-  for (const e of edges) {
-    if (!isVisible(e.a) || !isVisible(e.b)) continue;
-    const hot = sel && (e.source === sel.id || e.target === sel.id);
-    const p = ((flowNow * 0.28 + ei * 0.137) % 1);
-    const fx = e.a.x + (e.b.x - e.a.x) * p, fy = e.a.y + (e.b.y - e.a.y) * p;
-    const rr = hot ? 2.4 : 1.3;
-    if (hot) { ctx.beginPath(); ctx.arc(fx, fy, rr * 2.8, 0, 6.2832); ctx.fillStyle = 'rgba(255,216,61,.17)'; ctx.fill(); }
-    ctx.beginPath(); ctx.arc(fx, fy, rr, 0, 6.2832); ctx.fillStyle = hot ? 'rgba(255,236,180,.96)' : 'rgba(217,180,91,.46)'; ctx.fill();
-    ei++;
+  ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, 6.2832); ctx.closePath(); ctx.save(); ctx.clip();
+  if (n.img && n.img.complete && n.img.naturalWidth) ctx.drawImage(n.img, n.x - r, n.y - r, r * 2, r * 2);
+  else { ctx.fillStyle = '#1a1728'; ctx.fillRect(n.x - r, n.y - r, r * 2, r * 2); }
+  ctx.restore();
+  ctx.lineWidth = (hot ? 2.6 : (hov ? 2 : 1.4)) / scale; ctx.strokeStyle = hot ? '#f5e3b4' : (GROUP_COLOR[n.group] || '#d9b45b');
+  ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, 6.2832); ctx.stroke();
+  ctx.font = (hot || hov ? '600 ' + fsHot.toFixed(1) + 'px ' : fs.toFixed(1) + 'px ') + '"Noto Sans SC","PingFang SC",sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+  const lw = ctx.measureText(n.name).width + 8 / scale;
+  ctx.fillStyle = 'rgba(6,5,12,.62)'; roundedRect(ctx, n.x - lw / 2, n.y + r + 4 / scale, lw, 17 / scale, 5 / scale); ctx.fill();
+  ctx.fillStyle = hot ? '#f6e7bd' : (match ? '#d8d0c0' : '#878071'); ctx.fillText(n.name, n.x, n.y + r + 6 / scale);
+  ctx.restore();
+  if (hot && isVisible(n)) {
+    const t = performance.now() / 1000, pr = r + 7 + Math.sin(t * 2.4) * 2.2;
+    ctx.beginPath(); ctx.arc(n.x, n.y, pr, 0, 6.2832); ctx.strokeStyle = 'rgba(217,180,91,.45)'; ctx.lineWidth = 1; ctx.stroke();
   }
-  // nodes
-  for (const n of nodes) {
-    if (!isVisible(n)) continue;
-    const match = isMatch(n); const hot = selected === n.id; const hov = hovered === n.id; const nb = near.has(n.id);
-    const dim = (query && !match) || (sel && !hot && !nb && query);
-    ctx.save(); ctx.globalAlpha = dim ? 0.22 : 1;
-    const r = n.r + (hot ? 3 : 0) + (hov ? 2 : 0);
-    // glow
-    if (hot || hov) { const g = ctx.createRadialGradient(n.x, n.y, r * .6, n.x, n.y, r * 2.4); g.addColorStop(0, 'rgba(217,180,91,.32)'); g.addColorStop(1, 'rgba(217,180,91,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(n.x, n.y, r * 2.4, 0, 6.2832); ctx.fill(); }
-    ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, 6.2832); ctx.closePath(); ctx.save(); ctx.clip();
-    if (n.img && n.img.complete && n.img.naturalWidth) ctx.drawImage(n.img, n.x - r, n.y - r, r * 2, r * 2); else { ctx.fillStyle = '#1a1728'; ctx.fillRect(n.x - r, n.y - r, r * 2, r * 2); }
-    ctx.restore();
-    ctx.lineWidth = hot ? 2.6 : (hov ? 2 : 1.4); ctx.strokeStyle = hot ? '#f5e3b4' : GROUP_COLOR[n.group] || '#d9b45b'; ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, 6.2832); ctx.stroke();
-    // label
-    ctx.font = (hot || hov ? '600 13px ' : '12px ') + '"Noto Sans SC","PingFang SC",sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-    const lw = ctx.measureText(n.name).width + 8;
-    ctx.fillStyle = 'rgba(6,5,12,.62)'; roundedRect(ctx, n.x - lw / 2, n.y + r + 4, lw, 17, 5); ctx.fill();
-    ctx.fillStyle = hot ? '#f6e7bd' : (match ? '#d8d0c0' : '#878071'); ctx.fillText(n.name, n.x, n.y + r + 6);
-    ctx.restore();
-  }
-  // selected ring pulsing
-  if (sel && isVisible(sel)) { const t = performance.now() / 1000; const pr = sel.r + 7 + Math.sin(t * 2.4) * 2.2; ctx.beginPath(); ctx.arc(sel.x, sel.y, pr, 0, 6.2832); ctx.strokeStyle = 'rgba(217,180,91,.45)'; ctx.lineWidth = 1; ctx.stroke(); }
 }
-function loop(now) {
-  if (!visible) { raf = 0; return; }
-  if (motionOn()) { stepPhysics(1 / 60); drawGraph(); raf = requestAnimationFrame(loop); }
+function drawLinkLabel(l, ctx, globalScale) {
+  const s = endNode(l.source), t = endNode(l.target); if (!s || !t || !isVisible(s) || !isVisible(t)) return;
+  const hot = selected && (s.id === selected || t.id === selected), hov = hovered && (s.id === hovered || t.id === hovered);
+  if (!hov && !(hot && (byId.get(selected).degree || 0) <= 8)) return;
+  const mx = (s.x + t.x) / 2, my = (s.y + t.y) / 2, scale = Math.max(0.68, Math.min(1.35, globalScale || 1));
+  ctx.font = (10 / scale).toFixed(1) + 'px "Noto Sans SC",sans-serif';
+  const tw = ctx.measureText(l.label).width + 10 / scale;
+  ctx.fillStyle = 'rgba(6,5,12,.86)'; roundedRect(ctx, mx - tw / 2, my - 9 / scale, tw, 18 / scale, 7 / scale); ctx.fill();
+  ctx.strokeStyle = 'rgba(217,180,91,.32)'; ctx.lineWidth = 1 / scale; ctx.stroke();
+  ctx.fillStyle = '#e7d6a7'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(l.label, mx, my);
 }
-function startGraph() { if (!raf) raf = requestAnimationFrame(loop); }
-new ResizeObserver(resizeGraph).observe(box);
-new IntersectionObserver(es => { es.forEach(e => { visible = e.isIntersecting; if (visible && motionOn()) startGraph(); }); }, { threshold: 0.02 }).observe(box);
-window.addEventListener('nv:motion', () => { if (motionOn()) { if (visible) startGraph(); } else { cancelAnimationFrame(raf); raf = 0; drawGraph(); } });
-function hit(px, py) { let best = null, bd = 24; for (const n of nodes) { if (!isVisible(n)) continue; const d = Math.hypot(px - n.x, py - n.y); if (d < n.r + 10 && d < bd + n.r) { best = n; bd = d; } } return best; }
-function localPt(e) { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
-cv.addEventListener('pointerdown', e => { const p = localPt(e); const n = hit(p.x, p.y); if (!n) return; dragging = n; moved = false; downPt = p; dragOff.x = p.x - n.x; dragOff.y = p.y - n.y; cv.classList.add('dragging'); try { cv.setPointerCapture(e.pointerId); } catch (_) {} });
-cv.addEventListener('pointermove', e => {
-  const p = localPt(e);
-  if (dragging) { const dx = p.x - downPt.x, dy = p.y - downPt.y; if (Math.hypot(dx, dy) > 3) moved = true; dragging.x = Math.min(W - 24, Math.max(24, p.x - dragOff.x)); dragging.y = Math.min(H - 30, Math.max(24, p.y - dragOff.y)); if (!motionOn()) drawGraph(); return; }
-  const h = hit(p.x, p.y); if ((h && h.id) !== hovered) { hovered = h ? h.id : null; cv.style.cursor = h ? 'pointer' : 'grab'; if (!motionOn()) drawGraph(); }
-});
-function endDrag(e) { if (!dragging) return; const n = dragging; const p = localPt(e); if (!moved && downPt && Math.hypot(p.x - downPt.x, p.y - downPt.y) < 5) selectNode(n.id); dragging = null; cv.classList.remove('dragging'); }
-cv.addEventListener('pointerup', endDrag); cv.addEventListener('pointercancel', () => { dragging = null; cv.classList.remove('dragging'); });
-
+function redraw() {
+  if (!graph) return;
+  if (motionOn()) { graph.resumeAnimation(); return; }
+  graph.resumeAnimation();
+  requestAnimationFrame(() => requestAnimationFrame(() => { if (graph) graph.pauseAnimation(); }));
+}
+function initGraph() {
+  if (typeof ForceGraph === 'undefined') return;
+  computeNear();
+  graph = ForceGraph()(holder)
+    .backgroundColor('rgba(0,0,0,0)')
+    .nodeId('id')
+    .nodeVal('r')
+    .nodeVisibility(n => isVisible(n))
+    .nodeCanvasObject(drawNode)
+    .nodePointerAreaPaint((n, color, ctx) => { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(n.x, n.y, n.r + 9, 0, 6.2832); ctx.fill(); })
+    .linkSource('source').linkTarget('target')
+    .linkVisibility(l => { const s = endNode(l.source), t = endNode(l.target); return !!(s && t && isVisible(s) && isVisible(t)); })
+    .linkColor(l => isHotLink(l) ? 'rgba(217,180,91,.78)' : 'rgba(239,231,212,.26)')
+    .linkWidth(l => isHotLink(l) ? 1.5 : 0.9)
+    .linkCanvasObject(drawLinkLabel)
+    .linkCanvasObjectMode(() => 'after')
+    .linkDirectionalParticles(1)
+    .linkDirectionalParticleWidth(l => isHotLink(l) ? 2.4 : 1.3)
+    .linkDirectionalParticleSpeed(0.004)
+    .linkDirectionalParticleColor(l => isHotLink(l) ? 'rgba(255,236,180,.96)' : 'rgba(217,180,91,.46)')
+    .onNodeClick(n => selectNode(n.id, { scroll: false }))
+    .onNodeHover(n => { hovered = n ? n.id : null; holder.style.cursor = n ? 'pointer' : 'grab'; redraw(); })
+    .onNodeDragEnd(n => { n.fx = undefined; n.fy = undefined; })
+    .cooldownTicks(180).cooldownTime(4500).warmupTicks(80)
+    .d3AlphaDecay(0.026).d3VelocityDecay(0.28)
+    .width(Math.max(300, box.clientWidth || 800)).height(Math.max(440, box.clientHeight || 640))
+    .graphData({ nodes: nodes, links: edges });
+  const charge = graph.d3Force('charge'); if (charge && charge.strength) charge.strength(-165).distanceMax(480);
+  const linkForce = graph.d3Force('link'); if (linkForce && linkForce.distance) linkForce.distance(l => (l.kind === 'origin' ? 122 : (l.kind === 'core' ? 112 : 130))).strength(0.18);
+  if (typeof ResizeObserver !== 'undefined') {
+    let rt; new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { if (!graph) return; graph.width(Math.max(300, box.clientWidth)).height(Math.max(440, box.clientHeight)); redraw(); }, 90); }).observe(box);
+  }
+  if (!motionOn()) { graph.pauseAnimation(); }
+  requestAnimationFrame(() => { if (graph) { graph.zoomToFit(0, 42); redraw(); } });
+}
 // ---- panel & cards ----
 function relationChips(n) {
   const list = [];
@@ -801,15 +780,15 @@ function renderPanel(n) {
 function selectNode(id, opts = {}) {
   const n = byId.get(id); if (!n) return;
   if (filterGroup !== 'all' && n.group !== filterGroup) { filterGroup = 'all'; document.querySelectorAll('.fam-gbtn[data-group]').forEach(b => b.classList.toggle('on', b.dataset.group === 'all')); }
-  selected = id; renderPanel(n); if (!motionOn()) drawGraph();
+  selected = id; computeNear(); renderPanel(n); redraw();
   if (opts.scroll) document.getElementById('graph').scrollIntoView({ behavior: motionOn() ? 'smooth' : 'auto', block: 'start' });
 }
 document.getElementById('famPanel').addEventListener('click', e => { const b = e.target.closest('.rel-chip'); if (b) selectNode(b.dataset.target, { scroll: false }); });
 // controls
 const searchEl = document.getElementById('famSearch');
-searchEl.addEventListener('input', () => { query = searchEl.value.trim(); renderCards(); if (!motionOn()) drawGraph(); });
-document.querySelectorAll('.fam-gbtn[data-group]').forEach(b => b.addEventListener('click', () => { filterGroup = b.dataset.group; document.querySelectorAll('.fam-gbtn[data-group]').forEach(x => x.classList.toggle('on', x === b)); renderCards(); if (!motionOn()) drawGraph(); }));
-document.getElementById('famReset').addEventListener('click', () => { initLayout(); for (let i = 0; i < 240; i++) stepPhysics(1 / 60); if (!motionOn()) drawGraph(); });
+searchEl.addEventListener('input', () => { query = searchEl.value.trim(); renderCards(); redraw(); });
+document.querySelectorAll('.fam-gbtn[data-group]').forEach(b => b.addEventListener('click', () => { filterGroup = b.dataset.group; document.querySelectorAll('.fam-gbtn[data-group]').forEach(x => x.classList.toggle('on', x === b)); renderCards(); redraw(); }));
+document.getElementById('famReset').addEventListener('click', () => { if (!graph) return; graph.d3ReheatSimulation(); redraw(); setTimeout(() => { if (graph) graph.zoomToFit(motionOn() ? 450 : 0, 42); }, 120); });
 const famRandom = document.getElementById('famRandom');
 if(famRandom) famRandom.addEventListener('click', () => { const list = nodes.filter(isVisible).filter(isMatch); if(!list.length) return; const pick = list[Math.floor(Math.random() * list.length)]; selectNode(pick.id, { scroll: false }); });
 function renderCards() {
@@ -823,8 +802,7 @@ function renderCards() {
 renderCards(); renderPanel(byId.get('naiwa'));
 const initChar = (NV.qs().get('char') || '').trim();
 requestAnimationFrame(() => {
-  resizeGraph(); if (!nodes[0].x) initLayout(); for (let i = 0; i < 260; i++) stepPhysics(1 / 60); drawGraph(); renderCards(); renderPanel(byId.get('naiwa'));
-  if (motionOn()) startGraph();
+  initGraph(); renderCards(); renderPanel(byId.get('naiwa'));
   if (initChar && byId.has(initChar)) {
     selectNode(initChar, { scroll: false });
     setTimeout(() => { const g = document.getElementById('graph'); if (g) g.scrollIntoView({ behavior: 'auto', block: 'start' }); }, 140);
