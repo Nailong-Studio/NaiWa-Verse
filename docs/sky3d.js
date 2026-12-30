@@ -27,9 +27,13 @@ function webglAvailable() {
 
 function init(cats) {
   if (!webglAvailable()) return; // keep 2D SVG fallback, no console noise
+  // 低配 / 触屏 / 窄屏走轻量档：降 DPR、少背景星、关抗锯齿（对照 folio-2025 Quality 分级思路）
+  const lite = (window.matchMedia && window.matchMedia('(pointer: coarse)').matches)
+    || window.innerWidth <= 820
+    || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
   let renderer;
   try {
-    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+    renderer = new THREE.WebGLRenderer({ antialias: !lite, alpha: true, powerPreference: 'high-performance' });
   } catch (err) {
     return;
   }
@@ -38,7 +42,7 @@ function init(cats) {
   const motion = () => !(window.NV && window.NV.motion === false);
   const size = () => ({ w: Math.max(300, host.clientWidth || 900), h: Math.max(300, host.clientHeight || 560) });
   let { w, h } = size();
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, lite ? 1.5 : 2));
   renderer.setSize(w, h, false);
   renderer.setClearColor(0x000000, 0);
   host.appendChild(renderer.domElement);
@@ -67,7 +71,7 @@ function init(cats) {
 
   // ---------- 背景星海 & 星云 ----------
   const bgGeo = new THREE.BufferGeometry();
-  const bgCount = 1500;
+  const bgCount = lite ? 700 : 1500;
   const bgPos = new Float32Array(bgCount * 3);
   for (let i = 0; i < bgCount; i++) {
     const r = 14 + Math.random() * 25;
@@ -84,7 +88,7 @@ function init(cats) {
 
   addNebula(scene, -5.4, 1.2, -4.2, 9.5, 0x3b5790, 0.2);
   addNebula(scene, 5.8, -1.0, -3.2, 8.5, 0x8a6028, 0.18);
-  addNebula(scene, 1.2, 0.2, 1.4, 6.4, 0x7c2d25, 0.11);
+  if (!lite) addNebula(scene, 1.2, 0.2, 1.4, 6.4, 0x7c2d25, 0.11);
 
   // ---------- 13 星座 ----------
   const palette = [0xd9b45b, 0x6f9ade, 0xd97757, 0x7fc8a9];
@@ -294,8 +298,10 @@ function init(cats) {
       lbl.style.transform = `translate3d(${it.x.toFixed(1)}px, ${by.toFixed(1)}px, 0) translate(-50%, -50%)`;
     }
   }
+  let rafId = 0, onScreen = true;
   function frame(now) {
-    requestAnimationFrame(frame);
+    rafId = 0;
+    if (document.hidden || !onScreen) return;
     const t = (now - t0) / 1000;
     controls.update();
     zones.forEach((z, i) => {
@@ -306,9 +312,22 @@ function init(cats) {
     });
     projectLabels();
     renderer.render(scene, camera);
+    rafId = requestAnimationFrame(frame);
   }
+  function startLoop() {
+    if (!rafId && onScreen && !document.hidden) rafId = requestAnimationFrame(frame);
+  }
+  // 离屏或切到后台时停止渲染，回来再续上
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      onScreen = !!(entries[0] && entries[0].isIntersecting);
+      if (onScreen) startLoop();
+    }, { rootMargin: '160px' });
+    io.observe(host);
+  }
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) startLoop(); });
   refreshActive();
-  requestAnimationFrame(frame);
+  startLoop();
 }
 
 function makeGlowTexture() {

@@ -22,7 +22,7 @@
 
 <header class="top">
   <a class="brand" href="index.html">
-    <img class="brand-face" src="official/mf-logo.webp" alt="奶蛙">
+    <img decoding="async" class="brand-face" src="official/mf-logo.webp" alt="奶蛙">
     <span><b>奶蛙宇宙</b><i>NAIWA VERSE</i></span>
   </a>
   <nav class="nav" aria-label="主导航">
@@ -146,7 +146,7 @@
     function renderExt(){
       $('extGrid').innerHTML=ext.slice(0,extLimit).map(it=>{
         const kind=it.type==='image'?'':`<span class="kind">${NV.KIND[it.type]||''}</span>`;
-        return `<a class="vcard" href="${NV.workUrl(it)}"><div class="frame">${kind}<img src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div><div class="no">${it.no} · ${esc(NV.licenseShort(it.license))}</div><div class="tt">${esc(it.title)}</div><div class="mt">${esc(String(it.source).replace(/（.*?）/g,''))}</div></a>`;
+        return `<a class="vcard" href="${NV.workUrl(it)}"><div class="frame">${kind}<img decoding="async" src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div><div class="no">${it.no} · ${esc(NV.licenseShort(it.license))}</div><div class="tt">${esc(it.title)}</div><div class="mt">${esc(String(it.source).replace(/（.*?）/g,''))}</div></a>`;
       }).join('');
       $('extMore').classList.toggle('hidden', ext.length<=extLimit);
       $('extMore').textContent=`展开更多外部星体 · 已显示 ${Math.min(extLimit,ext.length)} / ${ext.length}`;

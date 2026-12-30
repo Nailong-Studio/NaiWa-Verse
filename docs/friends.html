@@ -216,7 +216,7 @@ html.fd-open,html.fd-open body{overflow:hidden}
 <div class="page">
 <header class="top">
   <a class="brand" href="index.html">
-    <img class="brand-face" src="official/mf-logo.webp" alt="奶蛙">
+    <img decoding="async" class="brand-face" src="official/mf-logo.webp" alt="奶蛙">
     <span><b>奶蛙宇宙</b><i>NAIWA VERSE</i></span>
   </a>
   <nav class="nav" aria-label="主导航">
@@ -314,10 +314,10 @@ html.fd-open,html.fd-open body{overflow:hidden}
   <div class="fd-bg" data-fd-close></div>
   <div class="fd-box" id="fdBox" role="dialog" aria-modal="true" aria-labelledby="fdTitle" data-lenis-prevent>
     <button type="button" class="fd-x" id="fdClose" data-fd-close aria-label="关闭名片">✕</button>
-    <div class="fd-shot"><img id="fdShot" alt=""><span class="fd-cat" id="fdCat"></span></div>
+    <div class="fd-shot"><img decoding="async" id="fdShot" alt=""><span class="fd-cat" id="fdCat"></span></div>
     <div class="fd-body">
       <div class="fd-head">
-        <img id="fdAv" alt="">
+        <img decoding="async" id="fdAv" alt="">
         <div style="min-width:0"><h2 id="fdTitle"></h2><a class="fd-repo" id="fdRepo" href="#" target="_blank" rel="noopener"></a></div>
       </div>
       <p class="fd-blurb" id="fdBlurb"></p>
@@ -361,11 +361,11 @@ html.fd-open,html.fd-open body{overflow:hidden}
   }
   function buildHeroAvs(){
     const picks=items.slice().sort((a,b)=>(b.featured?1:0)-(a.featured?1:0) || (b.stars||0)-(a.stars||0)).slice(0,8);
-    $('fheroAvs').innerHTML=picks.map(it=>`<img src="${enc(it.avatar)}" alt="" loading="lazy">`).join('')+`<span>+${Math.max(0,items.length-picks.length)} 位朋友在通讯录里</span>`;
+    $('fheroAvs').innerHTML=picks.map(it=>`<img decoding="async" src="${enc(it.avatar)}" alt="" loading="lazy">`).join('')+`<span>+${Math.max(0,items.length-picks.length)} 位朋友在通讯录里</span>`;
   }
   function buildFeed(){
     const sorted=items.slice().sort((a,b)=>String(b.pushed_at||'').localeCompare(String(a.pushed_at||'')) || (b.stars||0)-(a.stars||0)).slice(0,7);
-    $('ffeed').innerHTML=sorted.map(it=>`<a class="feed-i" href="friends.html?id=${enc(it.id)}" data-open="${esc(it.id)}"><img src="${enc(it.avatar)}" alt="" loading="lazy"><span class="tx"><b>${esc(it.title)}</b><small>${esc(it.owner)}/${esc(it.full_name.split('/')[1])} · ${fmtDate(it.pushed_at)}</small></span></a>`).join('');
+    $('ffeed').innerHTML=sorted.map(it=>`<a class="feed-i" href="friends.html?id=${enc(it.id)}" data-open="${esc(it.id)}"><img decoding="async" src="${enc(it.avatar)}" alt="" loading="lazy"><span class="tx"><b>${esc(it.title)}</b><small>${esc(it.owner)}/${esc(it.full_name.split('/')[1])} · ${fmtDate(it.pushed_at)}</small></span></a>`).join('');
   }
   function buildChips(){
     const counts={}; items.forEach(it=>counts[it.category]=(counts[it.category]||0)+1);
@@ -416,7 +416,7 @@ html.fd-open,html.fd-open body{overflow:hidden}
         </div>
         <div class="fc-body">
           <div class="fc-id">
-            <img class="fc-av" src="${enc(it.avatar)}" alt="" loading="lazy">
+            <img decoding="async" class="fc-av" src="${enc(it.avatar)}" alt="" loading="lazy">
             <div class="fc-t"><h3>${esc(it.title)}</h3><span class="repo">${esc(it.full_name)}</span></div>
           </div>
           <p class="fc-blurb">${esc(it.blurb)}</p>

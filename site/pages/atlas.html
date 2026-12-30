@@ -207,7 +207,7 @@
       const label = k===Math.floor(picks.length/2) && it.title==='星月夜' ? ' · 主星' : '';
       return `<a class="orb ${S.cls}" href="${NV.workUrl(it)}" aria-label="${esc(it.title)}">
         <div class="dot"></div>
-        <div class="frame" style="height:${Math.round(h)}px"><img src="${NV.thumbOf(it)}" style="height:${Math.round(h)}px" alt="${esc(it.title)}"></div>
+        <div class="frame" style="height:${Math.round(h)}px"><img decoding="async" src="${NV.thumbOf(it)}" style="height:${Math.round(h)}px" alt="${esc(it.title)}"></div>
         <div class="cap"><div class="no">${it.no}${label}</div><div class="tt">${esc(it.title)}</div><div class="mt">${NV.sizeText(it)} · ${esc(NV.licenseShort(it.license))}</div></div></a>`;
     }).join('');
   }
@@ -216,7 +216,7 @@
   function recordHtml(it){
     return `<a class="rec" href="${NV.workUrl(it)}">
       <div class="no">${it.no}</div>
-      <div class="th"><img src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div>
+      <div class="th"><img decoding="async" src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div>
       <div class="tt"><b>${esc(it.title)}</b><span>${esc(it.narrative)}</span></div>
       <div class="mt">星座 ${esc(it.categoryName)} · ${NV.sizeText(it)}<br>来源 ${esc(it.source)} · 授权 ${esc(NV.licenseShort(it.license))}</div>
       <div class="go">查看档案 →</div></a>`;
@@ -235,7 +235,7 @@
   function gridItem(it){
     const kind = it.type==='image' ? '' : `<span class="kind">${KIND[it.type]||''}</span>`;
     return `<a class="vcard" href="${NV.workUrl(it)}">
-      <div class="frame">${kind}<img src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div>
+      <div class="frame">${kind}<img decoding="async" src="${NV.thumbOf(it)}" alt="${esc(it.title)}" loading="lazy"></div>
       <div class="no">${it.no}</div><div class="tt">${esc(it.title)}</div>
       <div class="mt">${esc(it.categoryName)} · ${NV.sizeText(it)}</div></a>`;
   }

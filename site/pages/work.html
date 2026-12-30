@@ -12,6 +12,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="nv.css">
+<link rel="stylesheet" href="vendor/glightbox/glightbox.min.css">
 </head>
 <body>
 <div class="stage">
@@ -54,6 +55,7 @@
 </div>
 <script src="stars.js"></script>
 <script src="nv.js"></script>
+<script src="vendor/glightbox/glightbox.min.js"></script>
 <script>
 (function(){
   const esc=NV.esc, enc=NV.enc;
@@ -88,25 +90,71 @@
     document.getElementById('clBr').innerHTML=`<b>${NV.sizeText(it)}${it.bytes?' · '+NV.bytes(it.bytes):''}</b>${esc(NV.licenseShort(it.license))} · 2026.12 编目`;
     const art=document.getElementById('artMain');
     art.className='art-main';
+    // 全星座可查看的图（图片 / 动图）；灯箱内 ←/→ 翻图，预载相邻两张
+    const viewList=siblings.filter(x=>x.type==='image'||x.type==='gif');
+    const viewIndex=viewList.findIndex(x=>x.no===it.no);
+    let workLightbox=null;
+    function warmItem(x){
+      if(!x || (x.type!=='image' && x.type!=='gif')) return;
+      const im=new Image(); im.decoding='async'; im.src=NV.rawOf(x);
+    }
+    function warmAround(i){
+      if(!viewList.length || i<0) return;
+      warmItem(viewList[(i-1+viewList.length)%viewList.length]);
+      warmItem(viewList[(i+1)%viewList.length]);
+    }
     if(it.type==='video'){
       art.innerHTML=`<video controls playsinline preload="metadata" poster="${NV.thumbOf(it)}"><source src="${NV.rawOf(it)}" type="video/${extOf(it.file).toLowerCase()==='mp4'?'mp4':'webm'}">你的浏览器不支持视频播放。<a href="${NV.rawOf(it)}">下载视频</a></video>`;
     }else if(it.type==='audio'){
       art.classList.add('audio-main');
-      art.innerHTML=`<img src="${NV.thumbOf(it)}" alt="${esc(it.title)}"><audio controls preload="metadata" src="${NV.rawOf(it)}"></audio>`;
-    }else if(it.type==='gif'){
-      art.innerHTML=`<img src="${NV.rawOf(it)}" alt="${esc(it.title)}">`;
+      art.innerHTML=`<img src="${NV.thumbOf(it)}" alt="${esc(it.title)}"${it.width&&it.height?` width="${it.width}" height="${it.height}"`:''} decoding="async"><audio controls preload="metadata" src="${NV.rawOf(it)}"></audio>`;
     }else{
-      art.innerHTML=`<img src="${NV.previewOf(it)}" alt="${esc(it.title)}">`;
+      const dim=(it.width&&it.height)?` width="${it.width}" height="${it.height}"`:'';
+      const zoom=it.type==='image' || it.type==='gif';
+      if(it.type==='gif'){
+        art.innerHTML=`<img class="art-zoom-img" src="${NV.rawOf(it)}" alt="${esc(it.title)}"${dim} decoding="async" tabindex="0" role="button" aria-label="放大查看动图 · ${esc(it.title)}"><span class="art-zoom-tip" aria-hidden="true">点击放大 ⤢</span>`;
+      }else if(it.width>480 && it.preview && it.preview!==it.thumb){
+        art.innerHTML=`<img class="art-zoom-img" src="${NV.previewOf(it)}" srcset="${NV.thumbOf(it)} 480w, ${NV.previewOf(it)} ${it.width}w" sizes="(max-width: 720px) 92vw, 678px" alt="${esc(it.title)}"${dim} decoding="async" tabindex="0" role="button" aria-label="放大查看原图 · ${esc(it.title)}"><span class="art-zoom-tip" aria-hidden="true">点击放大 ⤢</span>`;
+      }else{
+        art.innerHTML=`<img class="art-zoom-img" src="${NV.previewOf(it)}" alt="${esc(it.title)}"${dim} decoding="async" tabindex="0" role="button" aria-label="放大查看原图 · ${esc(it.title)}"><span class="art-zoom-tip" aria-hidden="true">点击放大 ⤢</span>`;
+      }
+      if(zoom && window.GLightbox && viewIndex>=0){
+        workLightbox=GLightbox({
+          elements: viewList.map(function(x){
+            return { href: NV.rawOf(x), type:'image', title: x.title, description: `${x.no} · ${x.categoryName} · ${NV.sizeText(x)}${x.bytes?' · '+NV.bytes(x.bytes):''}` };
+          }),
+          touchNavigation:true, loop:true, zoomable:true, draggable:true,
+          openEffect:'zoom', closeEffect:'fade', slideEffect:'slide'
+        });
+        workLightbox.on('open', function(){ warmAround(viewIndex); });
+        workLightbox.on('slide_changed', function(ev){ if(ev && ev.current) warmAround(ev.current.slideIndex); });
+        const openBtn=art.querySelector('.art-zoom-img');
+        if(openBtn){
+          openBtn.addEventListener('click', function(){ workLightbox.openAt(viewIndex); });
+          openBtn.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); workLightbox.openAt(viewIndex); } });
+        }
+      }
     }
     document.getElementById('artNav').innerHTML=`
-      <a class="an" href="${NV.workUrl(prev)}"><div class="th"><img src="${NV.thumbOf(prev)}" alt=""></div><div><small>← 上一个星体</small>${prev.no} ${esc(prev.title)}</div></a>
-      <a class="an" href="${NV.workUrl(next)}" style="text-align:right"><div style="text-align:right"><small>下一个星体 →</small>${next.no} ${esc(next.title)}</div><div class="th"><img src="${NV.thumbOf(next)}" alt=""></div></a>`;
+      <a class="an" href="${NV.workUrl(prev)}"><div class="th"><img src="${NV.thumbOf(prev)}" alt="" decoding="async"></div><div><small>← 上一个星体</small>${prev.no} ${esc(prev.title)}</div></a>
+      <a class="an" href="${NV.workUrl(next)}" style="text-align:right"><div style="text-align:right"><small>下一个星体 →</small>${next.no} ${esc(next.title)}</div><div class="th"><img src="${NV.thumbOf(next)}" alt="" decoding="async"></div></a>`;
+    // 悬停/聚焦上一张、下一张入口时，提前预热大图
+    const navEl=document.getElementById('artNav');
+    if(navEl){
+      let warmed=false;
+      const warmNeighbors=function(){
+        if(warmed) return; warmed=true;
+        [prev,next].forEach(function(x){ const im=new Image(); im.decoding='async'; im.src=NV.previewOf(x); });
+      };
+      navEl.addEventListener('pointerenter', warmNeighbors, {once:true});
+      navEl.addEventListener('focusin', warmNeighbors, {once:true});
+    }
 
     // right record
     const others=siblings.filter(x=>x.no!==it.no);
     const pick=[]; for(let k=0;k<Math.min(5,others.length);k++){ pick.push(others[Math.round(k*(others.length-1)/Math.max(1,Math.min(5,others.length)-1))]); }
     const uniq=[...new Map(pick.map(x=>[x.no,x])).values()];
-    const sameHtml=uniq.map(x=>`<a class="s" href="${NV.workUrl(x)}"><div class="th"><img src="${NV.thumbOf(x)}" alt="" loading="lazy"></div><span>${esc(x.title)}</span></a>`).join('');
+    const sameHtml=uniq.map(x=>`<a class="s" href="${NV.workUrl(x)}"><div class="th"><img src="${NV.thumbOf(x)}" alt="" loading="lazy" decoding="async"></div><span>${esc(x.title)}</span></a>`).join('');
     const srcUrl=NV.srcRepo(it.source);
     const origUrl=it.source && it.source.indexOf('/')>0 ? srcUrl : null;
     const lic = esc(it.license||'—');
@@ -136,7 +184,7 @@
         <button class="btn-ghost" type="button" id="copyLink">复制档案链接</button>
         ${origUrl ? `<a class="link-gold" href="${origUrl}" target="_blank" rel="noopener">查看原始出处 ↗</a>` : `<a class="link-gold" href="collect.html">查看来源账本 →</a>`}
       </div>
-      <div class="key-hint">按 <kbd>←</kbd> / <kbd>→</kbd> 切换本星座上一个 / 下一个星体</div>
+      <div class="key-hint">按 <kbd>←</kbd> / <kbd>→</kbd> 切换本星座上一个 / 下一个星体 · 点击大图可放大（灯箱内 ←/→ 翻图，Esc 关闭）</div>
       <div class="same">
         <div class="lb">SAME CONSTELLATION · 同一星座</div>
         <div class="row">${sameHtml}</div>
@@ -159,6 +207,7 @@
   document.addEventListener('keydown', function(e){
     if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey) return;
     if(document.documentElement.classList.contains('nv-pal-open')) return;
+    if(document.body.classList.contains('glightbox-open')) return;
     const ae=document.activeElement;
     if(ae && /^(INPUT|TEXTAREA|SELECT|VIDEO|AUDIO)$/.test(ae.tagName)) return;
     if(e.key==='ArrowLeft' && prevHref){ location.href=prevHref; }
