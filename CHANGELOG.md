@@ -78,7 +78,7 @@
 
 ## v1.12.2（2026-12-28）· 朋友圈清理已删除旧仓 + 本家主页刷新
 
-- **移除旧名片**：`Nailong-Studio/NaiWa-NewTab` 已并入壁纸仓 `extension/` 并删除旧仓库；奶蛙朋友圈移除该条名片并清理其头像/预览图，朋友 216 → **215**（本家 4 → 3），作者仍 202；`friends.json`、`friends.html` 静态数、首页 `#circle`、`manifest.webmanifest`、README 中英文同步。
+- **移除旧名片**：`NaiwaStudio/NaiWa-NewTab` 已并入壁纸仓 `extension/` 并删除旧仓库；奶蛙朋友圈移除该条名片并清理其头像/预览图，朋友 216 → **215**（本家 4 → 3），作者仍 202；`friends.json`、`friends.html` 静态数、首页 `#circle`、`manifest.webmanifest`、README 中英文同步。
 - **本家主页 & 描述刷新**：`NaiWa-Wallpaper` 主页改为 `https://naiwawallpaper.pages.dev/`，`NaiWa-Verse` 主页改为 `https://naiwa-verse.pages.dev/`；宇宙仓库描述从旧 408 件更新为 2262 件 / 16 星座 / 215 位朋友圈；两个仓库 topics 同步为当前主题。
 - 馆藏 2262 件与 16 星座不变；`check_site.py` PASS。
 
@@ -232,7 +232,7 @@
 - **首页主视觉**：主星缓慢悬浮 + 光环脉动；两圈星轨反向旋转、虚线流动；三颗卫星各自浮动；桌面端鼠标轻微视差。
 - **星图页**：天球星点闪烁、选中星座的双环流动、星座悬停辉光；轨道陈列画框轻浮、弧线流动、悬停放大。
 - **全站微动效**：滚动入场（淡入上浮、逐项错峰）、时间轴节点呼吸与光点沿轴下行、按钮流光、来源行/档案条悬停反馈；全部尊重 `prefers-reduced-motion`。
-- **域名与品牌**：Cloudflare Pages 项目切到新项目 **`naiwa-verse`**（https://naiwa-verse.pages.dev/），canonical / sitemap / robots / README / Issue 模板全部更新；GitHub 组织显示名改为 **NaiWa Studio**（slug 仍为 Nailong-Studio）。
+- **域名与品牌**：Cloudflare Pages 项目切到新项目 **`naiwa-verse`**（https://naiwa-verse.pages.dev/），canonical / sitemap / robots / README / Issue 模板全部更新；GitHub 组织显示名改为 **NaiWa Studio**（slug 仍为 NaiwaStudio）。
 - **素材登记卡**：121 份同名 `.txt` 中的旧产品名同步为 `NaiWa-Verse`（外部仓库名如 `lin-alg/NaiLoong` 保持原样）。
 
 ## v1.0.0（2026-12-27）· 重构为奶蛙宇宙（星图档案馆）

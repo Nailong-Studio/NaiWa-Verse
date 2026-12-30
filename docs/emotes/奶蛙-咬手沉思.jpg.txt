@@ -7,7 +7,7 @@
 分辨率：2560×1440
 格式：JPG
 文件大小：187035 字节
-来源：百度图片（i2.hdslb.com） · 用途：奶蛙艺术圣殿素材（Nailong-Studio/wallpaper）
+来源：百度图片（i2.hdslb.com） · 用途：奶蛙艺术圣殿素材（NaiwaStudio/wallpaper）
 许可：MIT（本仓库自制）
 原始路径：—
 原始文件：—

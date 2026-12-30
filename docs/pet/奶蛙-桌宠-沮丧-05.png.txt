@@ -7,7 +7,7 @@
 分辨率：117×201
 格式：PNG
 文件大小：23528 字节
-来源：lin-alg/NaiLoong（MIT，作者 linalg） · 用途：奶蛙艺术圣殿素材（Nailong-Studio/NaiWa-Verse）
+来源：lin-alg/NaiLoong（MIT，作者 linalg） · 用途：奶蛙艺术圣殿素材（NaiwaStudio/NaiWa-Verse）
 许可：MIT（本仓库自制）
 原始路径：—
 原始文件：—

@@ -3,7 +3,7 @@
 **A fan-run archive that started with one AI misread: 2253 assets, 13 constellations, an origin chronicle and a provenance ledger.**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
-[![Stars](https://img.shields.io/github/stars/Nailong-Studio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/Nailong-Studio/NaiWa-Verse/stargazers)
+[![Stars](https://img.shields.io/github/stars/NaiwaStudio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/NaiwaStudio/NaiWa-Verse/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
@@ -64,7 +64,7 @@ CI runs the same script on every push/PR; pushes to `main` under `docs/**` deplo
 
 ## Sister repository
 
-[NaiWa-Wallpaper](https://github.com/Nailong-Studio/NaiWa-Wallpaper) is the **wallpaper software repo** — Windows/Linux desktop client plus the browser new-tab extension (`extension/`). NaiWa-Verse is the single home for all assets.
+[NaiWa-Wallpaper](https://github.com/NaiwaStudio/NaiWa-Wallpaper) is the **wallpaper software repo** — Windows/Linux desktop client plus the browser new-tab extension (`extension/`). NaiWa-Verse is the single home for all assets.
 
 ## Licence & boundaries
 

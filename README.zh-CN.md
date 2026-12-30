@@ -3,7 +3,7 @@
 **从一次 AI 误读开始的非官方档案馆：2257 件藏品、16 个星座、前世今生与全网搜集素材。**
 
 [![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
-[![Stars](https://img.shields.io/github/stars/Nailong-Studio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/Nailong-Studio/NaiWa-Verse/stargazers)
+[![Stars](https://img.shields.io/github/stars/NaiwaStudio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/NaiwaStudio/NaiWa-Verse/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
 [English](README.md) · **简体中文**
@@ -97,7 +97,7 @@ CI 在每次 push / PR 时运行同一脚本；`main` 分支的 `docs/**` 变更
 
 | 仓库 | 职责 |
 | --- | --- |
-| [NaiWa-Wallpaper](https://github.com/Nailong-Studio/NaiWa-Wallpaper) | **奶蛙壁纸软件仓**：Windows / Linux 桌面客户端 + 浏览器新标签扩展（`extension/`） |
+| [NaiWa-Wallpaper](https://github.com/NaiwaStudio/NaiWa-Wallpaper) | **奶蛙壁纸软件仓**：Windows / Linux 桌面客户端 + 浏览器新标签扩展（`extension/`） |
 | NaiWa-Verse（本仓） | 全部素材、前世今生、全网搜集与星体档案的唯一来源 |
 
 ## 授权与边界

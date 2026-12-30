@@ -7,7 +7,7 @@
 分辨率：1080×1936
 格式：WEBP
 文件大小：100612 字节
-来源：junjunya2020/nailegewa（MIT，作者 junjunya2020） · 用途：奶蛙壁纸插件内置素材（Nailong-Studio/naiwa-wallpaper）
+来源：junjunya2020/nailegewa（MIT，作者 junjunya2020） · 用途：奶蛙壁纸插件内置素材（NaiwaStudio/naiwa-wallpaper）
 许可：MIT（本仓库自制）
 原始路径：—
 原始文件：—

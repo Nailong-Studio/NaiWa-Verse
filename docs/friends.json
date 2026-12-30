@@ -55,10 +55,10 @@
  "total": 230,
  "items": [
   {
-   "id": "nailong-studio/naiwa-wallpaper",
-   "full_name": "Nailong-Studio/NaiWa-Wallpaper",
-   "repo_url": "https://github.com/Nailong-Studio/NaiWa-Wallpaper",
-   "owner": "Nailong-Studio",
+   "id": "naiwastudio/naiwa-wallpaper",
+   "full_name": "NaiwaStudio/NaiWa-Wallpaper",
+   "repo_url": "https://github.com/NaiwaStudio/NaiWa-Wallpaper",
+   "owner": "NaiwaStudio",
    "owner_type": "Organization",
    "title": "奶蛙壁纸 · NaiWa Wallpaper",
    "blurb": "Windows / Linux 桌面客户端 + 浏览器新标签页扩展，内置 205 张壁纸，离线可用。",
@@ -97,14 +97,14 @@
    "created_at": "2026-09-06",
    "pushed_at": "2026-12-29",
    "updated_at": "2026-12-28",
-   "avatar": "friends/avatars/nailong-studio.webp",
-   "preview": "friends/previews/nailong-studio__naiwa-wallpaper.webp"
+   "avatar": "friends/avatars/naiwastudio.webp",
+   "preview": "friends/previews/naiwastudio__naiwa-wallpaper.webp"
   },
   {
-   "id": "nailong-studio/naiwa-verse",
-   "full_name": "Nailong-Studio/NaiWa-Verse",
-   "repo_url": "https://github.com/Nailong-Studio/NaiWa-Verse",
-   "owner": "Nailong-Studio",
+   "id": "naiwastudio/naiwa-verse",
+   "full_name": "NaiwaStudio/NaiWa-Verse",
+   "repo_url": "https://github.com/NaiwaStudio/NaiWa-Verse",
+   "owner": "NaiwaStudio",
    "owner_type": "Organization",
    "title": "奶蛙宇宙 · NAIWA VERSE",
    "blurb": "奶蛙前世今生、2253 件馆藏与 13 星座星图；这个站就是它的门厅。",
@@ -143,14 +143,14 @@
    "created_at": "2026-09-05",
    "pushed_at": "2026-12-29",
    "updated_at": "2026-12-29",
-   "avatar": "friends/avatars/nailong-studio.webp",
-   "preview": "friends/previews/nailong-studio__naiwa-verse.webp"
+   "avatar": "friends/avatars/naiwastudio.webp",
+   "preview": "friends/previews/naiwastudio__naiwa-verse.webp"
   },
   {
-   "id": "nailong-studio/naiwa-pixel-stickers",
-   "full_name": "Nailong-Studio/naiwa-pixel-stickers",
-   "repo_url": "https://github.com/Nailong-Studio/naiwa-pixel-stickers",
-   "owner": "Nailong-Studio",
+   "id": "naiwastudio/naiwa-pixel-stickers",
+   "full_name": "NaiwaStudio/naiwa-pixel-stickers",
+   "repo_url": "https://github.com/NaiwaStudio/naiwa-pixel-stickers",
+   "owner": "NaiwaStudio",
    "owner_type": "Organization",
    "title": "奶蛙像素贴纸 Skill",
    "blurb": "给奶家族做微信像素 GIF 的 Codex Skill：角色定稿、聊天动作示例和导出检查脚本。",
@@ -162,7 +162,7 @@
    ],
    "featured": false,
    "added": "2026-12-28",
-   "homepage": "https://github.com/Nailong-Studio/naiwa-pixel-stickers/blob/main/SKILL.md",
+   "homepage": "https://github.com/NaiwaStudio/naiwa-pixel-stickers/blob/main/SKILL.md",
    "repo_desc": "给奶家族制作微信像素 GIF 的 Codex Skill，收录角色定稿、聊天动作示例和导出检查脚本。",
    "stars": 0,
    "forks": 0,
@@ -182,8 +182,8 @@
    "created_at": "2026-11-13",
    "pushed_at": "2026-11-20",
    "updated_at": "2026-11-13",
-   "avatar": "friends/avatars/nailong-studio.webp",
-   "preview": "friends/previews/nailong-studio__naiwa-pixel-stickers.webp"
+   "avatar": "friends/avatars/naiwastudio.webp",
+   "preview": "friends/previews/naiwastudio__naiwa-pixel-stickers.webp"
   },
   {
    "id": "timerring/codex-pet-naiwa",
