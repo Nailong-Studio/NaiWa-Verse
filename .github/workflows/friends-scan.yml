@@ -17,8 +17,8 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Scan uncatalogued repositories
@@ -44,7 +44,7 @@ jobs:
             gh issue create --title "$TITLE" --body-file /tmp/friends-summary.md
           fi
       - name: Upload candidate artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: friends-candidates
           path: |
