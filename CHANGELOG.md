@@ -1,3 +1,15 @@
+## v1.18.0（2026-12-31）· 无障碍收口（skip link / aria-current / 统一焦点工具）+ Dependabot
+
+- **跳到主内容**：`site/partials/header.njk` 顶部新增键盘首个焦点 `.nv-skip`「跳到主内容」，指向紧随页头的 `#nv-main`（`tabindex="-1"`）；平时移出视口，聚焦时以金色胶囊按钮显示在左上角，回车后焦点落到正文起点；样式写入 `docs/nv.css`，8 页模板统一重建生效。
+- **当前导航语义**：所有页面的主导航当前项在 `.on` 之外加 `aria-current="page"`，读屏器可识别当前页面。
+- **焦点工具统一**：`docs/nv.js` 新增 `NV.focusableIn(container)` / `NV.trapTab(container, e)` / `NV.restoreFocus(el)`；`docs/nv-search.js` 的搜索面板 Tab 循环与关闭后焦点恢复改调这三个工具，删除重复实现。
+- **QA 断言**：`scripts/qa.mjs` 页面矩阵新增每页 skip link 与目标存在性检查；桌面端首页断言首个 Tab 聚焦并显示 skip link、回车后 hash 变为 `#nv-main` 且焦点落在正文目标。
+- **生态维护**：新增 `.github/dependabot.yml`（npm 与 GitHub Actions 每周一分组检查更新，最多 5 个 PR）。
+- **作品档案数据分片**：新增 `scripts/build-work-data.py`，从 `docs/assets.json` 生成 `docs/work-index.json`（编号 → 星座，42 KB / gzip 5.4 KB）、`docs/work-cats.json` 与 13 个星座分片 `docs/data/work-<id>.json`；`docs/nv.js` 新增 `NV.loadWork(no)`，`work.html` 按编号只取所属星座分片 + 分类表（`NW-1-003` 所在经典星座分片 152 KB / gzip 21 KB，原 `assets.json` 2.1 MB / gzip 248 KB；最大 `art` 分片 gzip 120 KB）。SW 外壳补 `work-index.json` / `work-cats.json`；`check_site.py` 必需文件、`content-check` / `qa` / `cloudflare-pages` 三个 workflow 加 `build-work-data.py --check`；`package.json` 加 `build:work-data` / `check:work-data`。
+- 缓存版本同步为 `nv-v1.18.0`，`VERSION` / `docs/assets.json` 升至 1.18.0。
+
+- **验证**：`npm run build:templates`、`npm run check:templates`、`python3 scripts/build-work-data.py --check`、`python3 scripts/check_site.py`、`npm run build:search`、`npm run qa`（含 skip link 断言与作品页分片加载）、`npm run qa:lighthouse` 全绿（作品页性能由 0.28–0.36 提升到 0.38–0.47）；本地截图确认 skip link 聚焦显示与首页布局无回归。
+
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
 ## v1.17.0（2026-12-31）· 长文阅读体验 + 模块化拆分 + 全站旧数据清理

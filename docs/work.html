@@ -22,13 +22,14 @@
 <div class="page">
 
 <header class="top">
+  <a class="nv-skip" href="#nv-main">跳到主内容</a>
   <a class="brand" href="index.html">
     <img decoding="async" class="brand-face" src="official/mf-logo.webp" alt="奶蛙">
     <span><b>奶蛙宇宙</b><i>NAIWA VERSE</i></span>
   </a>
   <nav class="nav" aria-label="主导航">
     <a href="index.html">首页</a>
-    <a class="on" href="atlas.html">星图</a>
+    <a class="on" aria-current="page" href="atlas.html">星图</a>
     <a href="history.html">前世今生</a>
     <a href="collect.html">全网搜集</a>
     <a href="links.html">外链</a>
@@ -41,6 +42,7 @@
     <button class="menu-btn" aria-label="打开菜单" aria-expanded="false">☰</button>
   </div>
 </header>
+<div id="nv-main" class="nv-skip-target" tabindex="-1"></div>
 
 <div class="crumb" id="crumb">星图</div>
 
@@ -96,7 +98,7 @@
     const url=NV.srcRepo(s);
     return url ? `<a class="srclink" href="${url}" target="_blank" rel="noopener">${esc(s)} ↗</a>` : esc(s);
   }
-  NV.load().then(m=>{
+  NV.loadWork(id).then(m=>{
     const it=NV.byNo(m,id);
     if(!it){ detail.classList.add('hidden'); document.getElementById('crumb').textContent='星图 / 未找到'; notfound.classList.remove('hidden'); document.title='未找到星体 · 奶蛙宇宙'; return; }
     const cat=NV.catOf(m,it.category);

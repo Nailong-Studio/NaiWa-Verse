@@ -71,7 +71,7 @@
     const url=NV.srcRepo(s);
     return url ? `<a class="srclink" href="${url}" target="_blank" rel="noopener">${esc(s)} ↗</a>` : esc(s);
   }
-  NV.load().then(m=>{
+  NV.loadWork(id).then(m=>{
     const it=NV.byNo(m,id);
     if(!it){ detail.classList.add('hidden'); document.getElementById('crumb').textContent='星图 / 未找到'; notfound.classList.remove('hidden'); document.title='未找到星体 · 奶蛙宇宙'; return; }
     const cat=NV.catOf(m,it.category);

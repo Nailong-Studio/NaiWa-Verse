@@ -45,5 +45,7 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Check docs pages match site templates
         run: npm run check:templates
+      - name: Check work data shards are up to date
+        run: python3 scripts/build-work-data.py --check
       - name: Run the content gate (manifest + links + versions)
         run: python3 scripts/check_site.py

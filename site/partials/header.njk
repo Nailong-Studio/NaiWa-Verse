@@ -1,25 +1,26 @@
 <header class="top">
+  <a class="nv-skip" href="#nv-main">跳到主内容</a>
   <a class="brand" href="index.html">
     <img decoding="async" class="brand-face" src="official/mf-logo.webp" alt="奶蛙">
     <span><b>奶蛙宇宙</b><i>NAIWA VERSE</i></span>
   </a>
   <nav class="nav" aria-label="主导航">
     {% if navFamily %}
-    <a{% if active == 'index' %} class="on"{% endif %} href="index.html">首页</a>
-    <a{% if active == 'atlas' %} class="on"{% endif %} href="atlas.html">星图</a>
-    <a{% if active == 'family' %} class="on"{% endif %} href="family.html">奶家人</a>
-    <a{% if active == 'friends' %} class="on"{% endif %} href="friends.html">朋友圈</a>
-    <a{% if active == 'history' %} class="on"{% endif %} href="history.html">前世今生</a>
-    <a{% if active == 'collect' %} class="on"{% endif %} href="collect.html">全网搜集</a>
-    <a{% if active == 'links' %} class="on"{% endif %} href="links.html">外链</a>
+    <a{% if active == 'index' %} class="on" aria-current="page"{% endif %} href="index.html">首页</a>
+    <a{% if active == 'atlas' %} class="on" aria-current="page"{% endif %} href="atlas.html">星图</a>
+    <a{% if active == 'family' %} class="on" aria-current="page"{% endif %} href="family.html">奶家人</a>
+    <a{% if active == 'friends' %} class="on" aria-current="page"{% endif %} href="friends.html">朋友圈</a>
+    <a{% if active == 'history' %} class="on" aria-current="page"{% endif %} href="history.html">前世今生</a>
+    <a{% if active == 'collect' %} class="on" aria-current="page"{% endif %} href="collect.html">全网搜集</a>
+    <a{% if active == 'links' %} class="on" aria-current="page"{% endif %} href="links.html">外链</a>
     {% else %}
-    <a{% if active == 'index' %} class="on"{% endif %} href="index.html">首页</a>
-    <a{% if active == 'atlas' %} class="on"{% endif %} href="atlas.html">星图</a>
-    <a{% if active == 'history' %} class="on"{% endif %} href="history.html">前世今生</a>
-    <a{% if active == 'collect' %} class="on"{% endif %} href="collect.html">全网搜集</a>
-    <a{% if active == 'links' %} class="on"{% endif %} href="links.html">外链</a>
-    <a{% if active == 'family' %} class="on"{% endif %} href="family.html">奶家人</a>
-    <a{% if active == 'friends' %} class="on"{% endif %} href="friends.html">朋友圈</a>
+    <a{% if active == 'index' %} class="on" aria-current="page"{% endif %} href="index.html">首页</a>
+    <a{% if active == 'atlas' %} class="on" aria-current="page"{% endif %} href="atlas.html">星图</a>
+    <a{% if active == 'history' %} class="on" aria-current="page"{% endif %} href="history.html">前世今生</a>
+    <a{% if active == 'collect' %} class="on" aria-current="page"{% endif %} href="collect.html">全网搜集</a>
+    <a{% if active == 'links' %} class="on" aria-current="page"{% endif %} href="links.html">外链</a>
+    <a{% if active == 'family' %} class="on" aria-current="page"{% endif %} href="family.html">奶家人</a>
+    <a{% if active == 'friends' %} class="on" aria-current="page"{% endif %} href="friends.html">朋友圈</a>
     {% endif %}
   </nav>
   <div class="top-right">
@@ -28,3 +29,4 @@
     <button class="menu-btn" aria-label="打开菜单" aria-expanded="false">☰</button>
   </div>
 </header>
+<div id="nv-main" class="nv-skip-target" tabindex="-1"></div>

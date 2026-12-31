@@ -120,6 +120,27 @@ async function runMatrix(browser, base) {
           document.documentElement.scrollWidth, document.body ? document.body.scrollWidth : 0
         ) - window.innerWidth);
         row.overflow = overflow;
+        const skip = await page.evaluate(() => {
+          const a = document.querySelector('.nv-skip');
+          const target = a ? document.querySelector(a.getAttribute('href')) : null;
+          return { present: !!a, target: !!target, text: a ? a.textContent.trim() : '' };
+        });
+        row.skip = skip;
+        if (pgInfo.key !== '404') check(skip.present && skip.target && skip.text.length > 0, `${vp.name}/${pgInfo.key} skip link present`, JSON.stringify(skip));
+        if (vp.name === 'desktop' && pgInfo.key === 'home') {
+          await page.keyboard.press('Tab');
+          const focused = await page.evaluate(() => {
+            const el = document.activeElement;
+            const r = el ? el.getBoundingClientRect() : null;
+            return { cls: el ? String(el.className) : '', tag: el ? el.tagName : '', visible: !!r && r.top >= 0 && r.bottom <= window.innerHeight && r.left >= 0 };
+          });
+          check(/nv-skip/.test(focused.cls) && focused.visible, 'desktop/home first Tab reveals skip link', JSON.stringify(focused));
+          await page.keyboard.press('Enter');
+          await page.waitForTimeout(120);
+          const jumped = await page.evaluate(() => ({ hash: location.hash, id: document.activeElement ? document.activeElement.id : '' }));
+          row.skipJump = jumped;
+          check(jumped.hash === '#nv-main' && jumped.id === 'nv-main', 'desktop/home skip link jumps to main target', JSON.stringify(jumped));
+        }
         await page.addScriptTag({ content: AXE_SRC });
         const axeRes = await page.evaluate(async () => {
           const r = await window.axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] } });

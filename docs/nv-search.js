@@ -73,14 +73,7 @@
       } else if(e.key==='Enter'){
         if(palItems[palActive]){ e.preventDefault(); palItems[palActive].click(); }
       } else if(e.key==='Escape'){ e.preventDefault(); NV.closePalette(); }
-      else if(e.key==='Tab'){
-        const f=[...el.querySelectorAll('input, a[href], button:not([disabled])')].filter(function(x){ return x.offsetParent!==null; });
-        if(!f.length) return;
-        const first=f[0], last=f[f.length-1];
-        if(!el.contains(document.activeElement)){ e.preventDefault(); first.focus(); }
-        else if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
-        else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
-      }
+      else if(e.key==='Tab'){ NV.trapTab(el, e); }
     });
     return el;
   }
@@ -222,7 +215,7 @@
   NV.closePalette=function(){
     const el=document.getElementById('nvPal'); if(!el) return;
     el.hidden=true; palOpen=false; document.documentElement.classList.remove('nv-pal-open');
-    if(palPrevFocus && document.contains(palPrevFocus) && palPrevFocus.focus){ try{ palPrevFocus.focus({preventScroll:true}); }catch(e){} }
+    NV.restoreFocus(palPrevFocus);
     palPrevFocus=null;
   };
 

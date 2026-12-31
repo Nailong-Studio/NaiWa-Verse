@@ -5,6 +5,8 @@
   "scripts": {
     "build:templates": "node scripts/build-templates.mjs",
     "build:search": "pagefind --site docs",
+    "build:work-data": "python3 scripts/build-work-data.py",
+    "check:work-data": "python3 scripts/build-work-data.py --check",
     "check:templates": "node scripts/build-templates.mjs --check",
     "qa": "node scripts/qa.mjs",
     "qa:lighthouse": "node scripts/lighthouse.mjs",

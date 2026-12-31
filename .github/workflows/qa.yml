@@ -45,6 +45,7 @@ jobs:
         run: |
           npm run build:templates
           npm run build:search
+          python3 scripts/build-work-data.py --check
           python3 scripts/check_site.py
 
       - name: Install Playwright Chromium

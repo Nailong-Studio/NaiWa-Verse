@@ -2,6 +2,26 @@
   const NV = window.NV = window.NV || {};
   const KIND = {image:'图片', gif:'动图', video:'视频', audio:'音频'};
   NV.KIND = KIND;
+  /* ---------- 统一键盘焦点工具：搜索面板 / 弹层共用 ---------- */
+  NV.focusableIn = function(container){
+    if(!container) return [];
+    return [...container.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+      .filter(function(el){ return el.offsetParent !== null && !el.hasAttribute('hidden'); });
+  };
+  NV.trapTab = function(container, e){
+    const f = NV.focusableIn(container);
+    if(!f.length) return false;
+    const first = f[0], last = f[f.length-1];
+    if(!container.contains(document.activeElement)){ e.preventDefault(); first.focus(); return true; }
+    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); return true; }
+    if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); return true; }
+    return false;
+  };
+  NV.restoreFocus = function(el){
+    if(el && document.contains(el) && typeof el.focus === 'function'){
+      try { el.focus({ preventScroll: true }); } catch(err){}
+    }
+  };
 
   /* ---------- 全站动效开关：默认开启，不再被系统「减少动态效果」一键停掉 ---------- */
   let savedMotion = null;
@@ -57,6 +77,19 @@
   NV.load = function(){
     if(NV._m) return Promise.resolve(NV._m);
     return fetch('assets.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('assets.json '+r.status); return r.json(); }).then(m=>{ NV._m=m; return m; });
+  };
+  /* 作品档案页专用：按编号只取所属星座分片 + 分类表，避免单页拉完整 2.1MB assets.json */
+  NV.loadWork = function(no){
+    if(NV._m) return Promise.resolve(NV._m);
+    if(!no) return Promise.resolve({ categories: [], items: [] });
+    return fetch('work-index.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('work-index.json '+r.status); return r.json(); }).then(idx=>{
+      const cat=(idx && idx.map) ? idx.map[no] : null;
+      if(!cat) return { categories: [], items: [] };
+      return Promise.all([
+        fetch('work-cats.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('work-cats.json '+r.status); return r.json(); }),
+        fetch('data/work-'+encodeURIComponent(cat)+'.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('work shard '+cat+' '+r.status); return r.json(); })
+      ]).then(a=>({ categories: a[0].categories || [], items: a[1].items || [] }));
+    });
   };
   NV.byNo = function(m,no){ return m.items.find(x=>x.no===no); };
   NV.catOf = function(m,id){ return m.categories.find(c=>c.id===id); };
