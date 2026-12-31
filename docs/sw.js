@@ -9,7 +9,7 @@
  *   - 版本常量变化时清掉旧缓存；skipWaiting + clients.claim 让新版本立即接管
  * 说明：仅在同源 GET 生效；不拦截外链与 POST；不缓存 /pagefind/ 索引（搜索在离线时静默退回本地筛选）。
  */
-const VERSION = 'nv-v1.16.0';
+const VERSION = 'nv-v1.16.1';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
 const MAX_RUNTIME = 240;

@@ -978,3 +978,12 @@ footer.footer{view-transition-name:nv-site-footer}
 .nv-pal-pf-item .nv-pal-ico{margin-top:1px}
 .nv-pal-pf-ex{white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.58;color:#a79e8e!important;font-size:11px!important;margin-top:3px!important}
 .nv-pal-pf-ex mark{background:rgba(255,216,61,.2);color:#ffe08a;border-radius:3px;padding:0 2px}
+
+
+/* ---------- v1.16.1 Service Worker 新版本提示 ---------- */
+.nv-update-toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:12px;padding:9px 10px 9px 16px;border:1px solid rgba(255,216,61,.45);border-radius:999px;background:#12101c;color:#efe7d4;font-size:12.5px;letter-spacing:.02em;box-shadow:0 12px 32px rgba(0,0,0,.55);max-width:calc(100vw - 28px);box-sizing:border-box}
+.nv-update-toast span{white-space:nowrap}
+.nv-update-toast button{flex:none;border:none;border-radius:999px;background:#ffd83d;color:#1a1408;font:inherit;font-weight:700;padding:6px 13px;cursor:pointer}
+.nv-update-toast button:hover{background:#ffe26a}
+.nv-update-toast button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:400px){.nv-update-toast{bottom:18px;font-size:12px;gap:9px;padding-left:13px}}

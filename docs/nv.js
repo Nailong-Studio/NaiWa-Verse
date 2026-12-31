@@ -497,9 +497,25 @@
     }
   });
   /* ---------- Service Worker：离线外壳（仅 https / localhost，失败静默） ---------- */
+  function nvShowUpdateToast(){
+    if(document.getElementById('nvUpdateToast')) return;
+    const d=document.createElement('div'); d.id='nvUpdateToast'; d.className='nv-update-toast'; d.setAttribute('role','status');
+    d.innerHTML='<span>奶蛙宇宙有新版本</span><button type="button">刷新查看</button>';
+    d.querySelector('button').addEventListener('click', function(){ location.reload(); });
+    document.body.appendChild(d);
+  }
   if('serviceWorker' in navigator && (location.protocol==='https:' || location.hostname==='localhost' || location.hostname==='127.0.0.1')){
     window.addEventListener('load', function(){
-      try { navigator.serviceWorker.register('sw.js').catch(function(){}); } catch(e){}
+      try {
+        // 只有页面此前已受 SW 接管时才提示更新；首次安装（controller 为空）不弹
+        const hadController=!!navigator.serviceWorker.controller;
+        let updatePrompted=false;
+        navigator.serviceWorker.addEventListener('controllerchange', function(){
+          if(!hadController || updatePrompted) return;
+          updatePrompted=true; nvShowUpdateToast();
+        });
+        navigator.serviceWorker.register('sw.js').catch(function(){});
+      } catch(e){}
     });
   }
 })();

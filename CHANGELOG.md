@@ -1,5 +1,11 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.16.1（2026-12-31）· Service Worker 更新提示 + 缓存版本 v1.16.1
+
+- **新版本提示（补齐 v1.16.0 的 SW 更新提示项）**：`docs/nv.js` 在页面原本已受 Service Worker 接管时监听 `controllerchange`——新版本 `sw.js` 安装并 `skipWaiting` + `clients.claim` 接管后，页面底部弹出「奶蛙宇宙有新版本 · 刷新查看」提示条（`role="status"`，`.nv-update-toast`）；首次访问（此前无 controller）不弹，点「刷新查看」调用 `location.reload()`。
+- 缓存版本常量同步为 `nv-v1.16.1`，旧 `nv-v1.16.0-*` 缓存随 `activate` 自动清理。
+- **验证**：`python3 scripts/check_site.py` PASS、`npm run check:templates` 同步；本地 Playwright 触发 `controllerchange` 截图确认提示条样式（首次访问不弹）；CI QA（27 组巡检 + 搜索 / 灯箱 / 离线）与 Lighthouse 通过。
+
 ## v1.16.0（2026-12-31）· 全文搜索 + 离线外壳 + 自动化 QA 门禁
 
 - **全站全文搜索（Pagefind 1.6.0）**：`pagefind` 加入 devDependencies，`npm run build:search` 在 `docs/pagefind/` 生成静态索引（9 页 / 4619 词 / 704 KB，不提交、已写进 `.gitignore`）；Cloudflare Pages 部署 workflow 在 `npm run build:templates` 后自动建索引。搜索面板在原有星体 / 奶家人 / 朋友圈 / 外链同步结果之后异步追加「页面全文」区（最多 4 条，摘录命中词高亮，索引未构建时静默退回本地结果，不报错）；支持「最近搜索」（localStorage 最多 5 条）和可点击空态热词 + 星图搜索兜底。
