@@ -14,7 +14,7 @@
     {g:'官', t:'奶蛙官网 ↗', s:'milkyfrog.com', u:'https://milkyfrog.com/', ext:true, k:'官网 官方 milkyfrog 奶蛙 原片'}
   ];
   const PAL_HOT = ['大笑','奶蛋','4K','圣诞','奶校徽','桌宠','手工'];
-  let palData = null, palPromise = null, palOpen = false, palQuery = '', palActive = 0, palItems = [], palPrevFocus = null;
+  let palData = null, palPromise = null, palOpen = false, palQuery = '', palActive = 0, palItems = [], palPrevFocus = null, palTrap = null;
   /* 最近搜索（localStorage，单条最长 40 字，最多 5 条） */
   function palRecent(){
     try { const a=JSON.parse(localStorage.getItem('nv_pal_recent')||'[]'); return Array.isArray(a)?a.filter(function(x){ return typeof x==='string'; }).slice(0,5):[]; } catch(e){ return []; }
@@ -60,6 +60,8 @@
     el=document.createElement('div'); el.id='nvPal'; el.className='nv-pal'; el.hidden=true;
     el.innerHTML='<div class="nv-pal-bg" data-pal-close></div><div class="nv-pal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="nv-pal-in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5 14 14"/></svg><input id="nvPalInput" type="search" inputmode="search" placeholder="搜星体、奶家人、朋友圈、外链与全站全文…" autocomplete="off" spellcheck="false" aria-label="全站搜索"><kbd>Esc</kbd></div><div class="nv-pal-res" id="nvPalRes" data-lenis-prevent></div><div class="nv-pal-foot"><span class="nv-pal-brand"><img src="official/mf-logo.webp" alt="">奶蛙宇宙 · 全站快速搜索</span><span>↑↓ 选择 · ↵ 打开 · Esc 关闭</span></div></div>';
     document.body.appendChild(el);
+    const box=el.querySelector('.nv-pal-box');
+    palTrap=NV.createTrap ? NV.createTrap(box,{initialFocus:'#nvPalInput', fallbackFocus:'#nvPalInput'}) : null;
     const input=el.querySelector('#nvPalInput');
     input.addEventListener('input', function(){ palQuery=input.value.trim(); palActive=0; palRender(); });
     el.addEventListener('click', function(e){ if(e.target.closest('[data-pal-close]')) NV.closePalette(); });
@@ -73,7 +75,6 @@
       } else if(e.key==='Enter'){
         if(palItems[palActive]){ e.preventDefault(); palItems[palActive].click(); }
       } else if(e.key==='Escape'){ e.preventDefault(); NV.closePalette(); }
-      else if(e.key==='Tab'){ NV.trapTab(el, e); }
     });
     return el;
   }
@@ -206,14 +207,16 @@
     const el=palDom();
     palPrevFocus=document.activeElement;
     palOpen=true; el.hidden=false; document.documentElement.classList.add('nv-pal-open');
+    if(palTrap){ try{ palTrap.activate(); }catch(e){} }
     palQuery=''; palActive=0;
     const inp=el.querySelector('#nvPalInput'); inp.value='';
     palRender();
-    setTimeout(function(){ try{ inp.focus(); }catch(e){} }, 30);
+    setTimeout(function(){ if(!el.contains(document.activeElement)){ try{ inp.focus(); }catch(e){} } }, 30);
     palLoadData().then(function(){ if(palOpen && palQuery) palRender(); });
   };
   NV.closePalette=function(){
     const el=document.getElementById('nvPal'); if(!el) return;
+    if(palTrap){ try{ palTrap.deactivate(); }catch(e){} }
     el.hidden=true; palOpen=false; document.documentElement.classList.remove('nv-pal-open');
     NV.restoreFocus(palPrevFocus);
     palPrevFocus=null;

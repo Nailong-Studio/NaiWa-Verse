@@ -1,0 +1,12 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "doctype-style": ["error", { "style": "lowercase" }],
+    "no-inline-style": "off",
+    "no-autoplay": "off",
+    "prefer-native-element": "off",
+    "long-title": "off",
+    "require-sri": "off",
+    "no-trailing-whitespace": "error"
+  }
+}

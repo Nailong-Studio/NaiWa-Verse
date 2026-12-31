@@ -319,7 +319,7 @@ html.fd-open,html.fd-open body{overflow:hidden}
   const enc=s=>NV.enc(s==null?'':String(s));
   let doc=null, items=[], cats=[], byId={}, catName={}, catOrder={};
   let state={cat:'all', q:'', sort:'featured'};
-  let fdPrev=null, fdOpen=false, copyTimer=null;
+  let fdPrev=null, fdOpen=false, copyTimer=null, fdTrap=null;
 
   function fmtDate(s){ return s ? String(s).replace(/-/g,'.') : '—'; }
   function fmtStar(n){ n=Number(n)||0; return n>=1000 ? (n/1000).toFixed(1).replace(/\.0$/,'')+'k' : String(n); }
@@ -474,11 +474,14 @@ html.fd-open,html.fd-open body{overflow:hidden}
     $('fdetail').hidden=false;
     document.documentElement.classList.add('fd-open');
     fdOpen=true;
+    if(!fdTrap && NV.createTrap) fdTrap=NV.createTrap($('fdBox'),{initialFocus:'#fdClose', fallbackFocus:'#fdClose'});
+    if(fdTrap){ try{ fdTrap.activate(); }catch(e){} }
     if(push!==false){ try{ history.replaceState(null,'','friends.html?id='+encodeURIComponent(it.id)); }catch(e){} }
-    setTimeout(()=>{ try{ $('fdClose').focus(); }catch(e){} }, 30);
+    setTimeout(()=>{ if(!$('fdBox').contains(document.activeElement)){ try{ $('fdClose').focus(); }catch(e){} } }, 30);
   }
   function closeDetail(updateUrl){
     if(!fdOpen) return;
+    if(fdTrap){ try{ fdTrap.deactivate(); }catch(e){} }
     $('fdetail').hidden=true; document.documentElement.classList.remove('fd-open'); fdOpen=false;
     if(updateUrl!==false){ try{ history.replaceState(null,'',location.pathname); }catch(e){} }
     if(fdPrev && document.contains(fdPrev) && fdPrev.focus){ try{ fdPrev.focus({preventScroll:true}); }catch(e){} }
@@ -492,13 +495,7 @@ html.fd-open,html.fd-open body{overflow:hidden}
     });
     $('fdetail').addEventListener('click',function(e){ if(e.target.closest('[data-fd-close]')) closeDetail(); });
     $('fdetail').addEventListener('keydown',function(e){
-      if(e.key==='Escape'){ e.preventDefault(); closeDetail(); return; }
-      if(e.key==='Tab'){
-        const f=[...$('fdBox').querySelectorAll('a[href]:not([hidden]),button:not([disabled])')].filter(x=>x.offsetParent!==null);
-        if(!f.length) return; const first=f[0], last=f[f.length-1];
-        if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
-        else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
-      }
+      if(e.key==='Escape'){ e.preventDefault(); closeDetail(); }
     });
     $('fdCopy').addEventListener('click',function(){
       const cur=currentFdItem;

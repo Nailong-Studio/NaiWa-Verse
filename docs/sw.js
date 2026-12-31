@@ -1,4 +1,4 @@
-/* ================= 奶蛙宇宙 · Service Worker（离线外壳 v1.18.1） =================
+/* ================= 奶蛙宇宙 · Service Worker（离线外壳 v1.18.2） =================
  * 目标：弱网/离线时首页、作品馆、星图、前世今生等核心页面仍可打开；已看过的图与字体可复用。
  * 策略：
  *   - 安装期预缓存：9 个页面 + 404 + 核心 CSS/JS/JSON + 图标（不预缓存字体和大图，避免首装过大）
@@ -9,7 +9,7 @@
  *   - 版本常量变化时清掉旧缓存；skipWaiting + clients.claim 让新版本立即接管
  * 说明：仅在同源 GET 生效；不拦截外链与 POST；不缓存 /pagefind/ 索引（搜索在离线时静默退回本地筛选）。
  */
-const VERSION = 'nv-v1.18.1';
+const VERSION = 'nv-v1.18.2';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
 const MAX_RUNTIME = 240;

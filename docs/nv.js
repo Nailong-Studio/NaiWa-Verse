@@ -2,20 +2,20 @@
   const NV = window.NV = window.NV || {};
   const KIND = {image:'图片', gif:'动图', video:'视频', audio:'音频'};
   NV.KIND = KIND;
-  /* ---------- 统一键盘焦点工具：搜索面板 / 弹层共用 ---------- */
-  NV.focusableIn = function(container){
-    if(!container) return [];
-    return [...container.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')]
-      .filter(function(el){ return el.offsetParent !== null && !el.hasAttribute('hidden'); });
-  };
-  NV.trapTab = function(container, e){
-    const f = NV.focusableIn(container);
-    if(!f.length) return false;
-    const first = f[0], last = f[f.length-1];
-    if(!container.contains(document.activeElement)){ e.preventDefault(); first.focus(); return true; }
-    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); return true; }
-    if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); return true; }
-    return false;
+  /* ---------- 焦点：focus-trap（MIT，vendor 打包）负责 Tab 循环，这里只做包装与焦点恢复 ---------- */
+  NV.createTrap = function(container, options){
+    const lib = window.NVFocusTrap;
+    if(!lib || typeof lib.createFocusTrap !== 'function' || !container) return null;
+    try {
+      return lib.createFocusTrap(container, Object.assign({
+        fallbackFocus: container,
+        escapeDeactivates: false,
+        clickOutsideDeactivates: false,
+        returnFocusOnDeactivate: false,
+        allowOutsideClick: true,
+        delayInitialFocus: false
+      }, options || {}));
+    } catch(err){ return null; }
   };
   NV.restoreFocus = function(el){
     if(el && document.contains(el) && typeof el.focus === 'function'){

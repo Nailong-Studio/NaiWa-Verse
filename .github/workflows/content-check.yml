@@ -45,6 +45,10 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Check docs pages match site templates
         run: npm run check:templates
+      - name: Check vendored browser libraries are in sync
+        run: npm run check:vendor
+      - name: Validate HTML semantics (html-validate)
+        run: npm run check:html
       - name: Check work data shards are up to date
         run: python3 scripts/build-work-data.py --check
       - name: Run the content gate (manifest + links + versions)

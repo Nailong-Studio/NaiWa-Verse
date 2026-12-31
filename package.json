@@ -10,10 +10,16 @@
     "check:templates": "node scripts/build-templates.mjs --check",
     "qa": "node scripts/qa.mjs",
     "qa:lighthouse": "node scripts/lighthouse.mjs",
-    "qa:all": "npm run qa && npm run qa:lighthouse"
+    "qa:all": "npm run qa && npm run qa:lighthouse",
+    "build:vendor": "node scripts/build-vendor.mjs",
+    "check:vendor": "node scripts/build-vendor.mjs --check",
+    "check:html": "html-validate docs/*.html"
   },
   "devDependencies": {
     "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "focus-trap": "^8.2.6",
+    "html-validate": "^11.29.0",
     "lighthouse": "^13.9.1",
     "nunjucks": "3.2.5",
     "pagefind": "^1.6.0",

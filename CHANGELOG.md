@@ -1,3 +1,9 @@
+## v1.18.2（2026-12-31）· 引入 focus-trap / esbuild / html-validate
+
+- **focus-trap v8.2.6（含 tabbable v6.5.3，MIT）替换手写 Tab 焦点循环**：新增 `scripts/build-vendor.mjs`，用 esbuild 0.28.2 把 npm 包打成 `docs/vendor/focus-trap/focus-trap.min.js`（IIFE 全局 `NVFocusTrap`）并随包保存两份 LICENSE；`NV.focusableIn` / `NV.trapTab` 删除，改为 `NV.createTrap()` 包装 `createFocusTrap()`（Esc 由页面自己处理、不点击外部关闭、不自动还原焦点）。搜索面板与奶蛙朋友圈名片弹层改用 focus-trap 处理 Tab / Shift+Tab 循环与外部焦点回收，原手写代码全部移除；`check_site.py` 要求 vendor 文件存在，`content-check.yml` 增加 `npm run check:vendor` 确保 vendor 与依赖版本同步。
+- **html-validate 11.29.0 接入内容门禁**：新增 `.htmlvalidate.json` 与 `npm run check:html`，用推荐规则检查全部 9 个构建页；修复 12 个缺 `type="button"` 的按钮、1 处模板行尾空格；按站点有意设计关闭 `no-inline-style` / `no-autoplay`（静音装饰循环视频）/ `prefer-native-element`（历史页可点击画框），并设置小写 doctype。
+- **依赖**：devDependencies 新增 `focus-trap`、`esbuild`、`html-validate`；`package-lock.json` 同步。缓存版本 / `VERSION` / `assets.json` 升至 v1.18.2。
+
 ## v1.18.1（2026-12-31）· 全量审计：无障碍标注、星图 URL 状态与 QA 服务器越界修复
 
 - 无障碍：首页 / 奶家人页 / 历史页中带 `aria-label` 的普通 `div` 补齐 `role="group"`（`#rail`、`#homeLaughCard`、`#laughCard`、`#gameRing`、`#hmDots`、`.tl-jumpbar`），循环视频补 `role="img"`；朋友详情弹层的两个动态 `<img>` 补透明占位 `src`、`#fdTitle` 与 `#hmTitle` 补默认文本，消除 html-validate 的 aria-label 误用、缺 src 与空标题问题。
