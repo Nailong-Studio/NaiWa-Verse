@@ -64,7 +64,8 @@ function startServer() {
       catch { res.writeHead(400); return res.end('bad url'); }
       if (pathname.endsWith('/')) pathname += 'index.html';
       const fp = path.normalize(path.join(DOCS, pathname));
-      if (!fp.startsWith(DOCS)) { res.writeHead(403); return res.end('forbidden'); }
+      const rel = path.relative(DOCS, fp);
+      if (!rel || rel.startsWith('..') || path.isAbsolute(rel)) { res.writeHead(403); return res.end('forbidden'); }
       fs.readFile(fp, (err, buf) => {
         if (err) {
           let body = 'not found';

@@ -1,3 +1,10 @@
+## v1.18.1（2026-12-31）· 全量审计：无障碍标注、星图 URL 状态与 QA 服务器越界修复
+
+- 无障碍：首页 / 奶家人页 / 历史页中带 `aria-label` 的普通 `div` 补齐 `role="group"`（`#rail`、`#homeLaughCard`、`#laughCard`、`#gameRing`、`#hmDots`、`.tl-jumpbar`），循环视频补 `role="img"`；朋友详情弹层的两个动态 `<img>` 补透明占位 `src`、`#fdTitle` 与 `#hmTitle` 补默认文本，消除 html-validate 的 aria-label 误用、缺 src 与空标题问题。
+- 星图（`atlas.html`）：修复从星图切到「方格」视图且没有搜索词 / 类型筛选时 URL 不记录 `view=grid`，刷新后错误退回星图视图的问题。
+- QA 本地静态服务器：路径越界检查由 `fp.startsWith(DOCS)` 前缀比较改为 `path.relative()` 判定（`docs` 的兄弟目录前缀可绕过旧检查）；仅影响本地 `npm run qa` 测试服务器。
+- 版本同步：`VERSION` / `docs/assets.json` / `docs/sw.js` 缓存版本升至 v1.18.1；模板重新生成保持同步。
+
 ## v1.18.0（2026-12-31）· 无障碍收口（skip link / aria-current / 统一焦点工具）+ Dependabot
 
 - **跳到主内容**：`site/partials/header.njk` 顶部新增键盘首个焦点 `.nv-skip`「跳到主内容」，指向紧随页头的 `#nv-main`（`tabindex="-1"`）；平时移出视口，聚焦时以金色胶囊按钮显示在左上角，回车后焦点落到正文起点；样式写入 `docs/nv.css`，8 页模板统一重建生效。

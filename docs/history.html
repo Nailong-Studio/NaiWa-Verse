@@ -189,9 +189,9 @@ html.nv-focus-read .tcard.note-on > .chain.note-open{position:static;width:auto;
     <div class="hm-open">点击看大图 ↗</div>
   </div>
   <div class="hm-date" id="hmDate"></div>
-  <h3 class="hm-title" id="hmTitle"></h3>
+  <h3 class="hm-title" id="hmTitle">历史里程碑</h3>
   <p class="hm-cap" id="hmCap"></p>
-  <div class="hm-dots" id="hmDots" aria-label="跳到里程碑"></div>
+  <div class="hm-dots" id="hmDots" role="group" aria-label="跳到里程碑"></div>
 </aside>
 <div class="timeline">
   <div class="spine"><i class="tl-progress" id="tlProgress"></i></div>
@@ -495,7 +495,7 @@ html.nv-focus-read .tcard.note-on > .chain.note-open{position:static;width:auto;
   }
   // 章节条挂到 hist-layout 上方，而不是 grid 内部
   const jumpHost=document.querySelector('.hist-layout') || timeline;
-  const bar=document.createElement('div'); bar.className='tl-jumpbar'; bar.setAttribute('aria-label','时间线章节导航');
+  const bar=document.createElement('div'); bar.className='tl-jumpbar'; bar.setAttribute('role','group');bar.setAttribute('aria-label','时间线章节导航');
   bar.innerHTML='<span class="label">章节</span><div class="tl-jump" id="tlJump"></div>';
   jumpHost.parentNode.insertBefore(bar, jumpHost);
   const box=bar.querySelector('#tlJump'); const links=[];
