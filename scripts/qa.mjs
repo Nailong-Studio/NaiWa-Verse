@@ -9,7 +9,8 @@
  *      - 注入 axe-core 跑 WCAG 2.0/2.1 A+AA，serious / critical 必须为 0
  *      - 关键页面留存视口截图到 qa-artifacts/screens/
  *   2. 交互回归：全站搜索（Pagefind 全文 + 最近搜索 + 空态）、作品馆灯箱（开→→→Esc）
- *   3. 离线外壳：Service Worker 安装、接管、离线打开作品馆与前世今生
+ *   3. 长文阅读：前世今生边注浮层、专注阅读、阅读进度、J/K 里程碑导航
+ *   4. 离线外壳：Service Worker 安装、接管、离线打开作品馆与前世今生
  * 依赖：playwright、axe-core（npm ci 后先跑 npm run build:search 生成 docs/pagefind/）
  * 用法：npm run qa        （可用 CHROME_PATH 指定浏览器，CI 用 Playwright 自带 Chromium）
  */
@@ -91,7 +92,7 @@ function check(ok, label, detail) {
 function line(ok, msg) { console.log(`${ok ? '  ✓' : '  ✗'} ${msg}`); }
 
 async function runMatrix(browser, base) {
-  console.log('\n[1/4] 页面矩阵（9 页 × 3 视口）· 控制台 / 溢出 / axe WCAG A+AA');
+  console.log('\n[1/5] 页面矩阵（9 页 × 3 视口）· 控制台 / 溢出 / axe WCAG A+AA');
   for (const vp of VIEWPORTS) {
     const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, deviceScaleFactor: 1 });
     for (const pgInfo of PAGES) {
@@ -158,7 +159,7 @@ async function runMatrix(browser, base) {
 }
 
 async function runPalette(browser, base) {
-  console.log('\n[2/4] 全站搜索：Pagefind 全文 / 最近搜索 / 空态');
+  console.log('\n[2/5] 全站搜索：Pagefind 全文 / 最近搜索 / 空态');
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 820 } });
   const page = await ctx.newPage();
   const errors = [];
@@ -206,7 +207,7 @@ async function runPalette(browser, base) {
 }
 
 async function runLightbox(browser, base) {
-  console.log('\n[3/4] 作品馆灯箱：打开 → 方向键翻图 → Esc 关闭');
+  console.log('\n[3/5] 作品馆灯箱：打开 → 方向键翻图 → Esc 关闭');
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 820 } });
   const page = await ctx.newPage();
   const errors = [];
@@ -246,7 +247,7 @@ async function runLightbox(browser, base) {
 }
 
 async function runServiceWorker(browser, base) {
-  console.log('\n[4/4] Service Worker：安装 → 接管 → 离线打开页面');
+  console.log('\n[5/5] Service Worker：安装 → 接管 → 离线打开页面');
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 820 } });
   const page = await ctx.newPage();
   const out = { registered: false, controlled: false, cacheNames: [], offlineWork: false, offlineHistory: false };
@@ -293,6 +294,79 @@ async function runServiceWorker(browser, base) {
   await ctx.close();
 }
 
+async function runHistoryReading(browser, base) {
+  console.log('\n[4/5] 前世今生：边注浮层 / 专注阅读 / 阅读进度 / J-K 导航');
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  const out = { notes: 0, noteOpen: false, noteEsc: false, focusOn: false, focusNote: false, jump: false, progress: false, focusOffKey: false };
+  try {
+    await page.goto(base + '/history.html', { waitUntil: 'load' });
+    await page.waitForSelector('#histFocusBtn', { timeout: 5000 });
+    await page.waitForTimeout(500);
+    out.notes = await page.locator('.note-btn').count();
+    await page.locator('.note-btn').first().click();
+    out.noteOpen = await page.evaluate(() => {
+      const c = document.querySelector('.tcard.note-on .chain.note-open');
+      if (!c) return false;
+      const r = c.getBoundingClientRect();
+      return r.width > 100 && r.height > 20 && getComputedStyle(c).display !== 'none' && c.getBoundingClientRect().position !== 'static';
+    });
+    await page.screenshot({ path: path.join(OUT, 'screens', 'history-note.png') });
+    await page.keyboard.press('Escape');
+    out.noteEsc = (await page.locator('.tcard.note-on .chain.note-open').count()) === 0;
+    await page.locator('#histFocusBtn').click();
+    await page.waitForTimeout(250);
+    out.focusOn = await page.evaluate(() =>
+      document.documentElement.classList.contains('nv-focus-read') &&
+      getComputedStyle(document.querySelector('.hist-media')).display === 'none' &&
+      getComputedStyle(document.querySelector('.prelude')).display === 'none' &&
+      document.getElementById('histFocusBtn').getAttribute('aria-pressed') === 'true'
+    );
+    await page.screenshot({ path: path.join(OUT, 'screens', 'history-focus.png') });
+    await page.locator('.note-btn').first().click();
+    out.focusNote = await page.evaluate(() => {
+      const c = document.querySelector('.tcard.note-on .chain.note-open');
+      return !!c && getComputedStyle(c).position === 'static';
+    });
+    await page.keyboard.press('Escape');
+    const y0 = await page.evaluate(() => window.scrollY);
+    await page.keyboard.press('j');
+    await page.waitForTimeout(1000);
+    const y1 = await page.evaluate(() => window.scrollY);
+    out.jump = y1 > y0 + 100;
+    const pct = await page.locator('#histProgressTxt').innerText();
+    out.progress = /已读 \d+%/.test(pct) && parseInt((pct.match(/\d+/) || ['0'])[0], 10) > 0;
+    out.progressText = pct;
+    await page.keyboard.press('f');
+    await page.waitForTimeout(200);
+    out.focusOffKey = await page.evaluate(() => !document.documentElement.classList.contains('nv-focus-read'));
+  } catch (e) {
+    out.error = String(e && e.message || e);
+  }
+  line(out.notes >= 3, `边注按钮数量（${out.notes}）`);
+  line(out.noteOpen, `点击边注展开浮层（${out.noteOpen}）`);
+  line(out.noteEsc, `Esc 关闭边注（${out.noteEsc}）`);
+  line(out.focusOn, `专注阅读：隐藏左图与序章（${out.focusOn}）`);
+  line(out.focusNote, `专注模式下边注改为随文展开（${out.focusNote}）`);
+  line(out.jump, `J 跳到下一里程碑（${out.jump}）`);
+  line(out.progress, `阅读进度更新（${out.progressText || '-'}）`);
+  line(out.focusOffKey, `F 退出专注（${out.focusOffKey}）`);
+  line(errors.length === 0, `页面无 JS 异常（${errors.length}）`);
+  check(out.notes >= 3, 'history note buttons', out.error || '');
+  check(out.noteOpen, 'history note opens', out.error || '');
+  check(out.noteEsc, 'history note closes on Esc', out.error || '');
+  check(out.focusOn, 'history focus mode', out.error || '');
+  check(out.focusNote, 'history focus mode note inline', out.error || '');
+  check(out.jump, 'history keyboard J jump', out.error || '');
+  check(out.progress, 'history reading progress', out.error || '');
+  check(out.focusOffKey, 'history F exits focus', out.error || '');
+  check(errors.length === 0, 'history reading pageerror', errors.join('; '));
+  results.functional.history = out;
+  await ctx.close();
+}
+
 (async () => {
   fs.mkdirSync(SCREENS, { recursive: true });
   if (!fs.existsSync(path.join(DOCS, 'pagefind', 'pagefind.js'))) {
@@ -307,6 +381,7 @@ async function runServiceWorker(browser, base) {
     await runMatrix(browser, base);
     await runPalette(browser, base);
     await runLightbox(browser, base);
+    await runHistoryReading(browser, base);
     await runServiceWorker(browser, base);
   } finally {
     await browser.close();
@@ -316,7 +391,7 @@ async function runServiceWorker(browser, base) {
   fs.writeFileSync(path.join(OUT, 'report.json'), JSON.stringify(results, null, 2));
   console.log('\n==============================================');
   if (failures.length === 0) {
-    console.log(`✓ QA 全部通过（${results.matrix.length} 组页面巡检 + 搜索/灯箱/离线）`);
+    console.log(`✓ QA 全部通过（${results.matrix.length} 组页面巡检 + 搜索/灯箱/历史阅读/离线）`);
     process.exit(0);
   } else {
     console.log(`✗ QA 失败 ${failures.length} 项：`);

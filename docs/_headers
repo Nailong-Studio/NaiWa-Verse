@@ -17,6 +17,9 @@
 /nv.js
   Cache-Control: public, max-age=0, must-revalidate
 
+/nv-search.js
+  Cache-Control: public, max-age=0, must-revalidate
+
 /nv.css
   Cache-Control: public, max-age=0, must-revalidate
 

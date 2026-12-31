@@ -37,7 +37,7 @@ UA = "naiwa-circle-collector"
 API = "https://api.github.com"
 
 CATEGORIES = [
-    {"id": "official", "name": "本家", "en": "NAILONG STUDIO", "desc": "奶蛙宇宙、奶蛙壁纸与 Nailong Studio 的自家仓库。"},
+    {"id": "official", "name": "本家", "en": "NAIWA STUDIO", "desc": "奶蛙宇宙、奶蛙壁纸与 NaiwaStudio 的自家仓库。"},
     {"id": "pets", "name": "桌宠与桌面搭子", "en": "DESKTOP PALS", "desc": "蹲在桌面上的奶蛙、奶龙：桌宠、状态宠物、文件助手、清理器与 AI 工作挂件。"},
     {"id": "games", "name": "游戏与互动", "en": "PLAYGROUND", "desc": "网页小游戏、同人游戏、视觉小说、圣诞树与 3D 互动玩具。"},
     {"id": "stickers", "name": "表情包与聊天搭子", "en": "STICKERS & BOTS", "desc": "奶蛙 / 奶龙表情包图库，AstrBot、NoneBot、QQ 机器人与聊天插件。"},

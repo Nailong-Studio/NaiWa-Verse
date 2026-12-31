@@ -25,11 +25,11 @@ Eight pages ship in `docs/`:
 | Home · Gate | `docs/index.html` | Official Milky Frog laugh loop in the hero, 17-avatar family marquee, search, constellation index, timeline preview, recent intake |
 | Star Atlas | `docs/atlas.html` | Interactive 16-constellation sky map, orbital showcase, index cards, grid view and full search |
 | Celestial Record | `docs/work.html?id=NW-1-037` | Large image / video / audio, number, character attribution, source, licence, provenance card, same-constellation picks |
-| Naiwa Family | `docs/family.html` | 36 core family members and 38 relations (54 extra bio species live in atlas zone NW-16): draggable force-directed star graph, character dossiers with gallery images, an autoplaying official Milky Frog laugh loop (switchable), a recreation of the official site backdrop, original BGM, a 76-game cover + 6-screenshot asset wall, and a drag-spinnable 3D game-cover ring |
+| Naiwa Family | `docs/family.html` | 36 core family members and 38 relations (54 extra bio species live in atlas zone NW-13): draggable force-directed star graph, character dossiers with gallery images, an autoplaying official Milky Frog laugh loop (switchable), a recreation of the official site backdrop, original BGM, a 76-game cover + 6-screenshot asset wall, and a drag-spinnable 3D game-cover ring |
 | Origin & Afterlife | `docs/history.html` | Eleven milestones from the 2024-10-02 Xingye AI misread to the 2026-12 family atlas, with evidence grades and references |
 | Open Collection | `docs/collect.html` | Source ledger: every external source, author, licence and count, plus external stars |
 | External Link Ledger | `docs/links.html` | 63 off-site links: Bilibili films, fan animation, clay/craft UP creators, Douyin / Xiaohongshu shares, GIF & meme archives — links only |
-| Naiwa Circle | `docs/friends.html` | 215 Naiwa / Nailong GitHub friends across 8 circles: local avatars + GitHub preview cards, circle filters, search, sort, random visit, `?id=owner/repo` deep-linked profile modal; metadata only, with self-submit / removal issue forms and a weekly candidates workflow |
+| Naiwa Circle | `docs/friends.html` | 230 Naiwa / Nailong GitHub friends across 8 circles: local avatars + GitHub preview cards, circle filters, search, sort, random visit, `?id=owner/repo` deep-linked profile modal; metadata only, with self-submit / removal issue forms and a weekly candidates workflow |
 
 Fully static, zero build step, zero external CDN dependencies; self-hosted woff2 font subsets. Site-wide 3D perspective starfield, pointer-driven 3D card tilt and scroll reveals; the homepage hero loops the official Milky Frog laugh video, highlights “奶蛙” in frog yellow, every page header and favicon/PWA icon uses the official Milky Frog face, and the homepage adds a 12-game cover wall, and every page has a ⌘K/Ctrl+K quick-search palette (stars, family, circle, links, pages) plus a mobile search button; a visible “✦ 动效” switch (bottom-right) controls motion instead of silently following OS reduced-motion.
 
@@ -44,7 +44,7 @@ Numbering: `NW-<category index>-<3-digit index>` — *Classic Masters* is catego
 
 ## Naiwa Circle (奶蛙朋友圈)
 
-- **Data**: `docs/friends.json` — 215 curated friends in 8 circles with stars, language, licence, last push, owner, local avatar and GitHub OG preview paths.
+- **Data**: `docs/friends.json` — 230 curated friends in 8 circles with stars, language, licence, last push, owner, local avatar and GitHub OG preview paths.
 - **Images**: `docs/friends/avatars/` (128px WebP) and `docs/friends/previews/` (640×320 WebP).
 - **Script**: `python3 scripts/collect_friends.py --refresh --images` refreshes metadata/images for accepted repos; `--scan` only discovers candidates (JSON + Markdown); `--check` validates the file; `--prune-images` removes unused images.
 - **Weekly discovery**: `.github/workflows/friends-scan.yml` scans 20 queries every Monday and opens/updates a candidates GitHub Issue. Nothing goes live without manual curation — add the repo to `friends.json`, then run `--refresh --images`.

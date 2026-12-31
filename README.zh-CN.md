@@ -25,11 +25,11 @@
 | 首页 · 星门 | `docs/index.html` | 奶蛙官网狂笑原片首屏循环、奶氏家族 17 张官方头像跑马灯（点头像深链到角色）、奶蛙游戏 12 款预览、搜索、十六星座索引、编年前瞻、最新入库 |
 | 星图 | `docs/atlas.html` | 十六星座全星图（可点击）、星座轨道陈列、档案条目、方格视图、热门检索、随机看一颗与全站检索 |
 | 星体档案 | `docs/work.html?id=NW-1-037` | 大图 / 视频 / 音频、编号、角色归属、来源、授权、登记卡与同星座推荐；复制档案链接、←/→ 切换同星座星体 |
-| 奶家人 | `docs/family.html` | 36 位核心奶家人、38 条关系（另 54 种奶科生物收在星图 NW-16）：可拖拽物理星图（关系光粒流动）、角色档案与馆藏图；奶蛙官网狂笑原片自动循环/选片、官网背景复刻、原创星海 BGM、76 款游戏封面 + 3D 封面环绕转盘 + 6 张实拍 |
+| 奶家人 | `docs/family.html` | 36 位核心奶家人、38 条关系（另 54 种奶科生物收在星图 NW-13）：可拖拽物理星图（关系光粒流动）、角色档案与馆藏图；奶蛙官网狂笑原片自动循环/选片、官网背景复刻、原创星海 BGM、76 款游戏封面 + 3D 封面环绕转盘 + 6 张实拍 |
 | 前世今生 | `docs/history.html` | 2024.10.02 星野 AI 误读 → 2026.12 奶家人图谱上线的十一个里程碑，每个节点标注证据强度与出处 |
 | 全网搜集 | `docs/collect.html` | 来源账本：每一条外部来源、作者、许可与件数，以及可分批展开的外部星体一览 |
 | 外链总账 | `docs/links.html` | 63 条站外链接：B 站原创动画、手书、橡皮泥/黏土手工 UP 主、抖音/小红书分享与 GIF 图库入口，支持关键词 + 平台联合检索 |
-| 奶蛙朋友圈 | `docs/friends.html` | 215 位奶蛙 / 奶龙 GitHub 朋友、8 个圈子：本地头像 + GitHub 预览卡、圈子筛选、搜索、排序、随机串门、`?id=owner/repo` 深链名片弹窗；只收名片与链接，不搬代码；含自荐 / 认领 / 下架 Issue 表单与每周自动候选 |
+| 奶蛙朋友圈 | `docs/friends.html` | 230 位奶蛙 / 奶龙 GitHub 朋友、8 个圈子：本地头像 + GitHub 预览卡、圈子筛选、搜索、排序、随机串门、`?id=owner/repo` 深链名片弹窗；只收名片与链接，不搬代码；含自荐 / 认领 / 下架 Issue 表单与每周自动候选 |
 
 全站纯静态输出、无运行时框架、无外部 CDN 依赖（页面由 `site/pages/` 经 Nunjucks 模板生成到 `docs/`，见「本地校验」）；字体为自托管 woff2 子集。任意页面可用 **⌘K / Ctrl+K** 唤起全站快速搜索面板（星体 / 奶家人 / 朋友圈 / 外链 / 页面），手机顶栏也有搜索按钮；前世今生带粘性章节跳转条。全站带透视 3D 星海、卡片 3D 指针倾斜与滚动入场；2026-12-28 起首页首屏直接循环奶蛙官网狂笑原片、标题奶蛙黄高亮、全站导航与 favicon/PWA 图标换奶蛙官方头像 Logo；首页另有 12 款奶蛙游戏墙、⌘K/Ctrl+K 搜索快捷键；右下角「✦ 动效」开关由站内显式控制（默认开，不再被系统「减少动态效果」一键停掉）。主站以 Cloudflare Pages 为准。
 
@@ -45,7 +45,7 @@
 
 ## 奶蛙朋友圈
 
-- **数据**：`docs/friends.json`（215 位朋友 · 8 个圈子 · 唯一人工审核名单，含星标、语言、许可、最近推送、作者、本地头像与 GitHub 预览卡路径）
+- **数据**：`docs/friends.json`（230 位朋友 · 8 个圈子 · 唯一人工审核名单，含星标、语言、许可、最近推送、作者、本地头像与 GitHub 预览卡路径）
 - **图片**：`docs/friends/avatars/`（作者头像，128px WebP）与 `docs/friends/previews/`（GitHub 自动生成的仓库预览卡，640×320 WebP）
 - **脚本**：`python3 scripts/collect_friends.py --refresh --images`（刷新已收录仓库元数据与图片）；`--scan`（只读扫描候选，输出 JSON + Markdown 摘要）；`--check`（结构校验）；`--prune-images`（清理未引用图片）
 - **每周发现**：`.github/workflows/friends-scan.yml` 每周一自动扫描 20 组关键词并把候选开成 / 更新到 GitHub Issue；**不会自动上线**，人工审核后写入 `friends.json` 并刷新
@@ -60,11 +60,11 @@
 ├── site/pages-meta.json  ← 每个页面的 active 导航、页脚说明与间距
 ├── docs/                 ← 构建后的静态站（模板渲染结果 + 全部素材，直接发布）
 │   ├── index.html  atlas.html  family.html  work.html  history.html  collect.html  links.html  friends.html  404.html
-│   ├── family.json  links.json  friends.json  ← 奶家人关系（37 节点 / 39 边）、外链总账、朋友圈 215 位朋友
+│   ├── family.json  links.json  friends.json  ← 奶家人关系（36 节点 / 38 边）、外链总账、朋友圈 230 位朋友
 │   ├── official/                      ← 官网狂笑原片 / Poster / Logo / 官网实拍 / 原创 BGM / 76 款游戏封面与实拍
-│   ├── family/avatars/                ← 37 张角色头像（含 17 张官方家族头像）
+│   ├── family/avatars/                ← 36 张角色头像（含 17 张官方家族头像）
 │   ├── friends/avatars/ friends/previews/  ← 朋友圈作者头像（128px）与 GitHub 预览卡（640×320）
-│   ├── nv.css  nv.js  stars.js  ← 样式、全站脚本、活星野（星尘指针物理）
+│   ├── nv.css  nv.js  nv-search.js  stars.js  ← 样式、全站脚本、搜索与离线模块、活星野（星尘指针物理）
 │   ├── assets.json       ← 2257 件总清单（唯一事实源）
 │   ├── preview/ thumbs/  ← 网页预览图与缩略图
 │   ├── classic/ art/ emotes/ poses/ poses-wall/ pet/ hd/ 4k/ mobile/

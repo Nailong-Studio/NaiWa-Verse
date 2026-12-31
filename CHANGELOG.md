@@ -1,5 +1,17 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.17.0（2026-12-31）· 长文阅读体验 + 模块化拆分 + 全站旧数据清理
+
+- **前世今生长文阅读（对照 gwern.net 的边注 / 阅读模式与 the-monospace-web 的专注阅读）**：
+  - 边注浮层：每个有 `.chain` 考据说明的里程碑，在正文末尾生成「边注」按钮（`aria-expanded` / `aria-controls`），无 JS 时说明仍平铺；点击在宽屏以浮层展开、点击外部或 `Esc` 关闭，≤1000px 自动改为文内展开，专注模式下同样随文展开。
+  - 专注阅读：章节条右侧新增「专注阅读」开关（快捷键 `F`，偏好存 `nv_hist_focus`）——隐藏顶栏 / 页脚 / 背景星尘 / 预序章 / 四视角 / 资料区与时间线左侧影像，正文改为 840px 单栏、字号 15px、行高 2.15，保留章节条与退出按钮；进入 / 退出时刷新 ScrollTrigger 防错位。
+  - 阅读进度与里程碑导航：章节条显示「已读 N%」（按时间线滚动比例计算，`requestAnimationFrame` 节流）；`J` / `K` 跳到下一 / 上一里程碑，输入框、搜索面板与灯箱打开时不抢键。
+- **JS 模块化**：`docs/nv.js`（520 行）拆为 `nv.js`（250 行：动效开关 / Lenis / 滚动入场 / 视差 / 倾斜 / 全站浮层 / 阅读进度）与 `nv-search.js`（278 行：⌘K 搜索面板 + Pagefind + Service Worker 注册与更新提示）；8 页模板在 `nv.js` 后加载 `nv-search.js`，Service Worker 预缓存清单、`check_site.py` 必需文件与 `_headers` 防缓存规则同步；缓存版本 `nv-v1.17.0`。
+- **旧数据 / 旧命名清理**：全站替换残留旧组织名（Issue 模板、`collect_friends.py`、`friends.json`、首页文案）；搜索面板纠错「星图 2081 颗 → 2253 颗」「奶家人 37 位 → 36 位」；首页家族统计 37 / 39 → 36 / 38（与 `family.json` 一致）、朋友圈静态文案 215 位 / 202 位作者 → 230 位 / 217 位；README 中英同步修正 NW-16 → NW-13、215 → 230、37 节点 / 39 边 → 36 / 38、37 张头像 → 36 张。
+- **OpenSeadragon 瓦片评估结论（暂不引入）**：盘点馆藏分辨率——2253 件中 ≥3840px 仅 4 件（4K 星座仅 NW-6-001 3840×3616、NW-6-002 3840×3822），2560–3839px 34 件、1920–2559px 96 件、<1920px 2119 件；当前 GLightbox 放大 + 原图直链（详情页「打开原图」）已满足浏览，引入瓦片会为 4 件图多带一套运行时并增加全部 2253 件的构建复杂度，待 ≥4K 藏品占比明显提升后再评估。
+- **验证**：`npm run build:templates` → `python3 scripts/check_site.py`、`npm run check:templates`、`npm run build:search`、`npm run qa`（含历史页专注 / 边注 / J-K 新断言）通过；本地无头截图查看历史页常规、边注展开、专注阅读与移动端。
+
+
 ## v1.16.1（2026-12-31）· Service Worker 更新提示 + 缓存版本 v1.16.1
 
 - **新版本提示（补齐 v1.16.0 的 SW 更新提示项）**：`docs/nv.js` 在页面原本已受 Service Worker 接管时监听 `controllerchange`——新版本 `sw.js` 安装并 `skipWaiting` + `clients.claim` 接管后，页面底部弹出「奶蛙宇宙有新版本 · 刷新查看」提示条（`role="status"`，`.nv-update-toast`）；首次访问（此前无 controller）不弹，点「刷新查看」调用 `location.reload()`。
