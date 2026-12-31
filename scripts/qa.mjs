@@ -289,8 +289,8 @@ async function runServiceWorker(browser, base) {
     await page.goto(base + '/work.html?id=NW-1-003', { waitUntil: 'domcontentloaded', timeout: 15000 });
     await page.waitForTimeout(900);
     const workTitle = await page.title();
-    const workLen = await page.evaluate(() => document.body.innerText.trim().length);
-    out.offlineWork = /星体档案/.test(workTitle) && workLen > 300;
+    const workText = await page.evaluate(() => document.body.innerText);
+    out.offlineWork = /星体档案/.test(workTitle) && /苏格拉底之死/.test(workText) && /取走原图/.test(workText);
     out.offlineWorkTitle = workTitle;
     await page.goto(base + '/history.html', { waitUntil: 'domcontentloaded', timeout: 15000 });
     await page.waitForTimeout(700);

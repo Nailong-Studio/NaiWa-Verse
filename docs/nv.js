@@ -89,7 +89,7 @@
         fetch('work-cats.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('work-cats.json '+r.status); return r.json(); }),
         fetch('data/work-'+encodeURIComponent(cat)+'.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('work shard '+cat+' '+r.status); return r.json(); })
       ]).then(a=>({ categories: a[0].categories || [], items: a[1].items || [] }));
-    });
+    }).catch(function(){ return NV.load(); }); // 离线且分片未缓存时退回外壳预缓存的 assets.json
   };
   NV.byNo = function(m,no){ return m.items.find(x=>x.no===no); };
   NV.catOf = function(m,id){ return m.categories.find(c=>c.id===id); };
