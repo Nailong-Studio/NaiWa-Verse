@@ -53,14 +53,18 @@ Numbering: `NW-<category index>-<3-digit index>` — *Classic Masters* is catego
 ## Verify locally
 
 ```bash
-npm ci                        # installs Nunjucks (build-time only)
+npm ci                        # installs build + QA/search dev tooling (Nunjucks, Pagefind, Playwright, axe-core, Lighthouse)
 npm run build:templates       # renders site/pages/*.html + shared partials into docs/*.html
+npm run build:search          # builds the Pagefind full-text index into docs/pagefind/ (gitignored)
 npm run check:templates       # verifies docs/*.html are in sync with templates
 python3 scripts/check_site.py      # manifest, links, asset files, versions, circle
+npx playwright install chromium    # first time only, for local QA
+npm run qa                    # 9 pages × 3 viewports: console/overflow/axe WCAG A+AA + palette + lightbox + SW offline
+npm run qa:lighthouse         # mobile Lighthouse on home / work detail / atlas (CHROME_PATH optional)
 python3 -m http.server 8765 --directory docs
 ```
 
-CI runs the same script on every push/PR; pushes to `main` under `docs/**` deploy to Cloudflare Pages (`naiwa-verse`) and GitHub Pages.
+CI: `content-check` runs the site gate; `qa.yml` runs Playwright + axe + Lighthouse on docs/site/scripts/package changes and uploads `qa-artifacts/`; `links.yml` checks external links weekly with lychee (report artifact + issue on failure). Pushes to `main` under `docs/**` build the search index and deploy to Cloudflare Pages (`naiwa-verse`).
 
 ## Sister repository
 

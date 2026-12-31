@@ -85,13 +85,17 @@
 # 改过 site/pages 或 site/partials 后先重新生成 docs/*.html
 npm ci
 npm run build:templates      # 或 npm run check:templates 校验 docs 是否与模板同步
+npm run build:search         # 生成 Pagefind 全文索引到 docs/pagefind/（不提交）
 python3 scripts/check_site.py
-# → 清单 2257 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
+# → 清单 2253 件、NW 编号连续、全部文件存在、站内链接无死链、无外部 CDN
+npx playwright install chromium   # 首次本地 QA 前装一次浏览器
+npm run qa                   # 9 页 × 3 视口：console / 横向溢出 / axe WCAG A+AA + 搜索 / 灯箱 / SW 离线
+npm run qa:lighthouse        # 首页 / 作品档案 / 星图移动端 Lighthouse（可选 CHROME_PATH）
 # 本地预览
 python3 -m http.server 8765 --directory docs
 ```
 
-CI 在每次 push / PR 时运行同一脚本；`main` 分支的 `docs/**` 变更会自动部署到 Cloudflare Pages（`naiwa-verse` 项目）与 GitHub Pages。
+CI：`content-check` 每次 push / PR 跑内容门禁；`qa.yml` 在 docs / site / scripts / package 变更时跑 Playwright + axe + Lighthouse 并上传 `qa-artifacts/`；`links.yml` 每周用 lychee 巡检外链（报告 artifact，失败自动开 issue）；`main` 分支的 `docs/**` 变更会先建全文索引再部署到 Cloudflare Pages（`naiwa-verse` 项目）。
 
 ## 姐妹仓库
 

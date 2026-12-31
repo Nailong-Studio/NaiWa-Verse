@@ -39,6 +39,9 @@ jobs:
           npm ci --no-audit --no-fund
           npm run build:templates
 
+      - name: Build full-text search index
+        run: npm run build:search
+
       - name: Content gate
         run: python3 scripts/check_site.py
 

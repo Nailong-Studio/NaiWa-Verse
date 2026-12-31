@@ -56,7 +56,7 @@
   <div class="skymap-wrap">
     <div class="map-tag">FIG. 01 · <b>全星图</b> / 13 CONSTELLATIONS</div>
     <div class="map-corner">RA 00h — 24h<br><b>2253 颗星体 · 2026.12 编目</b></div>
-    <div id="skymap3d" class="skymap3d" aria-label="3D 全星图：拖拽旋转、滚轮缩放、点击星区进入"></div>
+    <div id="skymap3d" class="skymap3d" role="img" aria-label="3D 全星图：拖拽旋转、滚轮缩放、点击星区进入"></div>
     <div class="sky3d-labels" id="sky3dLabels"></div>
     <div class="sky3d-ui" id="sky3dUi">
       <button type="button" data-sky3d="in" aria-label="放大">＋</button>
@@ -205,7 +205,7 @@
       let h=S.bh, w=h*ratio;
       if(w>S.bw){ w=S.bw; h=w/ratio; }
       const label = k===Math.floor(picks.length/2) && it.title==='星月夜' ? ' · 主星' : '';
-      return `<a class="orb ${S.cls}" href="${NV.workUrl(it)}" aria-label="${esc(it.title)}">
+      return `<a class="orb ${S.cls}" href="${NV.workUrl(it)}">
         <div class="dot"></div>
         <div class="frame" style="height:${Math.round(h)}px"><img decoding="async" src="${NV.thumbOf(it)}" style="height:${Math.round(h)}px" alt="${esc(it.title)}"></div>
         <div class="cap"><div class="no">${it.no}${label}</div><div class="tt">${esc(it.title)}</div><div class="mt">${NV.sizeText(it)} · ${esc(NV.licenseShort(it.license))}</div></div></a>`;

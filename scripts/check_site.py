@@ -74,7 +74,7 @@ def check_structure(rep: Report) -> None:
             "docs/index.html", "docs/atlas.html", "docs/work.html",
             "docs/history.html", "docs/collect.html", "docs/links.html", "docs/friends.html",
             "docs/family.html", "docs/404.html",
-            "docs/assets.json", "docs/friends.json", "docs/nv.css", "docs/nv.js", "docs/stars.js",
+            "docs/assets.json", "docs/friends.json", "docs/nv.css", "docs/nv.js", "docs/stars.js", "docs/sw.js",
             "scripts/collect_friends.py",
             "docs/_headers", "docs/robots.txt", "docs/sitemap.xml",
             "docs/fonts/nv-serif-400.woff2", "docs/fonts/nv-serif-600.woff2",

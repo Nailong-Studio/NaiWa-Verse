@@ -1,0 +1,18 @@
+# 奶蛙宇宙 · 外链巡检配置（lychee）
+# 由 .github/workflows/links.yml 每周定时 + 手动触发；只查 docs 页面与人工维护的 links.json 外链总账。
+cache = true
+max_concurrency = 8
+timeout = 20
+max_retries = 2
+retry_wait_time = 3
+no_progress = true
+# 429 表示被限流而非失效，算可达；206 为分段响应
+accept = [200, 206, 429]
+
+# 以下站点有反爬/登录墙，curl 实测 B 站返回 412、抖音短链可能跳验证码：
+# 不纳入自动巡检（人工抽查），避免每周误报。
+exclude = [
+  "^https?://(www\\.|search\\.)?bilibili\\.com/",
+  "^https?://v\\.douyin\\.com/",
+  "^https?://www\\.w3\\.org/2000/svg$",
+]

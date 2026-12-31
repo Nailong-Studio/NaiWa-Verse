@@ -9,3 +9,8 @@ site/*.log
 *.vsix
 .vscode/
 node_modules/
+
+# 构建期生成：Pagefind 全文索引（npm run build:search）
+docs/pagefind/
+# QA 截图与报告（npm run qa / qa:lighthouse）
+qa-artifacts/

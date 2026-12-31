@@ -301,7 +301,7 @@
     <div class="side">奶蛋、奶鼠、奶狗、奶鸡、奶猫、奶鱼、十二生肖与奶科生物——38 条关系用弹簧与斥力实时计算，可拖拽、可点击；首屏和奶家人页循环的是奶蛙官网狂笑原片，还能换片、开原创星海 BGM、看 76 款奶蛙游戏。点下面任意头像，直接去图谱里找到那位奶家人。<br><a class="more" style="display:inline-block;margin-top:12px" href="family.html">打开奶家人图谱 <span>→</span></a></div>
   </div>
   <div class="fam-teaser">
-    <a class="fam-teaser-visual" href="family.html" aria-label="奶氏家族与奶蛙游戏">
+    <a class="fam-teaser-visual" href="family.html">
       <img decoding="async" src="family/avatars/naiwa.webp" alt="奶蛙" loading="lazy">
       <img decoding="async" src="family/avatars/naidan.webp" alt="奶蛋" loading="lazy">
       <img decoding="async" src="family/avatars/naishu.webp" alt="奶鼠" loading="lazy">
@@ -357,7 +357,7 @@
     </div>
     <div class="side">GitHub 上和奶蛙、奶龙、奶家人相关的开放仓库：桌宠、小游戏、表情包机器人、光标壁纸、3D 模型、识别数据与创作工具。每个仓库是一张朋友名片，点开去原作者家里串门。<br><a class="more" style="display:inline-block;margin-top:12px" href="friends.html">打开奶蛙朋友圈 <span>→</span></a></div>
   </div>
-  <a class="circle-card" href="friends.html" aria-label="打开奶蛙朋友圈">
+  <a class="circle-card" href="friends.html">
     <div class="cc-avs" id="ccAvs" aria-hidden="true"></div>
     <div class="cc-tx">
       <div class="cc-k" id="ccCount">NAIWA CIRCLE · 215 位朋友 · 8 个圈子</div>
@@ -378,7 +378,7 @@
     </div>
     <div class="side">姊妹产品：<b>奶蛙壁纸</b>。一个 Chrome / Edge 新标签页插件，一个 Windows / Linux 桌面客户端，各自内置同一套 205 张奶蛙壁纸，离线可用、不联网、不统计。<br><a class="more" style="display:inline-block;margin-top:12px" href="https://naiwawallpaper.pages.dev/" target="_blank" rel="noopener">打开奶蛙壁纸网站 <span>→</span></a></div>
   </div>
-  <a class="sister-card" href="https://naiwawallpaper.pages.dev/" target="_blank" rel="noopener" aria-label="打开奶蛙壁纸网站">
+  <a class="sister-card" href="https://naiwawallpaper.pages.dev/" target="_blank" rel="noopener">
     <div class="ss-img"><img decoding="async" src="official/wallpaper-peek.webp" alt="奶蛙壁纸浏览器插件在新标签页运行的实拍截图" loading="lazy"></div>
     <div class="ss-copy">
       <div class="ss-k">NAIWA WALLPAPER · 浏览器插件 + 桌面客户端</div>
@@ -459,7 +459,8 @@ fetch('family.json').then(r=>r.json()).then(f=>{
     const track=document.getElementById('fsTrack'); if(!track) return;
     const by=Object.fromEntries(f.nodes.map(n=>[n.id,n]));
     const half=O.filter(id=>by[id]).map(id=>`<a class="fs-item" href="family.html?char=${id}#graph" aria-label="${NV.esc(by[id].name)}"><img decoding="async" src="${NV.enc(by[id].avatar)}" alt="${NV.esc(by[id].name)}" loading="lazy"><b>${NV.esc(by[id].name)}</b></a>`).join('');
-    track.innerHTML=`<div class="fs-half">${half}</div><div class="fs-half" aria-hidden="true">${half}</div>`;
+    const halfGhost=half.replace(/class="fs-item"/g,'class="fs-item" tabindex="-1"');
+    track.innerHTML=`<div class="fs-half">${half}</div><div class="fs-half" aria-hidden="true">${halfGhost}</div>`;
   }).catch(()=>{});
 })();
 /* 首页官网狂笑原片：自动循环 + 被拦截时显示播放入口 */

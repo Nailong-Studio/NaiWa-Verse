@@ -4,9 +4,17 @@
   "type": "module",
   "scripts": {
     "build:templates": "node scripts/build-templates.mjs",
-    "check:templates": "node scripts/build-templates.mjs --check"
+    "build:search": "pagefind --site docs",
+    "check:templates": "node scripts/build-templates.mjs --check",
+    "qa": "node scripts/qa.mjs",
+    "qa:lighthouse": "node scripts/lighthouse.mjs",
+    "qa:all": "npm run qa && npm run qa:lighthouse"
   },
   "devDependencies": {
-    "nunjucks": "3.2.4"
+    "axe-core": "^4.14.1",
+    "lighthouse": "^13.9.1",
+    "nunjucks": "3.2.4",
+    "pagefind": "^1.6.0",
+    "playwright": "^1.66.1"
   }
 }

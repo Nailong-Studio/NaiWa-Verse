@@ -1,5 +1,17 @@
 # 变更日志 · 奶蛙宇宙 · NAIWA VERSE
 
+## v1.16.0（2026-12-31）· 全文搜索 + 离线外壳 + 自动化 QA 门禁
+
+- **全站全文搜索（Pagefind 1.6.0）**：`pagefind` 加入 devDependencies，`npm run build:search` 在 `docs/pagefind/` 生成静态索引（9 页 / 4619 词 / 704 KB，不提交、已写进 `.gitignore`）；Cloudflare Pages 部署 workflow 在 `npm run build:templates` 后自动建索引。搜索面板在原有星体 / 奶家人 / 朋友圈 / 外链同步结果之后异步追加「页面全文」区（最多 4 条，摘录命中词高亮，索引未构建时静默退回本地结果，不报错）；支持「最近搜索」（localStorage 最多 5 条）和可点击空态热词 + 星图搜索兜底。
+- **Service Worker 离线外壳（对照 immich PWA / sw-messaging 思路手写）**：新增 `docs/sw.js`（`nv-v1.16.0`），安装期预缓存 9 页 + 404 + 核心 CSS / JS / JSON / 图标（字体与大图留给运行时，避免首装过大）；导航 network-first 失败回退同路径缓存（忽略查询串）→ `404.html`；`*.json` network-first；CSS / JS / 字体 stale-while-revalidate；图片 / 音视频运行时缓存上限 240 条；版本常量变更自动清旧缓存，`skipWaiting` + `clients.claim` 立即接管；`nv.js` 只在 https / localhost 注册且失败静默；`_headers` 给 `sw.js` / `nv.js` / `nv.css` / `/pagefind/*` 加 `max-age=0, must-revalidate`。
+- **自动化 QA 门禁（Playwright 1.66 + axe-core 4.14 + Lighthouse 13.9）**：
+  - `scripts/qa.mjs`：9 页 × 360 / 768 / 1440 三档视口巡检 console error / pageerror / 同源请求失败、横向溢出、axe WCAG 2.0/2.1 A+AA（serious / critical 必须为 0）；交互回归覆盖搜索面板（Pagefind 全文 → 跳转 → 最近搜索 → 空态）、作品馆灯箱（打开 → 方向键翻图 → Esc）、Service Worker 注册接管与离线打开作品馆 / 前世今生；输出 `qa-artifacts/report.json` 与关键页截图。
+  - `scripts/lighthouse.mjs`：移动端跑首页 / 作品档案 / 星图，阈值 a11y / 最佳实践 / SEO ≥ 0.90，性能首页与星图 ≥ 0.60、作品页 ≥ 0.35 基线（作品页需先取 2.2 MB `assets.json` 再取原图，慢网模拟下 LCP 偏慢，实测 0.46–0.60，后续可拆数据 / 子集化字体）。本地实测：首页 0.78 / 0.96 / 1 / 1，作品页 0.60 / 1 / 1 / 1，星图 0.98 / 0.97 / 1 / 1。
+  - `.github/workflows/qa.yml`：push / PR（docs / site / scripts / package / workflow 变更）与手动触发，`npm ci` → 渲染模板 → 建索引 → `check_site.py` → Playwright QA → Lighthouse，上传 `qa-artifacts`。
+- **外链巡检**：新增 `.lychee.toml` + `.github/workflows/links.yml`（每周一 03:23 UTC + 手动 + 链接数据 / 模板变更），lychee 扫描 `docs/**/*.html` 与 `docs/links.json`；`accept` 含 429 / 206，排除反爬实测返回 412 的 B 站与可能跳验证码的抖音短链及 w3 SVG 命名空间；报告上传 artifact，`fail: false` 并在有失败时自动开 issue（`links` / `automated` 标签）。
+- **无障碍修复（首轮 axe 扫出的 serious 全清）**：删掉与可见文本不符的 `aria-label`（首页家族拼图 / 朋友圈卡片 / 奶蛙壁纸卡片、奶家人 BGM 按钮、朋友圈 231 张名片链接、星图轨道 6 张卡、全站动效按钮改 `title`）；历史页大图按钮改为内容命名并把光晕 / 叠图 / 编号做 `aria-hidden="true"`；`#skymap3d` 补 `role="img"`；首页头像跑马灯克隆轨道链接加 `tabindex="-1"` 移出 Tab 序；`scripts/check_site.py` 必需文件加入 `docs/sw.js`。
+- **验证**：`python3 scripts/check_site.py` PASS；`npm run check:templates` 通过；`npm run build:search` 生成索引；`npm run qa` 27 组巡检 + 搜索 / 灯箱 / 离线全绿；`npm run qa:lighthouse` 达标；已人工查看首页 / 作品 / 星图 / 历史 / 搜索面板截图。
+
 ## v1.15.0（2026-12-30）· 星体查看器 + 响应式大图 + 星图 3D 轻量档
 
 - **星体档案灯箱（对照 MultimediaViewer 的预加载与元数据面板）**：`work.html` 点击主图 / 动图（或聚焦后 Enter/Space）打开 GLightbox，复用 v1.13.0 已自托管的 GLightbox 3.3.1，不新增外部依赖；灯箱内 `←` / `→` 在本星座全部图片 / 动图间翻图，`Esc` 关闭并回到原页面；灯箱打开时页面级方向键自动让路，不误跳详情页。

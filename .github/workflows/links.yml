@@ -1,0 +1,50 @@
+name: Link Check
+
+on:
+  schedule:
+    # 每周一 03:23 UTC（北京时间 11:23）巡检一次
+    - cron: '23 3 * * 1'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'docs/links.json'
+      - 'docs/**/*.html'
+      - '.lychee.toml'
+      - '.github/workflows/links.yml'
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: links-weekly
+  cancel-in-progress: false
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check external links (lychee)
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config .lychee.toml './docs/**/*.html' './docs/links.json'
+          fail: false
+
+      - name: Upload link report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lychee-report
+          path: lychee/out.md
+          if-no-files-found: ignore
+
+      - name: Open issue when broken links found
+        if: env.lychee_exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: '外链巡检：发现失效链接'
+          content-filepath: lychee/out.md
+          labels: links, automated

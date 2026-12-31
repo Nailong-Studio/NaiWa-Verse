@@ -11,6 +11,18 @@
 /assets.json
   Cache-Control: public, max-age=0, must-revalidate
 
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/nv.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/nv.css
+  Cache-Control: public, max-age=0, must-revalidate
+
+/pagefind/*
+  Cache-Control: public, max-age=0, must-revalidate
+
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 

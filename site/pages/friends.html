@@ -382,7 +382,7 @@ html.fd-open,html.fd-open body{overflow:hidden}
     if(it.fork) flags.push('<span class="fc-flag fork">派生</span>');
     const color=langColor(it.language);
     return `<article class="fcard${it.category==='official'?' is-official':''}">
-      <a class="fc-hit" href="friends.html?id=${enc(it.id)}" data-open="${esc(it.id)}" aria-label="查看名片：${esc(it.title)}">
+      <a class="fc-hit" href="friends.html?id=${enc(it.id)}" data-open="${esc(it.id)}">
         <div class="fc-shot">
           <img src="${enc(it.preview)}" alt="${esc(it.title)} 的 GitHub 预览卡" loading="${i<6?'eager':'lazy'}" decoding="async">
           <span class="fc-cat">${esc(c)}</span>
