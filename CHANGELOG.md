@@ -1,3 +1,10 @@
+## v1.18.3（2027-01-01）· 品牌化 README 与多语言门面
+
+- **全新三语 README**：`README.md`（English）、`README.zh-CN.md`（简体中文）、`README.ja.md`（日本語）重写为重点优先的项目门面：品牌横幅、首页动态 GIF、三张核心截图、8 个页面速览、三步本地运行与四仓联动 CTA；修正旧版中文 README 残留的 2257 件 / 16 星座口径为 **2253 件 / 13 星座**，英文 README 的 16-constellation 笔误同步修正。
+- **新增 `readme/` 媒体**：`banner.webp`、`demo.gif`（首页狂笑循环 + 星海，2.6 MB）、`home.webp` / `atlas.webp` / `family.webp` 与 `logo.png`，全部随仓库自托管。
+- **文档口径同步**：`CONTRIBUTING.md` 改为 2253 件 / 13 星座；`docs/AUDIT.md` 顶部注明为 v1.11 审计快照、当前口径以 `docs/assets.json` 为准。
+- **版本同步**：`VERSION` / `docs/assets.json` / `docs/sw.js` 缓存版本升至 v1.18.3，作品数据分片重新生成；无运行时行为改动。
+
 ## v1.18.2（2026-12-31）· 引入 focus-trap / esbuild / html-validate
 
 - **focus-trap v8.2.6（含 tabbable v6.5.3，MIT）替换手写 Tab 焦点循环**：新增 `scripts/build-vendor.mjs`，用 esbuild 0.28.2 把 npm 包打成 `docs/vendor/focus-trap/focus-trap.min.js`（IIFE 全局 `NVFocusTrap`）并随包保存两份 LICENSE；`NV.focusableIn` / `NV.trapTab` 删除，改为 `NV.createTrap()` 包装 `createFocusTrap()`（Esc 由页面自己处理、不点击外部关闭、不自动还原焦点）。搜索面板与奶蛙朋友圈名片弹层改用 focus-trap 处理 Tab / Shift+Tab 循环与外部焦点回收，原手写代码全部移除；`check_site.py` 要求 vendor 文件存在，`content-check.yml` 增加 `npm run check:vendor` 确保 vendor 与依赖版本同步。

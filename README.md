@@ -1,76 +1,81 @@
-# NaiWa Verse · 奶蛙宇宙
+<p align="center">
+  <img src="readme/banner.webp" alt="NaiWa Verse — 奶蛙宇宙" width="100%">
+</p>
 
-**A fan-run archive that started with one AI misread: 2253 assets, 13 constellations, an origin chronicle and a provenance ledger.**
+<p align="center">
+  <a href="https://naiwa-verse.pages.dev/"><img src="https://img.shields.io/badge/LIVE-naiwa--verse.pages.dev-f6c544?style=for-the-badge&logo=cloudflare&logoColor=111111" alt="Live site"></a>
+  <a href="https://github.com/NaiwaStudio/NaiWa-Verse/releases/tag/v1.18.3"><img src="https://img.shields.io/badge/version-v1.18.3-2f6b5b?style=for-the-badge" alt="Version v1.18.3"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3b82f6?style=for-the-badge" alt="MIT License"></a>
+  <a href="https://github.com/NaiwaStudio/NaiWa-Verse/stargazers"><img src="https://img.shields.io/github/stars/NaiwaStudio/NaiWa-Verse?style=for-the-badge&logo=github&color=f6c544" alt="GitHub stars"></a>
+</p>
 
-[![Live](https://img.shields.io/badge/live-naiwa--verse.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://naiwa-verse.pages.dev/)
-[![Stars](https://img.shields.io/github/stars/NaiwaStudio/NaiWa-Verse?style=for-the-badge&label=Star&color=FFD700&logo=github)](https://github.com/NaiwaStudio/NaiWa-Verse/stargazers)
-[![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
+<p align="center">
+  <b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
+</p>
 
-**English** · [简体中文](README.zh-CN.md)
+<p align="center">
+  <img src="readme/demo.gif" alt="NaiWa Verse home page: the laughing Milky Frog loop, 3D starfield and live archive counters" width="88%">
+</p>
 
----
+## A tiny frog. A whole universe.
 
-## What this is
+**NaiWa Verse** is a fan-run open archive of **Naiwa (奶蛙)** and the Naiwa family — the fan re-creation of Nailong. It started with one AI misread and grew into a living star atlas: **2,253 catalogued assets across 13 constellations**, an origin chronicle, a provenance ledger, and a circle of 230 GitHub friends.
 
-A small archive indexed as a star atlas. The universe is the navigation system, not wallpaper:
+- **13 constellations, 2,253 stars** — every asset is numbered `NW-<category>-<index>` with its own source card, licence and narrative.
+- **8 interactive pages** — Star Gate, Star Atlas, Celestial Record, Naiwa Family, Origin & Afterlife, Open Collection, External Link Ledger and Naiwa Circle.
+- **See it move** — the laughing Frog loop in the hero, a draggable 36-member family graph, a 3D game-cover ring, 76 game covers, ⌘K/Ctrl+K quick search and offline PWA support.
+- **Built to last** — zero runtime framework, zero external CDN, self-hosted fonts; Nunjucks templates, Pagefind search, focus-trap, html-validate, Playwright + axe + Lighthouse QA.
 
-- **Constellations** = 13 asset categories
-- **Stars** = every catalogued asset, numbered `NW-<category>-<index>` (e.g. `NW-1-037`)
-- **Orbits** = the origin & afterlife timeline
+<p align="center">
+  <a href="https://naiwa-verse.pages.dev/"><b>🚀 Open the live archive →</b></a><br>
+  <sub>No install, no login. Press <kbd>⌘K</kbd> / <kbd>Ctrl K</kbd> anywhere to search.</sub>
+</p>
 
-Eight pages ship in `docs/`:
-
-| Page | File | What it holds |
+| Star Gate | Star Atlas | Naiwa Family |
 | --- | --- | --- |
-| Home · Gate | `docs/index.html` | Official Milky Frog laugh loop in the hero, 17-avatar family marquee, search, constellation index, timeline preview, recent intake |
-| Star Atlas | `docs/atlas.html` | Interactive 16-constellation sky map, orbital showcase, index cards, grid view and full search |
-| Celestial Record | `docs/work.html?id=NW-1-037` | Large image / video / audio, number, character attribution, source, licence, provenance card, same-constellation picks |
-| Naiwa Family | `docs/family.html` | 36 core family members and 38 relations (54 extra bio species live in atlas zone NW-13): draggable force-directed star graph, character dossiers with gallery images, an autoplaying official Milky Frog laugh loop (switchable), a recreation of the official site backdrop, original BGM, a 76-game cover + 6-screenshot asset wall, and a drag-spinnable 3D game-cover ring |
-| Origin & Afterlife | `docs/history.html` | Eleven milestones from the 2024-10-02 Xingye AI misread to the 2026-12 family atlas, with evidence grades and references |
-| Open Collection | `docs/collect.html` | Source ledger: every external source, author, licence and count, plus external stars |
-| External Link Ledger | `docs/links.html` | 63 off-site links: Bilibili films, fan animation, clay/craft UP creators, Douyin / Xiaohongshu shares, GIF & meme archives — links only |
-| Naiwa Circle | `docs/friends.html` | 230 Naiwa / Nailong GitHub friends across 8 circles: local avatars + GitHub preview cards, circle filters, search, sort, random visit, `?id=owner/repo` deep-linked profile modal; metadata only, with self-submit / removal issue forms and a weekly candidates workflow |
+| ![Home page with the Milky Frog laugh loop](readme/home.webp) | ![13-constellation interactive star atlas](readme/atlas.webp) | ![Draggable Naiwa family graph and gallery](readme/family.webp) |
 
-Fully static, zero build step, zero external CDN dependencies; self-hosted woff2 font subsets. Site-wide 3D perspective starfield, pointer-driven 3D card tilt and scroll reveals; the homepage hero loops the official Milky Frog laugh video, highlights “奶蛙” in frog yellow, every page header and favicon/PWA icon uses the official Milky Frog face, and the homepage adds a 12-game cover wall, and every page has a ⌘K/Ctrl+K quick-search palette (stars, family, circle, links, pages) plus a mobile search button; a visible “✦ 动效” switch (bottom-right) controls motion instead of silently following OS reduced-motion.
+## What is inside
 
-## Single source of truth
+| Page | What you can do |
+| --- | --- |
+| **Star Gate** | Walk in through the laughing Frog loop, search everything, browse the 13 constellations and the timeline. |
+| **Star Atlas** | Click stars in the sky map, switch to grid view, search by number, author or story, or visit a random star. |
+| **Celestial Record** | Open any asset in large: image / video / audio, character, source, licence and provenance card. |
+| **Naiwa Family** | Drag the force-directed family graph, open 36 dossiers and 38 relations, play the official loop + original BGM, spin the 3D cover ring. |
+| **Origin & Afterlife** | Eleven milestones from the 2024-10-02 AI misread to today, each with an evidence grade and source. |
+| **Open Collection** | Read the source ledger: every external source, author, licence and count. |
+| **External Link Ledger** | 63 off-site links to Bilibili films, fan animation, clay creators, Douyin / Xiaohongshu finds and GIF archives. |
+| **Naiwa Circle** | 230 Naiwa / Nailong GitHub friends across 8 circles — avatars, preview cards, search, random visit and deep-link profiles. |
 
-- **`docs/assets.json`** — 2253 items across 13 categories: `no`, title, narrative, character, characterGroup, form, file, thumbnail, preview, source, licence and sidecar card.
-- **Originals** live in `docs/<category>/` with a same-named `.txt` provenance card.
-- **Thumbnails** in `docs/thumbs/` (≤480px), **previews** in `docs/preview/` (≤1600px WebP).
-- See `docs/SOURCES.md`, `docs/DUPLICATES.md`, `docs/AUDIT.md`, `docs/VOICE.md`.
-
-Numbering: `NW-<category index>-<3-digit index>` — *Classic Masters* is category 1, so `NW-1-037` is *Girl with a Pearl Earring*.
-
-## Naiwa Circle (奶蛙朋友圈)
-
-- **Data**: `docs/friends.json` — 230 curated friends in 8 circles with stars, language, licence, last push, owner, local avatar and GitHub OG preview paths.
-- **Images**: `docs/friends/avatars/` (128px WebP) and `docs/friends/previews/` (640×320 WebP).
-- **Script**: `python3 scripts/collect_friends.py --refresh --images` refreshes metadata/images for accepted repos; `--scan` only discovers candidates (JSON + Markdown); `--check` validates the file; `--prune-images` removes unused images.
-- **Weekly discovery**: `.github/workflows/friends-scan.yml` scans 20 queries every Monday and opens/updates a candidates GitHub Issue. Nothing goes live without manual curation — add the repo to `friends.json`, then run `--refresh --images`.
-- **Rules**: index cards and links only, never mirror code; only public repos clearly related to Naiwa / Nailong / the frog family; archived and fork repos are labelled.
-
-## Verify locally
+## Try / run locally
 
 ```bash
-npm ci                        # installs build + QA/search dev tooling (Nunjucks, Pagefind, Playwright, axe-core, Lighthouse)
-npm run build:templates       # renders site/pages/*.html + shared partials into docs/*.html
-npm run build:search          # builds the Pagefind full-text index into docs/pagefind/ (gitignored)
-npm run check:templates       # verifies docs/*.html are in sync with templates
-python3 scripts/check_site.py      # manifest, links, asset files, versions, circle
-npx playwright install chromium    # first time only, for local QA
-npm run qa                    # 9 pages × 3 viewports: console/overflow/axe WCAG A+AA + palette + lightbox + SW offline
-npm run qa:lighthouse         # mobile Lighthouse on home / work detail / atlas (CHROME_PATH optional)
-python3 -m http.server 8765 --directory docs
+# read-only preview — no build needed
+python3 -m http.server 8765 --directory docs   # http://127.0.0.1:8765
+
+# full check (templates, links, search index, QA)
+npm ci
+npm run build:templates && npm run build:search
+python3 scripts/check_site.py
+npm run qa
 ```
 
-CI: `content-check` runs the site gate; `qa.yml` runs Playwright + axe + Lighthouse on docs/site/scripts/package changes and uploads `qa-artifacts/`; `links.yml` checks external links weekly with lychee (report artifact + issue on failure). Pushes to `main` under `docs/**` build the search index and deploy to Cloudflare Pages (`naiwa-verse`).
+- **Single source of truth**: `docs/assets.json` · per-item provenance cards in `docs/<category>/*.txt`
+- **Architecture & history**: [CHANGELOG.md](CHANGELOG.md) · [VERSIONING.md](VERSIONING.md) · [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Data notes**: `docs/SOURCES.md` · `docs/DUPLICATES.md` · `docs/AUDIT.md` · `docs/VOICE.md`
+- **Circle rules**: `docs/friends.json` + weekly `friends-scan.yml`; metadata and links only, never mirrored code.
 
-## Sister repository
+## More from Naiwa Studio
 
-[NaiWa-Wallpaper](https://github.com/NaiwaStudio/NaiWa-Wallpaper) is the **wallpaper software repo** — Windows/Linux desktop client plus the browser new-tab extension (`extension/`). NaiWa-Verse is the single home for all assets.
+| Project | What it is |
+| --- | --- |
+| **[NaiWa-Wallpaper](https://github.com/NaiwaStudio/NaiWa-Wallpaper)** | Windows / Linux desktop client + Chrome / Edge new-tab extension with 135 bundled wallpapers. |
+| **[naiwa](https://github.com/NaiwaStudio/naiwa)** | *The Binding of Naiwa* — a fan-made pixel roguelike playable in your browser. |
+| **[naiwa-pixel-stickers](https://github.com/NaiwaStudio/naiwa-pixel-stickers)** | Codex Skill for making animated WeChat pixel stickers of the Naiwa family. |
+
+If this archive makes you smile, a ⭐ on the repos keeps the lights on. No donation, no account.
 
 ## Licence & boundaries
 
-NaiWa (奶蛙) is a fan re-creation of Nailong (奶龙); rights to the original character belong to the original rights holders. Assets are used under their per-item licences (mostly MIT, some CC BY 4.0 or author statements). If you are a rights holder and want something adjusted, open an issue.
-- This archive only collects **Naiwa and his Naiwa family**. Official Nailong characters and official assets are not included; Naiwa is a fan re-creation of Nailong and rights to the original character belong to the original rights holders.
+Code is **MIT**. Assets keep their per-item licences (mostly MIT, some CC BY 4.0 or author statements) and are documented in their provenance cards. This is an unofficial fan archive: it only covers Naiwa and the Naiwa family, not official Nailong characters or assets. Naiwa is a fan re-creation of Nailong; rights to the original character belong to the original rights holders. If you are a rights holder and want something adjusted or removed, please open an issue.
