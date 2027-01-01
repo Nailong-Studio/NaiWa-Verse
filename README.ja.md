@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://naiwa-verse.pages.dev/"><img src="https://img.shields.io/badge/LIVE-naiwa--verse.pages.dev-f6c544?style=for-the-badge&logo=cloudflare&logoColor=111111" alt="ライブサイト"></a>
-  <a href="https://github.com/NaiwaStudio/NaiWa-Verse/releases/tag/v1.18.3"><img src="https://img.shields.io/badge/version-v1.18.3-2f6b5b?style=for-the-badge" alt="バージョン v1.18.3"></a>
+  <a href="https://github.com/NaiwaStudio/NaiWa-Verse/releases/tag/v1.18.4"><img src="https://img.shields.io/badge/version-v1.18.4-2f6b5b?style=for-the-badge" alt="バージョン v1.18.4"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3b82f6?style=for-the-badge" alt="MIT ライセンス"></a>
   <a href="https://github.com/NaiwaStudio/NaiWa-Verse/stargazers"><img src="https://img.shields.io/github/stars/NaiwaStudio/NaiWa-Verse?style=for-the-badge&logo=github&color=f6c544" alt="GitHub スター"></a>
 </p>
