@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "intro": "奶蛙朋友圈收录 GitHub 上与奶蛙、奶家人相关的公开仓库：桌宠、游戏、表情包、光标壁纸、模型素材、数据研究与创作工具。只登记仓库名片与链接，不搬运代码；版权归各作者与仓库所有。",
  "categories": [
   {
@@ -61,7 +61,7 @@
    "owner": "NaiwaStudio",
    "owner_type": "Organization",
    "title": "奶蛙壁纸 · NaiWa Wallpaper",
-   "blurb": "Windows / Linux 桌面客户端 + 浏览器新标签页扩展，内置 205 张壁纸，离线可用。",
+   "blurb": "Windows / Linux 桌面客户端 + 浏览器新标签页扩展，内置 135 张壁纸，离线可用。",
    "category": "official",
    "tags": [
     "本家",
@@ -72,7 +72,7 @@
    "featured": true,
    "added": "2026-12-28",
    "homepage": "https://naiwawallpaper.pages.dev/",
-   "repo_desc": "奶蛙壁纸 · NaiWa Wallpaper — Windows / Linux 桌面客户端 + 浏览器新标签扩展，内置 205 张壁纸，离线可用",
+   "repo_desc": "奶蛙壁纸 · NaiWa Wallpaper — Windows / Linux 桌面客户端 + Chrome / Edge 新标签页扩展，内置 135 张壁纸，离线可用、零追踪。",
    "stars": 96,
    "forks": 8,
    "language": "CSS",
@@ -95,7 +95,7 @@
     "windows"
    ],
    "created_at": "2026-09-06",
-   "pushed_at": "2026-12-29",
+   "pushed_at": "2027-01-01",
    "updated_at": "2026-12-28",
    "avatar": "friends/avatars/naiwastudio.webp",
    "preview": "friends/previews/naiwastudio__naiwa-wallpaper.webp"
@@ -116,8 +116,8 @@
    "featured": true,
    "added": "2026-12-28",
    "homepage": "https://naiwa-verse.pages.dev/",
-   "repo_desc": "奶蛙宇宙 · NAIWA VERSE — 奶蛙与奶家人前世今生、全网搜集素材与 2262 件藏品（16 星座）、奶蛙朋友圈 216 位的总档案馆",
-   "stars": 47,
+   "repo_desc": "奶蛙宇宙 · NAIWA VERSE — 2253 件藏品、13 个星座的开放星图档案馆：奶蛙与奶家人前世今生、全网搜集素材与 230 位奶蛙朋友圈。",
+   "stars": 49,
    "forks": 3,
    "language": "HTML",
    "license": "MIT",
@@ -141,7 +141,7 @@
     "pwa"
    ],
    "created_at": "2026-09-05",
-   "pushed_at": "2026-12-29",
+   "pushed_at": "2027-01-01",
    "updated_at": "2026-12-29",
    "avatar": "friends/avatars/naiwastudio.webp",
    "preview": "friends/previews/naiwastudio__naiwa-verse.webp"
@@ -163,14 +163,14 @@
    "featured": false,
    "added": "2026-12-28",
    "homepage": "https://github.com/NaiwaStudio/naiwa-pixel-stickers/blob/main/SKILL.md",
-   "repo_desc": "给奶家族制作微信像素 GIF 的 Codex Skill，收录角色定稿、聊天动作示例和导出检查脚本。",
+   "repo_desc": "奶家族像素表情包 · Naiwa Pixel Stickers — 制作 240×240 微信动态像素表情的 Codex Skill，含角色定稿、动作范例、检查脚本与视觉基线。",
    "stars": 0,
    "forks": 0,
    "language": "Python",
    "license": "GPL-3.0",
    "license_name": "GNU General Public License v3.0",
    "archived": false,
-   "fork": true,
+   "fork": false,
    "topics": [
     "animated-gif",
     "codex-skill",
@@ -180,7 +180,7 @@
     "wechat"
    ],
    "created_at": "2026-11-13",
-   "pushed_at": "2026-11-20",
+   "pushed_at": "2027-01-01",
    "updated_at": "2026-11-13",
    "avatar": "friends/avatars/naiwastudio.webp",
    "preview": "friends/previews/naiwastudio__naiwa-pixel-stickers.webp"
@@ -3447,25 +3447,26 @@
    "preview": "friends/previews/itzaonehax__bignaiwa-bot.webp"
   },
   {
-   "id": "kol-mm/naiwa",
-   "full_name": "kol-mm/naiwa",
-   "repo_url": "https://github.com/kol-mm/naiwa",
-   "owner": "kol-mm",
-   "owner_type": "User",
-   "title": "奶蛙地牢",
-   "blurb": "受《以撒的结合》启发的像素同人游戏：用大笑和蛙跳闯五章地牢、救回奶豆；浏览器与安卓可玩。",
-   "category": "games",
+   "id": "naiwastudio/naiwa",
+   "full_name": "NaiwaStudio/naiwa",
+   "repo_url": "https://github.com/NaiwaStudio/naiwa",
+   "owner": "NaiwaStudio",
+   "owner_type": "Organization",
+   "title": "奶蛙的结合 · The Binding of Naiwa",
+   "blurb": "受《以撒的结合》启发的五章像素同人肉鸽，浏览器即玩；525 项测试通过，Express 5 静态服务。",
+   "category": "official",
    "tags": [
+    "本家",
+    "游戏",
     "像素",
-    "Roguelike",
-    "同人游戏"
+    "Roguelike"
    ],
-   "featured": false,
-   "added": "2026-12-28",
-   "homepage": "https://game.zhihui.ink/naiwa/",
-   "repo_desc": "操纵奶蛙，用大笑和蛙跳闯过五章地牢，救回奶豆。受《以撒的结合》启发的像素同人游戏，可在浏览器和安卓上游玩。",
-   "stars": 3,
-   "forks": 2,
+   "featured": true,
+   "added": "2027-01-01",
+   "homepage": "https://naiwastudio.github.io/naiwa/",
+   "repo_desc": "奶蛙的结合 · The Binding of Naiwa — 受《以撒的结合》启发的五章像素同人肉鸽，浏览器即玩（1.3.14）。",
+   "stars": 0,
+   "forks": 0,
    "language": "JavaScript",
    "license": "GPL-3.0",
    "license_name": "GNU General Public License v3.0",
@@ -3476,14 +3477,15 @@
     "dungeon-crawler",
     "html5-game",
     "javascript",
+    "open-source",
     "pixel-art",
     "roguelike"
    ],
-   "created_at": "2026-11-04",
-   "pushed_at": "2026-11-22",
-   "updated_at": "2026-12-22",
-   "avatar": "friends/avatars/kol-mm.webp",
-   "preview": "friends/previews/kol-mm__naiwa.webp"
+   "created_at": "2027-01-01",
+   "pushed_at": "2027-01-01",
+   "updated_at": "2027-01-01",
+   "avatar": "friends/avatars/naiwastudio.webp",
+   "preview": "friends/previews/naiwastudio__naiwa.webp"
   },
   {
    "id": "liu123585/naiwa-parkour",
